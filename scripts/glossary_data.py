@@ -46,7 +46,9 @@ ARA = re.compile(r"[\u0600-\u06FF](?:[\u0600-\u06FF\s]*[\u0600-\u06FF])?")
 TRACTATES = sorted(("Arakhin|Avodah Zarah|Bava Batra|Bava Kamma|Bava Metzia|Beitzah|Bekhorot|Berakhot|Chagigah|"
                         "Chullin|Eruvin|Gittin|Horayot|Keritot|Ketubot|Kiddushin|Makkot|Megillah|Meilah|Menachot|"
                         "Moed Katan|Nazir|Nedarim|Niddah|Pesachim|Rosh Hashanah|Sanhedrin|Shabbat|Shevuot|Sotah|"
-                        "Sukkah|Taanit|Tamid|Temurah|Yevamot|Yoma|Zevachim").split("|"), key=len, reverse=True)
+                        "Sukkah|Taanit|Tamid|Temurah|Yevamot|Yoma|Zevachim|Pesaḥim|Ḥullin|Ḥagigah|Menaḥot|Zevaḥim").split("|"),
+                   key=len, reverse=True)
+SEFARIA_NAME = {"Pesaḥim": "Pesachim", "Ḥullin": "Chullin", "Ḥagigah": "Chagigah", "Menaḥot": "Menachot", "Zevaḥim": "Zevachim"}
 # a Bavli place: 'Gittin 68b:21', 'Avodah Zarah 28a:13-14', 'Chullin 49b'; with 'Rashi on ' in front, Rashi's comment
 TALMUD = re.compile(r"\b((?:(?:Rashi|R\. Ḥananel|Rabbenu Ḥananel) on )?(?:%s)) (\d+[ab])(?::(\d+)(?:[–-](\d+))?)?(?![\w:])" % "|".join(TRACTATES))
 
@@ -139,6 +141,8 @@ def make_text2(he, en):
 def sefaria_talmud(m):
     """A TALMUD match -> the Sefaria address ('Avodah Zarah 28a:13-14' -> Avodah_Zarah.28a.13-14)."""
     work = re.sub(r"^(?:R\.|Rabbenu) Ḥananel on ", "Rabbeinu Chananel on ", m.group(1))
+    for k, v in SEFARIA_NAME.items():
+        work = work.replace(k, v)
     ref = f"{work}.{m.group(2)}" + (f".{m.group(3)}" if m.group(3) else "") + (f"-{m.group(4)}" if m.group(4) else "")
     return "https://www.sefaria.org/" + ref.replace(" ", "_")
 
