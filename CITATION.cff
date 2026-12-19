@@ -5,14 +5,26 @@ type: dataset
 authors:
   - family-names: Brand
     given-names: Ezra
-abstract: "Judeo-Arabic glossaries of the Geonim on the Talmud, beginning with Rav Sherira Gaon's explanation of the remedies of Gittin 67b–70b (986/7), with an English translation, the glosses in Arabic script and a comparison with the Arukh. The glossary entry by entry: the headword and the gloss as printed, with an English translation beside them; a note for each entry with the Talmud place, the gloss in Arabic script and the identification, checked against Löw's Flora der Juden (I. M. Itkin's transcription). Text proofread from the scan; Epstein's apparatus cited by reference only. The glossary is also offered as a table (CSV, JSON)."
+abstract: "Judeo-Arabic glossaries of the Geonim on the Talmud, in three parts: Rav Sherira Gaon's explanation of the remedies of Gittin 67b–70b (986/7); Rav Hai Gaon's commentary on the words of Avodah Zarah, Harkavy nos. 46–47 (993); and three short pieces, Harkavy nos. 394 and 245 and Rav Hai's dictionary al-Ḥawi. With an English translation, the glosses in Arabic script and a comparison with the Arukh. The glossary entry by entry: the headword and the gloss as printed, with an English translation beside them; a note for each entry with the Talmud place, the gloss in Arabic script and the identification, checked against Löw's Flora der Juden (I. M. Itkin's transcription). Text proofread from the scans; the editors' apparatus (Epstein, Harkavy, Lewin) cited by reference only. The glossary is also offered as a table (CSV, JSON)."
 license: CC-BY-SA-4.0
 url: "https://openseforim.org/geonic-glossaries/"
 repository-code: "https://github.com/openseforim/geonic-glossaries"
+languages:
+  - eng
+  - jrb
+  - arc
 keywords:
   - "Judaica"
   - "Hebrew"
   - "digital humanities"
   - "translation"
   - "digital edition"
+  - "Geonim"
+  - "Talmud lexicography"
+  - "Gittin"
+  - "Avodah Zarah"
+  - "Sherira Gaon"
+  - "Hai Gaon"
+  - "Judeo-Arabic"
+  - "Aramaic"
 doi: "10.5281/zenodo.25419178"
