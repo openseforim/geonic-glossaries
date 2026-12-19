@@ -1,0 +1,770 @@
+[
+ {
+  "n": 1,
+  "segment": 1,
+  "lemma": "לאפוקי לשום מוראנא",
+  "talmud": "Avodah Zarah 26b:8 (Bavli: לאפוקי לשום מורנא)",
+  "gloss_he": "תולעים באלו טרפות מוראנא פליגי בה וכול' וברור הוא אצלנו וטעמו כגון שחתך את ערלתו מפני שהתליעה",
+  "gloss_ar": "—",
+  "english": "Worms. In [the chapter] *Elu terefot*: \"*murana*, they disagree about it\", etc. And it is clear to us; and its reason: as when one cut his foreskin because it had become wormy.",
+  "notes": [
+   "Item ד in the print (p. 22): the section letters of the manuscript run on from no. 46, which is item ג. Sefaria's text has no letter here.",
+   "Harkavy n. יב: \"In the margin of the leaf is marked ס\"א. And here begin the explanations of the words in Tractate Avodah Zarah (*sharḥ al-alfāẓ*) of Rav Hai; see the notes at the end of the book.\" Harkavy n. יג: Avodah Zarah 26b.",
+   "Harkavy n. יד: Chullin 49b. On disk: Chullin 49a:10, \"מורנא, פליגי בה רב יוסף בר דוסאי ורבנן\". \"*Elu terefot*\" is Chullin ch. 3.",
+   "Rashi on Avodah Zarah 26b:8: \"a worm that he has in his foreskin\". The Gaon's reason is the same case.",
+   "Arukh, Letter Mem 505 (מראנה): \"worms that infested the meat\", and it cites this baraita (ע\"ז כו). Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Mem 505"
+ },
+ {
+  "n": 2,
+  "segment": 2,
+  "lemma": "הא פידעתא",
+  "talmud": "Avodah Zarah 28a:13 (Bavli: האי פדעתא)",
+  "gloss_he": "תרגום פצע פידעא",
+  "gloss_ar": "—",
+  "english": "The Targum of *petsa* (\"wound\") is *pidʿa*.",
+  "notes": [
+   "Item ה. Harkavy n. טו: Avodah Zarah 28a.",
+   "Onkelos Exodus 21:25 renders פצע תחת פצע by פדעא חלף פדעא (checked on disk).",
+   "Rashi: \"a wound, a blow of a sword\".",
+   "Arukh, Letter Peh 45 (פדע): \"a blow of iron\"; the Musaf he-Arukh adds the same Targum (פדעא תחות פדעא). Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Peh 45"
+ },
+ {
+  "n": 3,
+  "segment": 2,
+  "lemma": "גירדא דיבלא",
+  "talmud": "Avodah Zarah 28a:13 (Bavli: גרדא דיבלא)",
+  "gloss_he": "גרודת שגורדת מעשב ששמו חצב במשנה ובטיית אלתול",
+  "gloss_ar": "التول [read الثيّل]",
+  "english": "Scrapings that one scrapes from a herb whose name in the Mishnah is *ḥatsav*; and in Arabic, *al-tūl* [read *al-thayyil*].",
+  "notes": [
+   "Item ו. Harkavy n. טז: Avodah Zarah there; \"and in the *Arukh* s.v. גרד this is brought with changes\".",
+   "⚠ אלתול: checked against the 1887 print (the print has אלתול). Harkavy's corrections (p. 350), after Löw: read ובטיית אלתׄיל (with a dot over the ת for *th*), that is, الثيّل (*al-thayyil*), the Arabic name of Bermuda grass; Rav Sherira's glossary has תייל (cf. Sherira, entry 7). The gloss is left as printed; the English follows the correction.",
+   "The Gaon's equation is the same as in Sherira, entry 7 (יבלא: \"its name in the language of the Sages is *ḥatsav*, and in Arabic *thayyil*\").",
+   "Löw, *Flora* I 697 (Itkin's transcription): Aramaic יבלא and Mishnaic יבלית are Bermuda grass, *Cynodon dactylon*, Arabic ثيّل. Löw, *Flora* II 192: Hai Gaon held Mishnaic *ḥāṣāb* to be יבלא (= ثيل). Löw, *Flora* IV 159 calls the Gaonic equation יבלא = Mishnaic חצב \"irrig\" (mistaken): for Löw, *ḥāṣāb* is the squill, *Urginea maritima* (II 188).",
+   "Rashi: \"a herb whose name is *yabla*\".",
+   "Arukh, Letter Gimel 354 (גרד): first explanation, \"what one scrapes from a worn garment\"; the alternative (פי' אחר): \"scrapings that one scrapes from a herb that is called *ḥatsav* in the language of the Rabbis\", which is the Gaon's explanation. Agrees in part (the alternative only)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Gimel 354"
+ },
+ {
+  "n": 4,
+  "segment": 2,
+  "lemma": "עינבתא",
+  "talmud": "Avodah Zarah 28a:14",
+  "gloss_he": "ניפוח כענבה שצומח על בשרו של אדם מלחה סרוחה כמו מורסא דאמרינן המיפש מורסא וג'",
+  "gloss_ar": "—",
+  "english": "A swelling like a grape, which grows on a person's flesh from a putrid moisture, like a *morsa* (abscess), as we say: \"one who lances an abscess\", etc.",
+  "notes": [
+   "Item ז. Harkavy n. יז: Avodah Zarah there.",
+   "⚠ המיפש: checked against the 1887 print (the print has המיפש). Harkavy n. יח: Shabbat 3a, \"and there it reads המפיס\". On disk: Mishnah Eduyot 2:5 and Shabbat 107a:3, המפיס מורסא.",
+   "A disease: no Löw note.",
+   "Rashi: \"a pustule that looks like a grape\".",
+   "Arukh, Letter Ayin 173 (ענב): \"*morsa*\" (abscess), and grapes of the same colour are rolled on it. Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Ayin 173"
+ },
+ {
+  "n": 5,
+  "segment": 2,
+  "lemma": "בפיקעא",
+  "talmud": "Avodah Zarah 28b:1",
+  "gloss_he": "רגילין רבנן למימר פיקא לשון קל והוא מקום שניבקע בתחתוניות שלאדם וקוראין אותו בטיית אלשק",
+  "gloss_ar": "الشقّ",
+  "english": "The Rabbis are used to saying *piqa*, a light form [of the word]. It is the place that is split in the lower parts of a person; and they call it in Arabic *al-shaqq* (\"the cleft\").",
+  "notes": [
+   "Item ח. Harkavy n. יט: Avodah Zarah 28b.",
+   "*al-shaqq* (الشقّ): a cleft or fissure; here the anal cleft.",
+   "Rashi: \"the ring of the anus\".",
+   "Arukh, Letter Peh 381 (פקע): first explanation, \"from the word *peqiʿa* (splitting), and it is *piqa*, that is, the place that is split in the lower parts of a person\", nearly the Gaon's words. The alternative (פ\"א): between the rings of the windpipe. Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Peh 381"
+ },
+ {
+  "n": 6,
+  "segment": 2,
+  "lemma": "נירא ברוקא",
+  "talmud": "Avodah Zarah 28b:1 (Bavli: נירא ברקא)",
+  "gloss_he": "חוט מן הניאר שלארג שהוא צבוע ברקת ובטיית אלאצפר",
+  "gloss_ar": "الأصفر",
+  "english": "A thread from the weaver's warp (*nir*) that is dyed [the colour of] *bareqet*; and in Arabic, *al-aṣfar* (\"the yellow\").",
+  "notes": [
+   "Item ט. Harkavy n. כ: Avodah Zarah there, \"and so the rest\".",
+   "The Gaon derives ברוקא from *bareqet*, the gem of the breastplate (Exodus 28:17), as a colour.",
+   "⚠ אלאצפר: checked against the 1887 print (the print has אלאצפר, *al-aṣfar* \"yellow\"). If it stands for عصفر (*al-ʿuṣfur*, safflower, the dye; spelled עצפר in Sherira, entry 20), the Gaon's copyist lost a ע. Not corrected. If safflower is meant: Löw, *Flora* I 394 (Itkin's transcription): *Carthamus tinctorius*, Arabic *ʿuṣfur*.",
+   "cf. Sherira, entry 14 (שירדא ברוקא, Gittin 69a: \"a strong rope\").",
+   "Rashi: \"a cord of animal hair\".",
+   "Arukh, Letter Bet 420 (ברקא): \"a cord of hair\", citing this passage. Disagrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Bet 420"
+ },
+ {
+  "n": 7,
+  "segment": 2,
+  "lemma": "תרבא דציפרתא",
+  "talmud": "Avodah Zarah 28b:2 (Bavli: תרבא דצפירתא דלא אפתח)",
+  "gloss_he": "עז ששמה כן צפריתא",
+  "gloss_ar": "—",
+  "english": "A goat whose name is so: *tsefirta*.",
+  "notes": [
+   "No item letter.",
+   "The Gaon explains only the animal: the fat of a she-goat. Rashi: \"the fat of a she-goat that has not given birth\".",
+   "An animal: no Löw note.",
+   "Arukh: no entry for this phrase found."
+  ],
+  "arukh": "none found"
+ },
+ {
+  "n": 8,
+  "segment": 3,
+  "lemma": "סימטא",
+  "talmud": "Avodah Zarah 28a:15",
+  "gloss_he": "ביקוע שנמצא בעור בשר ובטיית אלשקאק",
+  "gloss_ar": "الشقاق",
+  "english": "A cracking that is found in the skin of the flesh; and in Arabic, *al-shuqāq* (\"chaps, fissures of the skin\").",
+  "notes": [
+   "No item letter. Out of the Talmud's order: 28a:15 comes after the words of 28b.",
+   "A disease: no Löw note.",
+   "Rashi: \"a swelling that stands up on a person\".",
+   "Arukh, Letter Samekh 219 (סממא): \"a boil\" (שחין), with a vernacular word; Letter Alef 654 cites the passage without explaining סימטא. Disagrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Samekh 219"
+ },
+ {
+  "n": 9,
+  "segment": 3,
+  "lemma": "משקרי",
+  "talmud": "Avodah Zarah 28b:3 (Bavli: משקדי חלזוני)",
+  "gloss_he": "הן שבהן נבראין צפרדעים ונקלפין ויוצאין מהן ונקראין אלצדף בטיית",
+  "gloss_ar": "الصدف",
+  "english": "They are those in which frogs are created; and they split open, and [the frogs] come out of them. And they are called *al-ṣadaf* (\"shells\") in Arabic.",
+  "notes": [
+   "Item י.",
+   "משקרי (ר, not the Bavli's ד): checked against the 1887 print. It is also the *Arukh*'s reading, so it is the Gaon's form, not an error.",
+   "An animal: no Löw note.",
+   "Rashi: a kind of snail.",
+   "Arukh, Letter Mem 616 (משקר), reading משקרי חזלוני: \"frogs that are split, and a frog comes out of them\". The Musaf he-Arukh objects that חלזוני are shelled water creatures. Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Mem 616"
+ },
+ {
+  "n": 10,
+  "segment": 3,
+  "lemma": "חיפושתא",
+  "talmud": "Avodah Zarah 28b:5 (Bavli: תרבא דחיפושתא גמלניתא)",
+  "gloss_he": "כנפסא בטיית",
+  "gloss_ar": "خنفسا",
+  "english": "*Khunfusā* (\"beetle\") in Arabic.",
+  "notes": [
+   "Item יא. Harkavy n. א (p. 23): \"see the *Arukh* in its place\".",
+   "An animal: no Löw note.",
+   "Rashi: a beetle, with a vernacular word.",
+   "Arukh: no explanation of חיפושתא found (Letter Gimel 228 explains only גמלניתא; see the next entry)."
+  ],
+  "arukh": "none found"
+ },
+ {
+  "n": 11,
+  "segment": 3,
+  "lemma": "גמלניתא",
+  "talmud": "Avodah Zarah 28b:5",
+  "gloss_he": "גדולה בבריתה ורגליה ארוכות",
+  "gloss_ar": "—",
+  "english": "Large in its build, and its legs are long.",
+  "notes": [
+   "Rashi: \"large\".",
+   "Arukh, Letter Gimel 228 (גמלן): \"large; in Greek they call a large thing *megalon*\". Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Gimel 228"
+ },
+ {
+  "n": 12,
+  "segment": 3,
+  "lemma": "שבע פתילי ולעביד יקדא ולישקול חדא ולנח חדא",
+  "talmud": "Avodah Zarah 28b:5 (Bavli: וליעבד שב פתילתא דאספסתא … וליתלי בהו נורא … ונישקול חדא וננח חדא); cf. 28b:6 (שב פתילתא ביקרא)",
+  "gloss_he": "כך היא השמועה ופירוש מביא שבע פתילות ומדליק אש בראשן ומקרב אליה אחת וניכול אחת עד תמם",
+  "gloss_ar": "—",
+  "english": "\"Seven wicks, and let him make a fire, and let him take one and put [down] one\": so is the tradition [of the text]. And its explanation: he brings seven wicks and lights fire at their end; and he brings one near to it [the ear], and one is consumed, until they are finished.",
+  "notes": [
+   "Variant: the Gaon's text (ולעביד יקדא, \"and let him make a burning\") differs from both versions in the Bavli; he states that it is the received text (כך היא השמועה).",
+   "The print has a leaf mark of the manuscript, [דף כב], before עד תמם.",
+   "Arukh: no entry for this passage found."
+  ],
+  "arukh": "none found"
+ },
+ {
+  "n": 13,
+  "segment": 3,
+  "lemma": "מיזרף",
+  "talmud": "Avodah Zarah 28b:8 (Bavli: מזריף זריף)",
+  "gloss_he": "זאריף בריש קשה וקשה",
+  "gloss_ar": "—",
+  "english": "*Zarif*, with a *resh*: it is hard upon hard (i.e., it makes [the ailment] worse).",
+  "notes": [
+   "The Gaon notes the spelling (\"with resh\").",
+   "Rashi: \"it makes a wound\".",
+   "Arukh, Letter Zayin 183 (זרף): first explanation, \"it makes the illness heavier\"; alternative (פ\"א): \"the touch of the hand is hard, and it burns\". Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Zayin 183"
+ },
+ {
+  "n": 14,
+  "segment": 3,
+  "lemma": "אגדאנא",
+  "talmud": "Avodah Zarah 29a:4 (Bavli: ואגדנא)",
+  "gloss_he": "בטיית אנגדאן",
+  "gloss_ar": "أنجذان",
+  "english": "In Arabic, *anjudhān* (the asafoetida plant).",
+  "notes": [
+   "Harkavy n. ב: Avodah Zarah 29a, \"and so the rest\".",
+   "Löw, *Flora* III 454–455 (Itkin's transcription): אגדנא (\"אגדאנא Gaon. Hark. 23, ’anǵudān\") is not related to גידא \"wormwood\"; it is a loanword, Arabic انجذان (III 455, citing this text). The plant is asafoetida, *Ferula* (III 452). Löw IV 157 lists *ʾanǵudān* among the Gaonic Arabic plant names.",
+   "Rashi: \"a bitter herb\", wormwood (Targum לענה = גידין).",
+   "Arukh, Letter Nun 157 (נניא): \"אגדנא is wormwood (לענה)\"; Letter Alef 90 cites the passage. Disagrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Nun 157; Letter Alef 90"
+ },
+ {
+  "n": 15,
+  "segment": 3,
+  "lemma": "אבראתא",
+  "talmud": "Avodah Zarah 29a:4 (Bavli: ואבדתא)",
+  "gloss_he": "הוא בא מן הברוש ובטיית אלאבהל",
+  "gloss_ar": "الأبهل",
+  "english": "It comes from the *berosh*; and in Arabic, *al-abhal* (juniper berries).",
+  "notes": [
+   "The Gaon's spelling with ר (not the Bavli's ד): checked against the 1887 print. It is also the *Arukh*'s headword (Letter Alef 79, אברתא).",
+   "Löw, *Flora* III 34 (Itkin's transcription): Jewish Aramaic בראתא, \"אבראתא Gaon. Hark. 23. 141\", = ברוש, Arabic ابهل: juniper, *Juniperus*; Löw III 33 holds the biblical *berosh* to be juniper. Löw III 37 and IV 157 cite this text again.",
+   "Rashi: hyssop.",
+   "Arukh, Letter Nun 157: \"אברתא is hyssop\". Disagrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Alef 79; Letter Nun 157"
+ },
+ {
+  "n": 16,
+  "segment": 3,
+  "lemma": "לכודא",
+  "talmud": "Avodah Zarah 29a:5",
+  "gloss_he": "אמרו רוח שאוחזת את האשה על המשבר אחר שתלד נקרא כודא",
+  "gloss_ar": "—",
+  "english": "They said: a spirit that seizes the woman on the birthstool after she has given birth is called *kuda*.",
+  "notes": [
+   "A disease: no Löw note.",
+   "Rashi: \"an illness of a woman in childbirth who becomes chilled on the birthstool\".",
+   "cf. Harkavy no. 245 (same file): every spirit is set over an illness.",
+   "Arukh, Letter Kaf 41 (כדה): \"a spirit that seizes the woman after her childbirth, and it is called *kida*\". Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Kaf 41"
+ },
+ {
+  "n": 17,
+  "segment": 3,
+  "lemma": "חד טיליא",
+  "talmud": "Avodah Zarah 30a:15 (Bavli: חד — טילא חריפא דמצרי זיקי)",
+  "gloss_he": "שיש בו חדות ביותר ובטיית נודע מייבכתג ועיקרו לשון פרסי וזה הוא שאמרו חריפא מצרי זיקי מחדותו מקרע את הנודות",
+  "gloss_ar": "ميبختج",
+  "english": "\"Sharp\": [wine] that has very great sharpness; and in Arabic it is known [as] *maybukhtaj*, and the word is Persian in origin. And this is what they said: \"sharp, it bursts wineskins\": from its sharpness it tears the skins.",
+  "notes": [
+   "Harkavy n. ג: Avodah Zarah 30a, \"and so the rest\".",
+   "*maybukhtaj* (ميبختج), from Persian *mē-pukhta*, \"cooked wine\": boiled-down wine.",
+   "Löw, *Flora* III 431 (Itkin's transcription): according to the Gaonic explanation (Gaon. Hark. 23) טילא is Persian and means the same as ميبختج (Dozy: *vin cuit*, a thick boiled must).",
+   "Rashi: \"a kind of very strong wine\".",
+   "Arukh, Letter Tet 81 (טלא) cites the passage without explanation; Letter Tzadi 174 (צר) explains מצרי as \"bursting\", as the Gaon. Agrees in part (on מצרי only)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Tet 81; Letter Tzadi 174"
+ },
+ {
+  "n": 18,
+  "segment": 3,
+  "lemma": "מר ירקאנא",
+  "talmud": "Avodah Zarah 30a:15 (Bavli: מר — ירנקא)",
+  "gloss_he": "שנפל ירקון בענבים ונתמרמרו אין ביין זה משום גילוי",
+  "gloss_ar": "—",
+  "english": "\"Bitter\": [wine of grapes] on which blight (*yeraqon*) fell and which became bitter; this wine is not subject to [the prohibition of] uncovered [liquids].",
+  "notes": [
+   "Variant: the Gaon reads ירקאנא (from *yeraqon*; checked against the 1887 print); the Bavli has ירנקא.",
+   "Löw, *Flora* III 462 (Itkin's transcription): Löw takes *jarḳōnā* for a wine flavoured with herbs, and notes that Gaon. Hark. 23 holds it to be a wine from grapes struck by *yērāqōn*.",
+   "Rashi: \"bad and bitter\".",
+   "Arukh: no entry for ירנקא or ירקנא found."
+  ],
+  "arukh": "none found"
+ },
+ {
+  "n": 19,
+  "segment": 3,
+  "lemma": "מתוק",
+  "talmud": "Avodah Zarah 30a:15 (Bavli: מתוק — חוליא)",
+  "gloss_he": "כמשמעו",
+  "gloss_ar": "—",
+  "english": "\"Sweet\": as it sounds.",
+  "notes": [
+   "The Gaon does not explain the Bavli's חוליא.",
+   "Arukh: no explanation to compare."
+  ],
+  "arukh": "none found"
+ },
+ {
+  "n": 20,
+  "segment": 3,
+  "lemma": "רב חמא מתני לעילויא חד חמר פלפלין",
+  "talmud": "Avodah Zarah 30a:15 (Bavli: חד — חמר ופלפלין)",
+  "gloss_he": "שמעורבין בו פלפלין",
+  "gloss_ar": "—",
+  "english": "\"Rav Ḥama teaches it as praise: 'sharp' is wine [with] pepper\": [wine] with which pepper is mixed.",
+  "notes": [
+   "Löw, *Flora* III 49 (Itkin's transcription): פלפלין is black and white pepper, *Piper nigrum*, brought from India.",
+   "Arukh, Letter Alef 740 quotes the passage without explaining it."
+  ],
+  "arukh": "Sefer HeArukh, Letter Alef 740 (quotation only)"
+ },
+ {
+  "n": 21,
+  "segment": 3,
+  "lemma": "מר יין אפסנתין",
+  "talmud": "Avodah Zarah 30a:15 (Bavli: מר — אפסינתין)",
+  "gloss_he": "עשב הוא שבא מיון ועד עכשיו נודע כן",
+  "gloss_ar": "—",
+  "english": "\"Bitter\": wine of *apsintin*. It is a herb that came from Greece, and it is known so [by that name] until now.",
+  "notes": [
+   "Löw, *Flora* I 59 (Itkin's transcription): absinth is a herb that came from Greece and is still known by that name, \"so the Gaonim report (Gaon. Hark. 23, and after them R. Ḥananel)\". Löw I 388: for the Jews this is wormwood wine, not the plant (*Artemisia absinthium*; Artemisia, I 379).",
+   "Arukh, Letter Alef 740 (אפסנתין): \"wormwood (לענה) in Greek, *apsintin*\". Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Alef 740"
+ },
+ {
+  "n": 22,
+  "segment": 3,
+  "lemma": "מתוק מייבאדג",
+  "talmud": "Avodah Zarah 30a:15 (Bavli: מתוק — מי בארג)",
+  "gloss_he": "ולשון פרסי הוא",
+  "gloss_ar": "ميباذج (؟)",
+  "english": "\"Sweet\": *maybādhaj* (?); and it is a Persian word.",
+  "notes": [
+   "⚠ מייבאדג: checked against the 1887 print (the print has מייבאדג). It is the Gaon's form of the Bavli's מי בארג (ד for ר); Harkavy does not comment. Not identified.",
+   "Löw (III 431) ties the Persian explanation to טילא (entry 17), not to מי בארג.",
+   "Rashi: \"an excellent drink; בארג is Persian for 'excellent'\".",
+   "Arukh, Letter Bet 6 (בארג): first explanation, \"בארג is Persian: wine cooked until a third remains\"; alternative: good herbs put into wine. Agrees (Persian; a wine)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Bet 6"
+ },
+ {
+  "n": 23,
+  "segment": 3,
+  "lemma": "כורת סרקא",
+  "talmud": "Avodah Zarah 31a:11 (Bavli: בירת סריקא)",
+  "gloss_he": "מקום הוא",
+  "gloss_ar": "—",
+  "english": "It is a place.",
+  "notes": [
+   "⚠ כורת: checked against the 1887 print (the print has כורת). Harkavy n. ד: \"Avodah Zarah 31a, and there בירת סריקא\". ב/כ and י/ו are common copyists' confusions. Not corrected.",
+   "Rashi: \"they are idolaters, near ʿEin Kushi\".",
+   "Arukh: no entry for בירת סריקא found."
+  ],
+  "arukh": "none found"
+ },
+ {
+  "n": 24,
+  "segment": 3,
+  "lemma": "שימצא",
+  "talmud": "Avodah Zarah 31b:8 (Bavli: משום שימצא … משום שימצא דשימצא)",
+  "gloss_he": "שם רע שימצא דבר הגורם לשם רע",
+  "gloss_ar": "—",
+  "english": "*Shimtsa*: a bad name. *Shimtsa [de-shimtsa]*: a thing that causes a bad name.",
+  "notes": [
+   "Harkavy n. ה: Avodah Zarah 31b. Harkavy's corrections (p. 350), after Löw: read \"שימצא שם רע. שימצא [דשימצא] דבר הגורם לשם רע\"; the English follows this (checked against the 1887 print: the print lacks דשימצא).",
+   "Arukh, Letter Shin 278 (שמץ): \"*shimtsa* because of the touch of a gentile; *shimtsa de-shimtsa*: a decree on beer for the sake of wine\". Both take it as a taint by association; the Gaon's \"bad name\" is more general. Agrees in part."
+  ],
+  "arukh": "Sefer HeArukh, Letter Shin 278"
+ },
+ {
+  "n": 25,
+  "segment": 3,
+  "lemma": "הדרדורין",
+  "talmud": "Avodah Zarah 32a:5",
+  "gloss_he": "כלים שקובעין אותן בקרקע והיין נשפך ממשפך הגת ובא לתוכן",
+  "gloss_ar": "—",
+  "english": "Vessels that are fixed in the ground; and the wine pours from the spout of the winepress and comes into them.",
+  "notes": [
+   "Harkavy n. ו: Avodah Zarah 32a.",
+   "Rashi: \"small jugs\".",
+   "Arukh: no entry found."
+  ],
+  "arukh": "none found"
+ },
+ {
+  "n": 26,
+  "segment": 3,
+  "lemma": "מאני דפקוסנא",
+  "talmud": "Avodah Zarah 33b:5",
+  "gloss_he": "כך הוא לשון מדוקדק ופירושו כלים מדובקים בפקונסא ובטיית אללך",
+  "gloss_ar": "اللكّ",
+  "english": "So is the exact wording. And its meaning: vessels coated with *pequnsa*; and in Arabic, *al-lakk* (\"lac\").",
+  "notes": [
+   "Harkavy n. ז: Avodah Zarah 33b, \"and so the rest\".",
+   "The Gaon insists on the spelling דפקוסנא (as the Bavli on disk) and then writes פקונסא for the substance (checked against the 1887 print).",
+   "Löw, *Flora* III 271 (Itkin's transcription): Maimonides names *lakka* (לכא) among the red dyes (from Persian *lak*). Lac is the resin of an insect on trees; Löw has no entry for it.",
+   "Rashi: \"of cattle dung\" (?).",
+   "Arukh: no entry found."
+  ],
+  "arukh": "none found"
+ },
+ {
+  "n": 27,
+  "segment": 3,
+  "lemma": "כלי נתר",
+  "talmud": "Avodah Zarah 33b:6",
+  "gloss_he": "בטיית אלשב",
+  "gloss_ar": "الشبّ",
+  "english": "In Arabic, *al-shabb* (\"alum\").",
+  "notes": [
+   "A mineral: no Löw note.",
+   "The Bavli itself explains: כלי מחפורת של צריף. Rashi: \"alum\" (vernacular).",
+   "Arukh, Letter Nun 322 (נתר): first explanation, the Talmud's \"vessels of a pit of *tsarif*\" (referring to Letter Chet 294); alternative (פ\"א): \"vessels coated with *magbiya*, … in the vernacular *alumi*\" (alum). Agrees in part (the alternative)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Nun 322"
+ },
+ {
+  "n": 28,
+  "segment": 3,
+  "lemma": "פתואתא דבי מכסי",
+  "talmud": "Avodah Zarah 33b:8 (Bavli: פתוותא דבי מיכסי)",
+  "gloss_he": "טפיחים שמודדין בהן את היין ובלשון ישמעאלי אלבואטי האחד פתיא אלבאטיה ובי מכסי מדינה היא",
+  "gloss_ar": "البواطي؛ الواحدة الباطية",
+  "english": "Jugs with which they measure the wine; in Arabic, *al-bawāṭī*. The singular: *patya*, [in Arabic] *al-bāṭiya*. And Bei Mikhsi is a town.",
+  "notes": [
+   "*bāṭiya* (باطية), pl. *bawāṭī*: a large wine vessel; a loanword from Aramaic בטיתא (Löw I 127, citing S. Fraenkel). Not a plant: no Löw identification.",
+   "Rashi: \"earthen vessels\"; בי מיכסי \"a place whose ground is hard\".",
+   "Arukh, Letter Peh 658 (פתיא): a vessel, pl. פתיותא, citing this passage; Letter Bet 112: בי מכסי is a place. Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Peh 658; Letter Bet 112"
+ },
+ {
+  "n": 29,
+  "segment": 3,
+  "lemma": "אכטא טיאעא",
+  "talmud": "Avodah Zarah 34b:1 (Bavli: אבטא דטייעי)",
+  "gloss_he": "בכף הוא ובטיית אלמצל אלערבי",
+  "gloss_ar": "المصل العربي",
+  "english": "It is with *kaf*; and in Arabic, *al-maṣl al-ʿarabī* (\"the Arab *maṣl*\", a whey-cheese).",
+  "notes": [
+   "Harkavy n. ח: Avodah Zarah 34b, \"and in ours אבטא דטייעי\". The Gaon insists on כ, so אכטא is his reading (checked against the 1887 print).",
+   "Löw, *Flora* I 113 (Itkin's transcription): \"So read the Gaon. Hark. p. 23, because they explain it by المصل العربى, which is equated with أَقِط, a cheese preparation\"; the *Arukh* s.v. אבטא mentions a dish of flour and herbs soaked in milk and sprinkled with wine.",
+   "Rashi: \"a skin bottle of thick leather\" (the reading אבטא).",
+   "Arukh, Letter Alef 295 (אכטא): \"We found in a responsum of the Gaonim: אכטא טייעא with *kaf*; and they explained: flour and herbs soaked in milk, and libation wine is sprinkled on them.\" The same Geonic tradition. Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Alef 295"
+ },
+ {
+  "n": 30,
+  "segment": 3,
+  "lemma": "קיאסתא דמוריאסא",
+  "talmud": "Avodah Zarah 34b:4 (Bavli: קיסתא דמורייס)",
+  "gloss_he": "היא מדה",
+  "gloss_ar": "—",
+  "english": "It is a measure.",
+  "notes": [
+   "Rashi: \"the name of a measure\".",
+   "Arukh, Letter Kof 339 (קסט): \"a jug; in Arabic it is *qisṭ*\". Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Kof 339"
+ },
+ {
+  "n": 31,
+  "segment": 3,
+  "lemma": "לומא",
+  "talmud": "Avodah Zarah 34b:4 (Bavli: בלומא … בארבעה לומי)",
+  "gloss_he": "זוז שלנחשת ובלשון ישמעאלי פלס",
+  "gloss_ar": "فلس",
+  "english": "A copper *zuz*; and in Arabic, *fals*.",
+  "notes": [
+   "*fals* (فلس): the copper coin.",
+   "Rashi: \"for a *zuz*\".",
+   "Arukh, Letter Lamed 135 (לם): \"a coin\". Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Lamed 135"
+ },
+ {
+  "n": 32,
+  "segment": 4,
+  "lemma": "ביני איטאפי",
+  "talmud": "Avodah Zarah 35b:14 (Bavli: ביני אטפי)",
+  "gloss_he": "בין אלעבקאת בטיית",
+  "gloss_ar": "بين العبقات (؟)",
+  "english": "*Bayna al-ʿabaqāt* (?) in Arabic.",
+  "notes": [
+   "⚠ אלעבקאת: checked against the 1887 print (the print has אלעבקאת); Harkavy n. ט gives only the place (Avodah Zarah 35b). Not identified. A reading אלטבקאת (*al-ṭabaqāt*, \"the layers\") would fit the sense. Not corrected.",
+   "Rashi: \"in the hollows of the cheese\".",
+   "Arukh, Letter Alef 254 (אטיפי): \"folds inside the cheese\". Agrees in part, if the Arabic means \"layers\"."
+  ],
+  "arukh": "Sefer HeArukh, Letter Alef 254"
+ },
+ {
+  "n": 33,
+  "segment": 4,
+  "lemma": "פלטר",
+  "talmud": "Avodah Zarah 35b:18",
+  "gloss_he": "שיושב בביתו ומוכר לחם ומכשירין",
+  "gloss_ar": "—",
+  "english": "One who sits in his house and sells bread; and they declare [it] fit (?).",
+  "notes": [
+   "⚠ ומכשירין: checked against the 1887 print (the print has ומכשירין). The sense is not clear (\"and they permit [his bread]\"?).",
+   "The print has a leaf mark, [ע\"ב], after בביתו.",
+   "Arukh, Letter Peh 171 (פלטר): Musaf he-Arukh, \"in Greek, a seller of fine wheat bread\". Agrees (the Musaf only)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Peh 171"
+ },
+ {
+  "n": 34,
+  "segment": 4,
+  "lemma": "האי גוי דשדא סיכתא לאתונא",
+  "talmud": "Avodah Zarah 38a:9 (Bavli: האי גוי דשדא סיכתא לאתונא וקבר בה ישראל קרא)",
+  "gloss_he": "זה הגוי שהפיל גבבה לכבשן להוקיד ובא ישראל וקבר דלעת באותה האור",
+  "gloss_ar": "—",
+  "english": "This is the gentile who threw stubble into the furnace to kindle [it]; and an Israelite came and buried a gourd in that fire.",
+  "notes": [
+   "Harkavy n. י: Avodah Zarah 38a.",
+   "The Gaon takes סיכתא as stubble or kindling (גבבה). Rashi: a peg, put in the oven to dry it.",
+   "Löw, *Flora* I 542 (Itkin's transcription): Mishnaic דלעת (Aramaic קרא) is probably the bottle gourd, *Lagenaria vulgaris*.",
+   "Arukh: no entry for סיכתא in this passage found."
+  ],
+  "arukh": "none found"
+ },
+ {
+  "n": 35,
+  "segment": 4,
+  "lemma": "תונא היא המטליא היא פסיליא היא שעיתא",
+  "talmud": "Avodah Zarah 38b:8 (Bavli: תניא: היא המטליא היא פשליא היא שיעתא)",
+  "gloss_he": "למאי עבדי לה כי נפקי מבי מסחותא למיקר עושין אותה כשיוצאין מן בית המרחץ להצטנן בה ומפורש",
+  "gloss_ar": "—",
+  "english": "\"It was taught: it is the *matlya*, it is the *pesilya*, it is the *sheʿita*.\" \"For what do they make it? When they come out of the bathhouse, to cool off.\" They make it when they come out of the bathhouse, to cool themselves with it. And it is explained [as follows]:",
+  "notes": [
+   "⚠ תונא: checked against the 1887 print (the print has תונא). Harkavy n. יא: Avodah Zarah 38b, \"there it reads תניא\".",
+   "Variant: the Aramaic sentence למאי עבדי לה כי נפקי מבי מסחותא למיקר is not in the Bavli on disk. It is the Gaon's text of the baraita or his own Aramaic.",
+   "Arukh, Letter Mem 164 (מטליא) cites the baraita without explanation; Letter Shin 328 refers to it."
+  ],
+  "arukh": "Sefer HeArukh, Letter Mem 164 (quotation only)"
+ },
+ {
+  "n": 36,
+  "segment": 4,
+  "lemma": "מתני בזר שבלילתא",
+  "talmud": "Avodah Zarah 38b:9 (Bavli: מייתו ביזרא דכרפסא וביזרא דכיתנא וביזרא דשבלילתא)",
+  "gloss_he": "זרע תלתן בטיית חולכה",
+  "gloss_ar": "حلكة [read حلبة]",
+  "english": "\"They bring [read מיתו] fenugreek seed\": the seed of *tiltan*; in Arabic, *ḥulka* [read *ḥulba*].",
+  "notes": [
+   "⚠ מתני and חולכה: checked against the 1887 print (the print has both). Harkavy's corrections (p. 350): read \"מיתו בזר וכו' בטיית חולבה\". The Bavli has מייתו; the Arabic name of fenugreek is حلبة (*ḥulba*). The gloss is left as printed; the English follows the correction.",
+   "Order: the Bavli lists celery seed (ביזרא דכרפסא) first; the print of the Gaon does not have it either. Löw II 236 cites \"Gaon. Hark. 23\" only for the explanation of ביזרא as seed.",
+   "Löw, *Flora* II 475 (Itkin's transcription): Mishnaic תלתן, Babylonian Aramaic שבלילתא, is fenugreek, *Trigonella foenum-graecum*, Arabic حُلْبَة. Löw IV 160 lists the Gaonic gloss: שבלילתא = תלתן = Arabic *ḥulba* (II 478, 480).",
+   "cf. Sherira, entry 33 (שבלילתא: \"*tiltan*, and it is *ḥulba*\").",
+   "Rashi: fenugreek (vernacular), \"and it is תלתן\".",
+   "Arukh, Letter Mem 22 (מגביא), in the Musaf he-Arukh only: \"שבלילתא … it is תלתן\". Agrees (the Musaf only)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Mem 22 (Musaf he-Arukh)"
+ },
+ {
+  "n": 37,
+  "segment": 4,
+  "lemma": "בזר כיתאנא",
+  "talmud": "Avodah Zarah 38b:9 (Bavli: וביזרא דכיתנא)",
+  "gloss_he": "זרע פשתן",
+  "gloss_ar": "—",
+  "english": "Flaxseed.",
+  "notes": [
+   "Löw, *Flora* II 208 (Itkin's transcription): פשתן, Aramaic כיתנא, is cultivated flax, *Linum usitatissimum*. Löw IV 159 lists the Gaonic כיתאני (Arabic *kattān*).",
+   "cf. Sherira, entry 82 (כיתאני: linen rags).",
+   "Arukh: no explanation to compare."
+  ],
+  "arukh": "none found"
+ },
+ {
+  "n": 38,
+  "segment": 4,
+  "lemma": "ותארו",
+  "talmud": "Avodah Zarah 38b:9 (Bavli: ותרו להו בהדי הדדי בפשורי)",
+  "gloss_he": "ושורין אותן במים וסם שיש להן",
+  "gloss_ar": "—",
+  "english": "And they soak them in water; and [with] a drug (?) that they have.",
+  "notes": [
+   "⚠ checked against the 1887 print (the print has ותארו ושורין … וסם שיש להן). ותארו is taken as the Gaon's Aramaic lemma (= Bavli ותרו); it could also be Hebrew \"and its description\". The clause וסם שיש להן is unclear.",
+   "Rashi: \"they soak them in water\".",
+   "Arukh, Letter Tav 183 (תר, \"to soak\") cites this passage (ותרו בהו גרגישתא). Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Tav 183"
+ },
+ {
+  "n": 39,
+  "segment": 4,
+  "lemma": "ומיתו חצבי חיוארי וטחו בהו גרגישתא ומדבקי בהו ועד דנפקי מבי בני מלבליב ואכלי ליה",
+  "talmud": "Avodah Zarah 38b:9 (Bavli: ומייתי חצבי חדתי ומלו להו מיא, ותרו בהו גרגישתא ומדבקין ביה, ועיילין לבי בני אדנפקי מלבלבי ואכלי מינייהו)",
+  "gloss_he": "מביאין חצבין שהן כדין לבנות וטחין אותן באדמה שמעורב בה סממנין ומדבקין בה מאותו זרע תלתן וזרע פשתן ועד שיוצאין מבית המרחץ מלבלב ואוכלין אותו ומצנן אותן מצפרני רגליהן ועד שער ראשיהן",
+  "gloss_ar": "—",
+  "english": "\"They bring white jars and smear clay on them and stick [the seeds] on them, and by the time they come out of the bathhouse it sprouts, and they eat it\": they bring *ḥatsavin*, which are white jars, and smear them with earth with which drugs are mixed, and stick on it some of that fenugreek seed and flaxseed; and by the time they come out of the bathhouse it sprouts, and they eat it; and it cools them from the nails of their feet to the hair of their heads.",
+  "notes": [
+   "Variants (checked against the 1887 print): the Gaon has חצבי חיוארי (\"white jars\") for the Bavli's חצבי חדתי (\"new jars\"), and וטחו for ותרו; he has no ומלו להו מיא. The end (מצנן אותן …) answers the Bavli's וקיירי מבינתא דרישייהו עד טופרא דכרעייהו.",
+   "Rashi: גרגישתא is clay (vernacular).",
+   "Arukh, Letter Gimel 351 (גרגשתא): \"pure earth with no admixture, from which earthen vessels are made\", citing this passage. The Gaon has earth mixed with drugs. Agrees in part."
+  ],
+  "arukh": "Sefer HeArukh, Letter Gimel 351"
+ },
+ {
+  "n": 40,
+  "segment": 4,
+  "lemma": "[comment]",
+  "talmud": "Avodah Zarah 39a:3 (the fish names: אקונס ואפונס, כטספטייס ואכספטייס ואטונס)",
+  "gloss_he": "וכל אותן הדגין הזכורין כאן לשון יוני הן ואין אנו מכירין בהן ואמרו כי ברומי נודעין הן",
+  "gloss_ar": "—",
+  "english": "And all those fish that are mentioned here are [named in] Greek, and we do not know them; and they say that they are known in Rome.",
+  "notes": [
+   "A running remark on the list of fish in the baraita, not a glossary entry. Harkavy n. יב (p. 23): Avodah Zarah 39a.",
+   "Harkavy's notes (p. 350): Samuel ibn Naghrela's Arabic laws of slaughter (MS Oxford, Neubauer 793) cite this very sentence from Rav Hai's *Sharḥ alfāẓ ʿAvodah Zarah* (after *Ha-Mazkir* 4, p. 107); and by \"they say … known in Rome\" the Gaon perhaps means R. Elʿazar of Spain, whom Ibn Naghrela cites there.",
+   "Animals: no Löw note.",
+   "Arukh: no passage to compare."
+  ],
+  "arukh": "none"
+ },
+ {
+  "n": 41,
+  "segment": 4,
+  "lemma": "חזקתן אין באין אלא מפלוסי ואספמיא",
+  "talmud": "Avodah Zarah 39a:4 (Bavli: חזקתן אינן באים אלא מפלוסא ואספמיא)",
+  "gloss_he": "מקומותיהן",
+  "gloss_ar": "—",
+  "english": "\"Their presumption is that they come only from Pelusium and Spain\": [these are] places [read מקומות הן].",
+  "notes": [
+   "checked against the 1887 print: the print has מקומותיהן (\"their places\"). Harkavy n. יג: \"it seems one should read מקומות הן\" (\"they are places\"). The English follows Harkavy.",
+   "Rashi: \"and no unclean fish are found there\".",
+   "Arukh: no explanation found."
+  ],
+  "arukh": "none found"
+ },
+ {
+  "n": 42,
+  "segment": 4,
+  "lemma": "כילבית",
+  "talmud": "Avodah Zarah 39b:19; 40a:1 (and Mishnah, 35b:10: כלבית)",
+  "gloss_he": "דג קטן מאד",
+  "gloss_ar": "—",
+  "english": "A very small fish.",
+  "notes": [
+   "Harkavy n. יד: Avodah Zarah 39b.",
+   "An animal: no Löw note.",
+   "Arukh: no entry found."
+  ],
+  "arukh": "none found"
+ },
+ {
+  "n": 43,
+  "segment": 5,
+  "lemma": "פרא ופלמודא",
+  "talmud": "Avodah Zarah 40a:2 (Bavli: בארא ופלמודא)",
+  "gloss_he": "הראשון בריש והשני בדלת והן שני מינין מן הדגין בבבל וראשיהן דומין לראשי דגים טמאים",
+  "gloss_ar": "—",
+  "english": "The first with *resh* and the second with *dalet*. And they are two kinds of fish in Babylonia, whose heads are like the heads of unclean fish.",
+  "notes": [
+   "The Gaon fixes the spelling: פרא with ר, פלמודא with ד (checked against the 1887 print). Harkavy n. טו: Avodah Zarah 40a, \"in ours בארא\".",
+   "Animals: no Löw note.",
+   "Arukh, Letter Peh 187 (פלמוד) reads בפדא ופלמודא (ד in the first word, against the Gaon); the Musaf he-Arukh: \"a kind of fish, like the tunny\", and notes the reading בארא. Agrees in part (kinds of fish; the reading differs)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Peh 187"
+ },
+ {
+  "n": 44,
+  "segment": 6,
+  "lemma": "מעיקרא סבור אישתיאמא בעלמא",
+  "talmud": "Avodah Zarah 41a:7 (Bavli: מעיקרא סבור אישתיימא בעלמא)",
+  "gloss_he": "אפוטרופוס שבידו מפתחות וחותמות ושומר פירות וכלים ואוצרות שלבעל הבית נקרא איש תיאמא",
+  "gloss_ar": "—",
+  "english": "\"At first he thought [it was] a mere *ishtiyama*\": a steward in whose hand are the keys and the seals, and who guards the produce, the vessels and the storehouses of the householder, is called *ishtiyama*.",
+  "notes": [
+   "checked against the 1887 print: the print has איש תיאמא in two words at the end of the gloss. Harkavy's corrections (p. 350): read אישתיאמא as one word, \"which is found also in Syriac\". Harkavy n. טז: Avodah Zarah 41a.",
+   "Rashi: \"an agent who carries the seal of the one who sent him\".",
+   "Arukh, Letter Alef 994 (אשתיאמא): \"a keeper of the king's seal\". Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Alef 994"
+ },
+ {
+  "n": 45,
+  "segment": 6,
+  "lemma": "והוא דנקיט גריוא בידה",
+  "talmud": "Avodah Zarah 43a:5 (Bavli: והוא דנקיט גריוא וקא כייל)",
+  "gloss_he": "פירושו כי צורת סרפס כאדם שיש בידו קנה המדה לחלק את העולם ולנהגו",
+  "gloss_ar": "—",
+  "english": "\"And that he holds a *griva* (measure) in his hand\": its meaning is that the image of Serapis is like a man who has in his hand the measuring reed, to divide the world and to lead it.",
+  "notes": [
+   "Harkavy n. א (p. 24): Avodah Zarah 43a. The print has a leaf mark, [דף כג], after המדה.",
+   "Rashi: forbidden \"because of Joseph\".",
+   "Arukh, Letter Samekh 430 (סראפיס): an idol that the Egyptians made for a king named Serapis; it does not explain the measure. No passage to compare on this point."
+  ],
+  "arukh": "Sefer HeArukh, Letter Samekh 430"
+ },
+ {
+  "n": 46,
+  "segment": 7,
+  "lemma": "ונותנו לתפוח",
+  "talmud": "Mishnah Avodah Zarah 4:10 = Bavli 55a:11 (Bavli: ונותן לתפוח)",
+  "gloss_he": "כלי הוא כמה ששנינו תפוח היה אצל המזבח שנוטלין מן הגת ענבים הדושות והמשקה שיצא מהן נותנין אותן לתפוח להקיש עליו בקורה",
+  "gloss_ar": "—",
+  "english": "It is a vessel, as we learnt: \"there was a *tappuaḥ* (heap) by the altar\". For they take from the winepress the trodden grapes and the liquid that came out of them, and they put them on the *tappuaḥ*, to press on it with the beam.",
+  "notes": [
+   "Harkavy n. ב: Avodah Zarah 55a; n. ג: Mishnah Tamid 2:1. On disk the words are Mishnah Tamid 2:2, ותפוח היה באמצע המזבח (\"in the middle of the altar\"; the Gaon: \"by the altar\").",
+   "Löw, *Flora* III 213 (Itkin's transcription): the heap of grapes is called *tappūaḥ* (Az. 4, 8; b. 55a); \"the Gaonic explanation, 'vessel', is imprecise (Gaon Hark. 24)\". Not a plant identification.",
+   "Rashi: \"the heap of grapes under the beam\".",
+   "Arukh, Letter Tav 152 (תפוח): \"a heap of grapes is called *tappuaḥ*\". Agrees in part (the Gaon also calls it a vessel)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Tav 152"
+ },
+ {
+  "n": 47,
+  "segment": 7,
+  "lemma": "נעוא",
+  "talmud": "Avodah Zarah 74b:8 (Bavli: דרש רבא: נעוה ארתחו)",
+  "gloss_he": "הוא כמו רהט ליין ונקרא בטיית בבבל אלנעו",
+  "gloss_ar": "النعو",
+  "english": "It is like a trough (*rahat*) for the wine; and it is called in Arabic in Babylonia *al-naʿw*.",
+  "notes": [
+   "Harkavy n. ד: Avodah Zarah 74b.",
+   "רהט: the watering trough of Genesis 30:38.",
+   "Rashi: \"the winepress\" (נעוה = the press).",
+   "Arukh, Letter Nun 182 (נעו): a winepress (Musaf German heading), with the Targum יטפון נעווייא for \"the vats shall overflow\" (Joel 2:24). Agrees in part (a vat or press)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Nun 182"
+ },
+ {
+  "n": 48,
+  "segment": 8,
+  "lemma": "קנישקיז",
+  "talmud": "Avodah Zarah 72b:11 (Bavli: קנישקנין)",
+  "gloss_he": "בזין ואמרו כי הוא כלי אחד שיש בו דדין דגמת מה ששנינו עשה שנים עשר דד לכיור ובטיית בזל והכלי ביד ישראל או שהוא תלוי ובא גוי ושתה מדד זה וישראל מדד אחר אם קדם ישראל וחתך משתהו מותר שאין בא אליו ממה שמשכו גוי במציצתו כלום אבל אם קדם גוי וחתך הרי בא לפיו ממציצת הגוי ואסור",
+  "gloss_ar": "بزل",
+  "english": "With *zayin*. And they said that it is one vessel that has spouts, like what we learnt: \"he made twelve spouts for the laver\"; in Arabic, *bazl* (\"tapping, spout\"). The vessel is in the hand of an Israelite, or it is hung up; and a gentile came and drank from this spout and the Israelite from another spout. If the Israelite stopped his drinking first, it is permitted, for nothing of what the gentile drew by his sucking comes to him. But if the gentile stopped first, then [wine] from the gentile's sucking comes into his mouth, and it is forbidden.",
+  "notes": [
+   "The Gaon fixes the spelling with ז (קנישקיז, against the Bavli's קנישקנין), so it is his reading (checked against the 1887 print). Harkavy n. ה: Avodah Zarah 72b.",
+   "Harkavy n. ו: Mishnah Yoma 3:10, בן קטין עשה שנים עשר דד לכיור (checked on disk).",
+   "Order: 72b comes after 74b (entry 46).",
+   "Rashi: a wide vessel with two or three tubes from which several people can drink together.",
+   "Arukh, Letter Kof 328 (קנישקין): \"a cup … from which come out two thin tubes\". Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Kof 328"
+ },
+ {
+  "n": 49,
+  "segment": 8,
+  "lemma": "מר יהודה ובטי בר טובי הוו יתבי קמיה דשבור מלכא",
+  "talmud": "Avodah Zarah 76b:3 (Bavli: מר יהודה ובאטי בר טובי); the answer cites Kiddushin 70b:10",
+  "gloss_he": "והזכרתם כי כתבנו אל פאס כי הוא ממזר ומעשה שלהן כי שלח אליהן שאבור מלכא שתי זונות ושאלת הישנו לזה בתלמוד אם בהעתקה וכך יש בעשרה יוחסין כי באטי בר טובי ברמות רוחיה לא קביל גיטא דחירותא והכריזו עליו כי עבד הוא ומעשה שלהן גמירי ליה רבנן בקבלה ואינו בתלמוד. ויי' יפתח לך שערי חכמה. שבט שנת א\"ש\"ד",
+  "gloss_ar": "—",
+  "english": "\"Mar Yehudah and Bati bar Tobi were sitting before King Shapur.\" You mentioned that we had written to Fez that he is a *mamzer*, and their story: that King Shapur sent them two harlots. And you asked whether this is in the Talmud or in the tradition. And so it is in [the chapter] *ʿAsarah yuḥasin*: that Bati bar Tobi in his haughtiness did not accept a writ of manumission, and they proclaimed about him that he is a slave. And their story the Rabbis learned by tradition, and it is not in the Talmud. And may the Lord open for you the gates of wisdom. Shevat of the year 1304 [993].",
+  "notes": [
+   "Not a glossary entry: the answer to a question of the addressee, then the closing formula and the date. The lemma is kept as the Talmud's words because the answer starts from them. Harkavy n. ז: Avodah Zarah 76b.",
+   "Harkavy n. ח: Kiddushin 70b. On disk: Kiddushin 70b:10, בטי בר טוביה ברמות רוחא לא שקיל גיטא דחירותא. The Talmud calls him a slave; the addressee had \"*mamzer*\".",
+   "Date: א\"ש\"ד = 1304 of the Seleucid era. Harkavy n. ט: \"of the [era of] contracts, 993 CE\". Shevat 1304 fell in January–February 993.",
+   "Harkavy's notes (p. 350): the story of Bati bar Tobi is also cited at the end of *Teshuvot ha-Geonim* (Berlin), f. 41a, in the name of the respondent's father, \"Abba Mari Mar bar Rav Tsadoq, head of the academy\".",
+   "\"We wrote to Fez\" (כתבנו אל פאס): the Gaon had written to Fez before; the present addressee is not named.",
+   "Arukh: no passage to compare."
+  ],
+  "arukh": "none"
+ }
+]

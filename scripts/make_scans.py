@@ -4,7 +4,11 @@ proofreading (config.PAGES_DIR: Epstein's pp. 7-12 as p007.png ... p012.png).
 Rights option (a) of PLAN.md: only the Geonic text is shown. Each image is cut at the first full-width rule of the
 page, so Epstein's Hebrew rendering and his notes (below the rule) are not reproduced.
 
-  py -3.13 -I scripts/make_scans.py            (all pages; existing files are made again)
+Part 2: Harkavy's pp. 22-24 (config.SCAN_STEMS2), rendered from the HebrewBooks PDF (config.HARKAVY_PDF, PDF page =
+printed page + 27) at 150 dpi, whole pages (Harkavy's text and notes are public domain).
+
+  py -3.13 -I scripts/make_scans.py            (Part 1's pages; existing files are made again)
+  py -3.13 -I scripts/make_scans.py harkavy    (Part 2's pages)
 """
 import sys
 from pathlib import Path
@@ -31,7 +35,23 @@ def rule_row(im):
     sys.exit("no rule found")
 
 
+def harkavy():
+    import io
+    import pymupdf
+    OUT.mkdir(parents=True, exist_ok=True)
+    doc = pymupdf.open(config.HARKAVY_PDF)
+    for stem in config.SCAN_STEMS2:
+        pix = doc[int(stem[1:]) + 27 - 1].get_pixmap(dpi=150, colorspace=pymupdf.csGRAY)
+        im = Image.open(io.BytesIO(pix.tobytes("png"))).convert("L")
+        im = im.resize((900, round(im.height * 900 / im.width)), Image.LANCZOS)
+        out = OUT / f"{stem}.jpg"
+        im.save(out, quality=70, optimize=True, progressive=True)
+        print(f"{out.name}: {im.size}, {out.stat().st_size // 1024} KB")
+
+
 def main():
+    if sys.argv[1:] == ["harkavy"]:
+        return harkavy()
     OUT.mkdir(parents=True, exist_ok=True)
     for stem in config.SCAN_STEMS:
         im = Image.open(Path(config.PAGES_DIR) / f"{stem}.png").convert("L")

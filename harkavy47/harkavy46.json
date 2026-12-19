@@ -1,0 +1,136 @@
+[
+ {
+  "n": 1,
+  "segment": 1,
+  "lemma": "מוסרדי ומיהרקאני טריאסקי ומהרוז",
+  "pre_he": "ואלו אידיהן של פרסיים אשר הוזכרו",
+  "talmud": "Avodah Zarah 11b:7 (Bavli: מוטרדי וטוריסקי מוהרנקי ומוהרין)",
+  "gloss_he": "ועכשו מוסרדי וטריאסקי אינן נוהגין",
+  "gloss_ar": "—",
+  "english": "And these are the festivals of the Persians that were mentioned: *Musardi* and *Mihraqani*, *Ṭiryasqi* and *Mahruz*. And now *Musardi* and *Ṭiryasqi* are not observed.",
+  "notes": [
+   "Item ג in the print (p. 22, \"סימן מו. ג.\"): the first of the manuscript's section letters in this commentary; no. 47 goes on with ד. Harkavy n. ה: \"In the margin of the leaf is marked ס'.\"",
+   "Harkavy n. ו: Avodah Zarah 11b, \"with changes and in reverse order; and see the *Arukh*\". On disk (Avodah Zarah 11b:7): \"and of the Persians, what? מוטרדי וטוריסקי מוהרנקי ומוהרין\". The Gaon's order is *Musardi*, *Mihraqani*, *Ṭiryasqi*, *Mahruz*; his *Musardi* has ס for the Bavli's ט (checked against the 1887 print (p. 22)).",
+   "Harkavy's notes (p. 350), on no. 46: on the names of the Persian festivals see N. Brüll's *Jahrbücher* I, pp. 166–167 (printed \"7—166\"); *He-Ḥaluts* 7, p. 51; Levy's dictionary; and Kohut, *Arukh ha-Shalem*, s.v. אקניתא. \"The correct readings found in this responsum, and the Gaon's explanation, will correct their words there\"; and R. Ḥananel, it seems, took his commentary on this place from this responsum.",
+   "R. Ḥananel on Avodah Zarah 11b (on disk): \"מוסרדי ומהרקני תיריסקי (מהרוז) [מוהרין]: these are the festival days of the Persians\", with the Gaon's ס in מוסרדי and his order.",
+   "*Musardi* and *Ṭiryasqi*: no identification is offered here. The Gaon himself says that they were no longer kept in his day.",
+   "Rashi: \"names of their fixed festival days, which they have every year\".",
+   "Arukh, Letter Mem 379 (מסרדי) reads \"מסרדי וטורייסקי מוהרקני ומירון: names of the idolatry of the gentiles\" (the *Musaf he-Arukh*: \"in our texts מוטרדי\"); its מסרדי and מוהרקני are the Gaon's readings. Letter Tet 225 (טורסקי): \"names of the festival days of the Persians\". Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Mem 379; Letter Tet 225"
+ },
+ {
+  "n": 2,
+  "segment": 1,
+  "lemma": "מהרקאני",
+  "pre_he": "אבל",
+  "talmud": "Avodah Zarah 11b:7 (Bavli: מוהרנקי)",
+  "gloss_he": "עד עכשו אלו הדילומיים נותנין בם בבבל ונקראין מהרגאן בראש הקיץ ובראש החורף.",
+  "gloss_ar": "مهرجان",
+  "english": "But *Mihraqani*: until now these Daylamites observe [read נוהגין] them in Babylonia; and they are called *mihrajān*, at the beginning of the summer and at the beginning of the winter.",
+  "notes": [
+   "נותנין: checked against the 1887 print (p. 22). Harkavy n. ז: \"it seems one should read נוהגין\" (\"observe\"). The English follows Harkavy.",
+   "מהרגאן is the Arabic form *mihrajān* (مهرجان) of Persian *Mihragān* (مهرگان), the autumn festival of the month and the god Mihr; the Gaon writes ג for Arabic *jīm*. From memory, to check. Harkavy's notes (p. 350): on *Mihraqani* see at length Vullers, *Lexicon Persico-Latinum* II, 1239; and al-Masʿūdī, the Arab writer of the days of Rav Saadia Gaon, gives a Persian legend of the origin of this festival (*Murūj al-dhahab* III, 404).",
+   "⚠ \"At the beginning of the summer and at the beginning of the winter\": Mihragān is an autumn festival. Two feasts of this name, or the Gaon's own reckoning of the seasons, may be meant; not settled.",
+   "The Daylamites (הדילומיים; Arabic *al-Daylam*, الديلم), the people of the mountains south-west of the Caspian. The Buyid rulers of Baghdad from 945 were Daylamites, so in the Gaon's day they were the masters of Babylonia. From memory, to check.",
+   "R. Ḥananel on Avodah Zarah 11b (on disk) reads מהרקני, as the Gaon.",
+   "Arukh, Letter Mem 379 reads מוהרקני (the Gaon's form) but does not explain it. No passage to compare."
+  ],
+  "arukh": "Sefer HeArukh, Letter Mem 379 (reading only)"
+ },
+ {
+  "n": 3,
+  "segment": 1,
+  "lemma": "ומהרוז",
+  "talmud": "Avodah Zarah 11b:7 (Bavli: ומוהרין)",
+  "gloss_he": "הוא יום החודש מלה מפורסמת בלשון פרסי",
+  "gloss_ar": "—",
+  "english": "And *Mahruz* is \"the day of the new\" (*yom ha-ḥodesh*), a well-known word in Persian.",
+  "notes": [
+   "מהרוז: checked against the 1887 print (p. 22). The Bavli has מוהרין; R. Ḥananel (on disk) has (מהרוז) [מוהרין], that is, the Gaon's reading, corrected by Sefaria's editors to the Bavli's.",
+   "⚠ יום החודש: \"the day of the new [year]\" or \"the day of the new moon\". The Gaon's \"well-known word in Persian\" is most likely *Nawrūz* (نوروز, \"new day\"), the Persian New Year; יום החודש would then render the Persian (*rūz* \"day\", *naw* \"new\"), and מהרוז would be a copyist's form of נורוז. From memory, to check.",
+   "Harkavy's notes (p. 350): as cited in the *Revue des études juives* (XV, 137), Lagarde held that מהרוז (מוהרין) should be read פוהרין, and that this is Purim, which the Jews took from the Persians. Harkavy rejects this sharply (\"here too the adversary opens his mouth against us in his folly!\").",
+   "Arukh, Letter Mem 379 reads ומירון and does not explain it. No passage to compare."
+  ],
+  "arukh": "Sefer HeArukh, Letter Mem 379 (reading only)"
+ },
+ {
+  "n": 4,
+  "segment": 1,
+  "lemma": "ארמאיי דבאלא",
+  "talmud": "Avodah Zarah 11b:7 (Bavli: ודרומאי דבבלאי)",
+  "gloss_he": "הם גוים שבשדות ושבמדברות כאשר תאמר תורבאלא היו להן ימי אד שנוהגין הן בהן",
+  "gloss_ar": "—",
+  "english": "*Aramaʾei de-Bala*: they are gentiles of the fields and of the deserts, as you say *turbala* (\"the wild ox\"). They had festival days that they kept:",
+  "notes": [
+   "Checked against the 1887 print (p. 22): the print has ארמאיי דבאלא. Harkavy n. ח: \"There, in ours, it reads רומאי דבבלאי! And this [reading of the Gaon] is cited from R. Ḥananel in its place; and in *Dikdukei Soferim* slight variants are found for this place, for the worse.\" On disk: Bavli ודרומאי דבבלאי; R. Ḥananel, \"ימי אידיהן דארמאי באלא, which are they? Explanation: idolaters of the fields\", the Gaon's reading and explanation.",
+   "*Bala* (באלא) is \"the wild, the open country\": the Bavli has עזי דבאלא, \"goats of the wild\" (Chullin 80a:13), and the Targum renders the wild ox (תאו) by תורבלא (Chullin 80a:19). So the Gaon's \"as you say *turbala*\" explains the word by the Targum's name of the wild ox.",
+   "\"Arameans\" (ארמאיי) here means the pagan villagers of Babylonia, as often in the Talmud.",
+   "Arukh, Letter Ayin 73 (עז), on עיזי דבאלא: \"of the open country, found in the wilderness; another reading דברא\"; the *Musaf he-Arukh*: \"באלא is a forest, and so תורבלא, a forest ox\". The same explanation of the word. Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Ayin 73"
+ },
+ {
+  "n": 5,
+  "segment": 1,
+  "lemma": "יום מוהרי",
+  "talmud": "Avodah Zarah 11b:7 (Bavli: מוהרנקי)",
+  "gloss_he": "שנותנין חותמות בשידוכי אשה",
+  "gloss_ar": "—",
+  "english": "The day of *mohri*: on which they give seals at the betrothals of a woman.",
+  "notes": [
+   "The Bavli's list of the festivals of the Arameans of Babylonia begins with מוהרנקי; the Gaon's *mohri* is a separate name (checked against the 1887 print (p. 22)).",
+   "The Gaon derives it from \"seal\": Persian *muhr* (مهر), \"seal\". Arabic and Persian *mahr* (مهر) is the bride-price, which may lie behind \"the betrothals of a woman\". From memory, to check.",
+   "Arukh: no entry for מוהרי in this sense found."
+  ],
+  "arukh": "none found"
+ },
+ {
+  "n": 6,
+  "segment": 1,
+  "lemma": "וימי אקניאתא",
+  "talmud": "Avodah Zarah 11b:7 (Bavli: ואקניתא)",
+  "gloss_he": "יום שאדם קונה שדהו אותו היום עשאוהו יום טוב ובאין ושותין אצלו ומזמרין לע\"ז עד שמעמידין",
+  "gloss_ar": "—",
+  "english": "And the days of *aqnayata*: the day on which a man acquires his field. That day they made a festival, and they come and drink at his [house], and sing to the idol, until they stop (?).",
+  "notes": [
+   "אקניאתא: checked against the 1887 print (p. 22); the Bavli has ואקניתא. The Gaon derives it from קנה, \"to acquire\" (Aramaic *qinyana*, acquisition).",
+   "⚠ שמעמידין: checked against the print. Harkavy n. ט: \"It seems that the meaning is that they stop and rest.\" The English follows Harkavy, with a question mark.",
+   "Harkavy's notes (p. 350) point to Kohut, *Arukh ha-Shalem*, s.v. אקניתא, which this responsum corrects.",
+   "Arukh: no entry for אקניתא found."
+  ],
+  "arukh": "none found"
+ },
+ {
+  "n": 7,
+  "segment": 1,
+  "lemma": "כגוני",
+  "talmud": "Avodah Zarah 11b:7 (Bavli: בחנוני)",
+  "gloss_he": "יום ביאת חדש כאנון כי בו נכנסין לבתיהן ומתקבצין כולן שהיו נפרדין בבד זה כאן וזה כאן",
+  "gloss_ar": "كانون",
+  "english": "*Kanoni* [read כנוני]: the day of the coming of the month *Kānūn*; for on it they come into their houses, and all of them gather, who had been scattered apart (?), this one here and that one there.",
+  "notes": [
+   "⚠ כגוני: Harkavy n. י: \"The ג is doubtful; read כנוני, as in R. Ḥananel's commentary there.\" In the scan the second letter looks like נ. On disk R. Ḥananel has כנוני. Harkavy: \"Accordingly the explanation 'the day of the coming of the month *Kānūn*' fits well: two months of the Syrians are called by this name, and they correspond to December and January. In our Gemara there, בחנוני is apparently corrupted from כאנוני.\"",
+   "*Kānūn* (كانون): the Syriac and Arabic name of two winter months, *Kānūn* I and *Kānūn* II (December and January).",
+   "⚠ בבד: checked against the print (בבד). Taken as \"apart\" (בבדד?); not certain. The print has a leaf mark of the manuscript, [ע\"ב], after this word.",
+   "Arukh, Letter Kaf 185 (כנן) gives Arabic כאנון, but for a brazier, not for the month or this passage. No entry for כנוני or בחנוני found."
+  ],
+  "arukh": "none found"
+ },
+ {
+  "n": 8,
+  "segment": 1,
+  "lemma": "ועיסרי פאדר",
+  "talmud": "Avodah Zarah 11b:7 (Bavli: ועשר באדר)",
+  "gloss_he": "יום שמעשרין מעשרות לשומרים את בגדיהן כי יוצאין היו אלה ארמאיי דבלא לשקוד על דרכים ולשדוד ומושיבין מקצתן על כליהם לשמרן וכשבאין בביתם נותנין מעשר לשומרין ועושין יום טוב:",
+  "gloss_ar": "—",
+  "english": "And *ʿisrei padar*: the day on which they give tithes to those who guard their garments. For these *Aramaʾei de-Bala* used to go out to lie in wait on the roads and to rob, and they would station some of them over their goods to guard them; and when they come [back] to their houses, they give a tithe to the guards and make a festival.",
+  "notes": [
+   "⚠ פאדר: checked against the print (ועיסרי פאדר). Harkavy n. יא: \"In ours, in the Gemara there, ועשר באדר ('and the tenth of Adar'); and in R. Ḥananel's commentary as the reading of our manuscript.\" On disk R. Ḥananel has ועיסרי באדר. The Gaon takes עיסרי as \"tithes\" (Aramaic *ʿisrei*); his פאדר is not explained, and may be a copyist's form of באדר.",
+   "ארמאיי דבלא: so the print, without the א of דבאלא in entry 4.",
+   "Rashi: \"on the tenth of Adar\".",
+   "Arukh: no entry for this festival found."
+  ],
+  "arukh": "none found"
+ }
+]

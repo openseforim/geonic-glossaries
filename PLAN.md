@@ -156,3 +156,14 @@ The glossary is a table, so each row is one entry:
     `glossary.before-19dec.json`.
 - **Not settled:** Epstein's notes on pp. 9–12 go by line; the entries cite them as "n. to l. N". Unify the form
   before the build.
+- **Part 2 published (19-Dec-2026):** Rav Hai Gaon on Avodah Zarah, Harkavy nos. 46–47, 57 entries
+  (`part-02.html`; anchors `#h46-1` … `#h47-49`; table `docs/data/geonic-glossaries-hai-avodah-zarah.*`).
+  - No. 46 (Persian festivals, Avodah Zarah 11b) translated: 8 entries (`harkavy47/harkavy46.json`, checked against
+    the print p. 22; Harkavy's notes ה–יא and his end-note p. 350 translated). Open: *Musardi* and *Ṭiryasqi* not
+    identified; יום החודש (Nawrūz?), שמעמידין, כגוני/בבד, פאדר, and "beginning of summer and winter" for Mihragān
+    carry ⚠. The Persian identifications are from memory, marked "to check".
+  - No. 47: entry 3 now reads "[read *al-thayyil*]", on Harkavy's correction אלתׄיל; entry 49's date is [993].
+  - *Arukh*, Part 2: agrees 21, in part 9, disagrees 4, no entry or no passage 23.
+  - Page images: Harkavy pp. 22–24 whole (`docs/scans/p022`–`p024.jpg`, `scripts/make_scans.py harkavy`).
+  - Citations in the notes of both parts are now `a.ref` links that open the site's pop-up (Talmud, Rashi,
+    R. Ḥananel, Onkelos by `glossary_data.py`; Bible and Mishnah by `oskit.cite`). The *Arukh* links are unchanged.
