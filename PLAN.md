@@ -167,3 +167,22 @@ The glossary is a table, so each row is one entry:
   - Page images: Harkavy pp. 22–24 whole (`docs/scans/p022`–`p024.jpg`, `scripts/make_scans.py harkavy`).
   - Citations in the notes of both parts are now `a.ref` links that open the site's pop-up (Talmud, Rashi,
     R. Ḥananel, Onkelos by `glossary_data.py`; Bible and Mishnah by `oskit.cite`). The *Arukh* links are unchanged.
+- **Part 3 published (19-Dec-2026):** three short glossaries, 14 entries (`part-03.html`; anchors `#h394-1` …
+  `#h394-7`, `#h245-1`, `#h245-2`, `#hawi-1` … `#hawi-5`; table `docs/data/geonic-glossaries-part3.*`; data in
+  `part3/*.json`, scratch in `part3/work/`, git-ignored).
+  - Harkavy no. 394 (Berakhot 44b, six remedies; pp. 208–209): 7 entries, checked against the print; Harkavy's
+    notes and end notes (pp. 375, 379) translated. The *Arukh* (Letter Resh 240) quotes it under Rav Hai's name.
+    Open: אללבלאב (⚠), Harkavy's כרוב → כרנב kept as his correction.
+  - Harkavy no. 245 (pp. 122–123): only the two word explanations (גונדרפוס, קורדיאקוס); the part on Rav Bibi is
+    not a glossary and is not translated (said in the introduction).
+  - Rav Hai, *al-Ḥawi*, end of book 5 (*Ginzei Kedem* III, pp. 69–71, Oxford MS Heb. e. 74): 5 entries. Not a word
+    list: reconciliations of texts, and the colophon (Iyyar 1368 Sel. [1057], the copyist's date). Kraken OCR in
+    `D:\Claude\judaica\openseforim-scans\scans\ginzei-kedem\v3-hawi\`, proofread line by line
+    (`proof\hawi.proof.txt`). Open readings (⚠): אנהאל, טבע (read סבט?), אלפציל, אלגזו, a lost word before
+    אלמדה, דכרת, *al-awṣāf al-maʿnawiyya*.
+  - Rights: section יג is by the journal's editor B. M. Lewin (1879–1944); the Hebrew rendering by David Yellin
+    (1864–1941). Both died before 1956 and the volume is of 1925 (public domain in the USA): the editor's notes
+    are translated in full ("Editor n. …"); the introduction is summarized.
+  - *Arukh*, Part 3: agrees 7, in part 1, disagrees 1, no entry or no passage 5.
+  - Page images: Harkavy pp. 122–123, 208–209 (`p122`…`p209.jpg`), *Ginzei Kedem* III pp. 69–71 (`g069`–`g071.jpg`),
+    `scripts/make_scans.py part3`. Notes now link "Sherira, entry N", "no. 47, entry N", "entry N of no. 394".
