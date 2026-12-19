@@ -250,5 +250,6 @@ WORK = {
     "cite": "*Geonic Glossaries of the Talmud*, Judeo-Arabic text with English translation, ed. Ezra Brand. Open Seforim",
     "url": "https://openseforim.org/geonic-glossaries/",
     "repo": "https://github.com/openseforim/geonic-glossaries",
+    "doi": "10.5281/zenodo.25419178",
     "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"},
 }
