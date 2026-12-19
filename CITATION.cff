@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this edition, please cite it as below."
+title: "Geonic Glossaries of the Talmud: reading edition with English translation"
+type: dataset
+authors:
+  - family-names: Brand
+    given-names: Ezra
+abstract: "Judeo-Arabic glossaries of the Geonim on the Talmud, beginning with Rav Sherira Gaon's explanation of the remedies of Gittin 67b–70b (986/7), with an English translation, the glosses in Arabic script and a comparison with the Arukh. The glossary entry by entry: the headword and the gloss as printed, with an English translation beside them; a note for each entry with the Talmud place, the gloss in Arabic script and the identification, checked against Löw's Flora der Juden (I. M. Itkin's transcription). Text proofread from the scan; Epstein's apparatus cited by reference only. The glossary is also offered as a table (CSV, JSON)."
+license: CC-BY-SA-4.0
+url: "https://openseforim.org/geonic-glossaries/"
+repository-code: "https://github.com/openseforim/geonic-glossaries"
+keywords:
+  - "Judaica"
+  - "Hebrew"
+  - "digital humanities"
+  - "translation"
+  - "digital edition"
