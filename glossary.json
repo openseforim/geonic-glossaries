@@ -1,0 +1,1995 @@
+[
+ {
+  "n": 1,
+  "page": 7,
+  "lemma": "דמא דרישא",
+  "talmud": "Gittin 68b:21 (Bavli: לדמא דרישא)",
+  "gloss_he": "אל דם אלדי יגרי מן אל ראס",
+  "gloss_ar": "الدم الذي يجري من الرأس",
+  "english": "The blood that flows from the head.",
+  "notes": [
+   "The Gaon glosses the name of the ailment literally (blood running from the head). Rashi on Gittin 68b:21 has \"an ailment of headache that comes from blood\" (a headache, not a flow).",
+   "*Arukh*: no entry for this phrase."
+  ],
+  "arukh": "none found",
+  "epstein": []
+ },
+ {
+  "n": 2,
+  "page": 7,
+  "lemma": "שורבינא",
+  "talmud": "Gittin 68b:21",
+  "gloss_he": "אל שורבין והוא אחד ממיני ארזים",
+  "gloss_ar": "الشربين [Heb.: והוא אחד ממיני ארזים]",
+  "english": "*al-shurbīn*; and it is one of the kinds of cedars.",
+  "notes": [
+   "Mixed gloss: the Arabic name, then a Hebrew clause (והוא אחד ממיני ארזים).",
+   "Arabic *shirbīn* / *sharbīn* (شربين). Löw, *Flora* III 28 (Itkin's transcription): Aramaic שורבינא (Gittin 68b; Syriac *šurbīnā*) is Arabic *šerbīn*, the cypress with spreading branches, *Cupressus sempervirens* var. *horizontalis*; Rashi on Gittin 68b (after Rosh Hashanah 23a) says only \"a kind of *erez*\", and Ibn Janāḥ also has \"a kind of *erez*, Arabic *šerbīn*\". Löw, *Flora* IV 160 lists this gloss: a kind of *erez*, Arabic *šurbīn*. Confirms the Arabic name. Löw takes the tree as a cypress; \"one of the kinds of cedars\" is the traditional class (*erez*), as in Rashi.",
+   "Epstein n. א: Löw, *Aramäische Pflanzennamen* p. 56 (reference only).",
+   "*Arukh*, Letter Shin 434 (שרבינא): \"and so in Arabic\" (*Musaf he-Arukh*) — agrees with the Gaon's Arabic name; Letter Shin 63 only says it is a kind of wood. Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Shin 434; Letter Shin 63",
+  "epstein": [
+   "א"
+  ]
+ },
+ {
+  "n": 3,
+  "page": 7,
+  "lemma": "כינא",
+  "talmud": "Gittin 68b:21 (Bavli: ובינא)",
+  "gloss_he": "הוא אשל ובט' אתל",
+  "gloss_ar": "[Heb.: הוא אשל] وبالعربية أثل",
+  "english": "It is *eshel*; and in Arabic, *athl*.",
+  "notes": [
+   "*athl* (أثل) = tamarisk (*Tamarix*). Löw, *Flora* III 402 (Itkin's transcription): Syriac glossaries say that in Tirhan the tamarisk (*aṯl*) is called *bīnā*, and Löw takes בינא of Gittin 68b as tamarisk wood. He cites this very gloss (אשל = *aṯl* for בינא) from Ibn Janāḥ, who quotes Sherira, so the Geonic tradition agrees with the Syriac glossaries; he says that Jastrow is wrong to take *bīnā* as a repetition of *šurbīnā*. Löw, *Flora* IV 159 lists the gloss: בינא = tamarisk, biblical אשל, Arabic *aṯl*. Confirms the identification. Hebrew אשל (Gen 21:33) is likewise taken as the tamarisk.",
+   "⚠ Lemma: the Cambridge fragment has כינא; the Bavli has ובינא. Epstein's introduction (p. 1) quotes Ibn Janāḥ, *Book of Roots* s.v. אשל, citing Sherira's glossary as \"בינא הוא אשל ובטיית אתל\" — so the Gaon's own form is בינא, and כ is a copyist's ב. Epstein n. ב refers to that passage.",
+   "בט' is an abbreviation of בטייאית (\"in Arabic\"; lit. \"in the language of the Ṭayyāyē\").",
+   "*Arukh*, Letter Bet 122 (בינא): \"ערבה\" (willow), as Rashi. Disagrees with the Gaon (tamarisk)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Bet 122",
+  "epstein": [
+   "ב"
+  ]
+ },
+ {
+  "n": 4,
+  "page": 7,
+  "lemma": "אסארודא",
+  "talmud": "Gittin 68b:21 (Bavli: ואסא דרא)",
+  "gloss_he": "בטית אסרנד",
+  "gloss_ar": "بالعربية أسرند (?)",
+  "english": "In Arabic, *asrand* (?).",
+  "notes": [
+   "⚠ Not identified. Scan checked (p007_1): the last letter is ד, as transcribed. Löw, *Flora* IV 159 (Itkin's transcription), in his list of this glossary, takes the entry as the myrtle (II 258), notes the added word רודא (*Arukh* דרא, \"fresh\"), and reads the Arabic as אס רגד (the transcription marks the reading as uncertain): that is, *ās* (آس, myrtle) and a second word. Löw's Arabic names of the myrtle (*ās*, *mersīn*, *rīḥān*, *hadas*; II 257–258) do not include a form like *asrand*. Our reading (one word, with נ) and Löw's (two words, with ג) differ; not settled.",
+   "Epstein n. ג: the *Arukh* reads אסא רדא, MS Munich דאסא חדא, the printed editions ואסא דרא (reference only).",
+   "*Arukh*, Letter Alef 563 (אסא): \"fresh myrtle\", or \"spread and broad\" myrtle; the Gaon's Arabic word cannot be compared until it is identified. Not settled."
+  ],
+  "arukh": "Sefer HeArukh, Letter Alef 563",
+  "epstein": [
+   "ג"
+  ]
+ },
+ {
+  "n": 5,
+  "page": 7,
+  "lemma": "חלפא",
+  "talmud": "Gittin 68b:21 (Bavli: וחילפא)",
+  "gloss_he": "מיני ערבה הוא ונקרא כלאף",
+  "gloss_ar": "[Heb.: מיני ערבה הוא ונקרא] خلاف",
+  "english": "It is of the kinds of willow, and it is called *khilāf*.",
+  "notes": [
+   "*khilāf* (خلاف) = willow. Löw, *Flora* III 329 (Itkin's transcription): Aramaic חילפא, like Syriac *ḥellāfā* and Arabic *chilāf*, is the willow; III 338: Arabic خلاف is *Salix aegyptiaca* (some sources apply the name to other trees, such as a poplar). Löw, *Flora* IV 159 lists this gloss: חלפא, a kind of willow, Arabic *chillāf*. Confirms the identification.",
+   "Epstein n. ד: Löw p. 167 (reference only).",
+   "Rashi: צפצפה (poplar). *Arukh*, Letter Chet 176 (חלף, the plant of mats): \"in Arabic *ḥalfa*, and some say it is a kind of willow\" — the second view agrees with the Gaon; Letter Chet 179 cites this passage but explains only חילפי דימא. Partial agreement."
+  ],
+  "arukh": "Sefer HeArukh, Letter Chet 176; Letter Chet 179",
+  "epstein": [
+   "ד"
+  ]
+ },
+ {
+  "n": 6,
+  "page": 7,
+  "lemma": "חילפי ימא",
+  "talmud": "Gittin 68b:21 (Bavli: וחילפי דימא)",
+  "gloss_he": "אלחלפא בט'",
+  "gloss_ar": "الحلفاء بالعربية",
+  "english": "*al-ḥalfāʾ*, in Arabic.",
+  "notes": [
+   "⚠ *ḥalfāʾ* (حلفاء) = halfa grass. Löw, *Flora* I 702 (Itkin's transcription): Arabic *ḥalfā* is used for several grasses and sedges, among them *Eragrostis cynosuroides* (= *Desmostachya bipinnata*), *Imperata cylindrica*, *Cladium mariscus* and, in North Africa, esparto (*Stipa tenacissima*). But Löw, *Flora* I 695 lists חילפא דימא (Gittin 68b) under camel grass, *Cymbopogon schoenanthus* (Arabic *idhkhir*), as the Syriac name of the aromatic rush; and II 102 says that its identification with rosemary (the *Arukh* and others) is an error, from the sound of *marin* and *yammā* \"sea\". Löw, *Flora* IV 159 lists this gloss as Arabic *ḥalfā* without comment. The Gaon's Arabic name is kept; Löw's identification of the Talmudic plant (camel grass) differs.",
+   "Epstein n. ה: Löw, ibid.; Geonic commentary (on Tohorot) 50, 14; *Teshuvot ha-Geonim* (Assaf) 181, 11 (reference only).",
+   "*Arukh*, Letter Chet 179: \"the earlier authorities explained: these חילפי דימא, it is not clear to us what they are\", and gives the vernacular *rosmarino* (rosemary). Disagrees. (Nathan gives Arabic *ḥalfa* for plain חלף, Letter Chet 176.)"
+  ],
+  "arukh": "Sefer HeArukh, Letter Chet 179",
+  "epstein": [
+   "ה"
+  ]
+ },
+ {
+  "n": 7,
+  "page": 7,
+  "lemma": "יבלא",
+  "talmud": "Gittin 68b:21 (Bavli: ויבלא)",
+  "gloss_he": "אצׄל עשב הוא וחצב שמו בלש' חכמ' ובט' תייל",
+  "gloss_ar": "أصل [Heb.: עשב הוא וחצב שמו בלשון חכמים] وبالعربية ثيّل",
+  "english": "It is the root of a herb; its name in the language of the Sages is *ḥatsav*; and in Arabic, *thayyil*.",
+  "notes": [
+   "*thayyil* (ثيّل) = Bermuda grass, *Cynodon dactylon*. Löw, *Flora* I 698 (Itkin's transcription): Aramaic יבלא (Gittin 68b and elsewhere) is *Cynodon dactylon*, and the Geonic commentary (Ps.-Hai) gives Arabic ثيّل and Hebrew חצוב. Löw, *Flora* II 192: Hai Gaon had no tradition on Mishnaic *ḥatsav* (e.g. Mishnah Kilayim 1:8) and took it as יבלא = *thayyil*; Löw rejects this, because *ḥatsav* is the squill, *Urginea maritima* (II 188–193). Löw, *Flora* IV 159 lists this gloss with the same verdict. Confirms *thayyil* = *Cynodon*; the Gaon's equation of *ḥatsav* with it is an error, as Löw says.",
+   "⚠ אצׄל: a dot is printed over the צ, which in Judeo-Arabic marks ض; but the only sense is Arabic *aṣl* \"root\" (أصل, with ص), as in entry 18 (אצל חשישה, no dot). The rest of the clause is Hebrew. Read as *aṣl*.",
+   "⚠ Scan (p007_1, zoomed): the Arabic word looks like תיול rather than תייל; either way ثيّل.",
+   "Epstein n. ו: Geonic commentary 13, 13; *Teshuvot ha-Geonim* (Assaf) 162; *Teshuvot ha-Geonim* (Harkavy) no. 47 (reference only).",
+   "*Arukh*, Letter Yod 10 (יבל): \"a herb called *yabla*, and in Hebrew *ḥatsuvah*\", citing this passage. Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Yod 10",
+  "epstein": [
+   "ו"
+  ]
+ },
+ {
+  "n": 8,
+  "page": 7,
+  "lemma": "צילחתא",
+  "talmud": "Gittin 68b:23 (Bavli: לצליחתא)",
+  "gloss_he": "שקיקה והו תרג' ויבקע",
+  "gloss_ar": "شقيقة وهو [Heb.: תרגום ויבקע]",
+  "english": "*Shaqīqa* (migraine); and it is the Targum of \"and he split\" (*va-yevakka*).",
+  "notes": [
+   "*shaqīqa* (شقيقة) = one-sided headache, hemicrania (Arabic medical term). Onkelos Genesis 22:3 renders ויבקע by וצלח (checked on disk): the Gaon derives the name from \"splitting\".",
+   "⚠ Doubt in the transcription: והו or ותו; שקיקה last letter ה/ת. The sense needs והו (*wa-huwa*) and شقيقة.",
+   "Epstein n. ז: so MS Munich; *Teshuvot ha-Geonim* (Assaf) 166 (reference only).",
+   "Rashi: \"pain of half the head\". *Arukh*, Letter Tzadi 73: \"pain that takes one side of the head\", and a second explanation from Targum ויבקע → וצלח. Agrees in both points."
+  ],
+  "arukh": "Sefer HeArukh, Letter Tzadi 73",
+  "epstein": [
+   "ז"
+  ]
+ },
+ {
+  "n": 9,
+  "page": 7,
+  "lemma": "תרנוגלא ברא",
+  "talmud": "Gittin 68b:23 (Bavli: תרנגולא ברא)",
+  "gloss_he": "הדהד",
+  "gloss_ar": "هدهد",
+  "english": "Hoopoe (*Upupa epops*).",
+  "notes": [
+   "*hudhud* (هدهد) = hoopoe (standard).",
+   "*Arukh*, Letter Tav 224 (תרנגול): תרנגולא ברא = דוכיפת (the Hebrew hoopoe). Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Tav 224",
+  "epstein": []
+ },
+ {
+  "n": 10,
+  "page": 7,
+  "lemma": "חייף ב'ה",
+  "talmud": "Gittin 68b:23 (Bavli: חייף ביה)",
+  "gloss_he": "ילתצק בה",
+  "gloss_ar": "يلتصق به",
+  "english": "He rubs up against it (lit. clings to it).",
+  "notes": [
+   "⚠ Not braced in the transcription (not letter-spaced in the print), but the edition's Hebrew rendering treats it as a headword (תייף ביה); ב'ה = ביה.",
+   "⚠ Scan (p007_1, zoomed): the verb looks like ילחצק and the last word like כה. Only ילתצק = يلتصق (*iltaṣaqa*, \"cling, stick to\") and בה = *bihi* give Arabic sense; read so, but the scan should settle ת/ח and ב/כ.",
+   "*Arukh*, Letter Chet 283 (חף, \"rub\") does not cite this passage; its sense (rub, wash) is close. No direct comparison."
+  ],
+  "arukh": "none found (cf. Sefer HeArukh, Letter Chet 283)",
+  "epstein": []
+ },
+ {
+  "n": 11,
+  "page": 7,
+  "lemma": "ברוקתי",
+  "talmud": "Gittin 69a:1 (Bavli: לברוקתי)",
+  "gloss_he": "אדא אקמרת אל עין מתל הבריקה",
+  "gloss_ar": "إذا أقمرت العين مثل [Heb.: הבריקה]",
+  "english": "When the eye becomes dimmed (?), like \"*hivriqah*\".",
+  "notes": [
+   "הבריקה is the Mishnah's word for an animal gone blind: Bava Metzia 78a (השוכר את החמור והבריקה; checked on disk). Epstein n. ח gives the same place.",
+   "⚠ The verb: transcribed אקמרת; in this type מ and ט look alike, and the zoomed scan reads as easily אקטרת. *aqmarat* (أقمرت, from *qamira* \"the eye was dazzled, dimmed\") fits the edition's Hebrew rendering (הועמה, \"dimmed\"); *aqṭarat* (أقطرت) would be \"dripped\". English follows *aqmarat*.",
+   "Rashi: an eye disease called *teila* (a film). *Arukh*, Letter Bet 416 (ברק): cites this cure, and explains with BM 78a הבריקה — an eye disease from a wind, the eyes look sound but do not see. Agrees (the same link to הבריקה)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Bet 416",
+  "epstein": [
+   "ח"
+  ]
+ },
+ {
+  "n": 12,
+  "page": 7,
+  "lemma": "גזין",
+  "talmud": "Gittin 69a:1 (Bavli has no such word: ונישחוק תרתי מנתא כוחלא וחדא מנתא מיניה)",
+  "gloss_he": "כחל יגז מנהא ויכחל ג' אמיאל פי כל עין",
+  "gloss_ar": "كحل يُجَزّ منها (؟) ويُكحَل ثلاثة أميال في كل عين",
+  "english": "Kohl: one cuts off (?) from it [the scorpion], and he applies three probes of it to each eye.",
+  "notes": [
+   "*mīl*, pl. *amyāl* (أميال) = the kohl probe (Talmud מכחלי).",
+   "⚠ יגז: transcribed with a doubt (ז or ד). Read يجزّ \"cuts off\"; the feminine منها fits the scorpion (*ʿaqrab*, feminine in Arabic) of the cure. The edition's Hebrew rendering has \"takes from it\". Not settled.",
+   "Epstein n. ט: the other witnesses read ונישחוק תרתי מנתא כוחלא וחדא מנתא מיניה … (the Gaon's text had גזין here)."
+  ],
+  "arukh": "none found",
+  "epstein": [
+   "ט"
+  ]
+ },
+ {
+  "n": 13,
+  "page": 7,
+  "lemma": "שברירי",
+  "talmud": "Gittin 69a:2 (לשברירי דליליא); also 69a:3 (לשברירי דיממא)",
+  "gloss_he": "תרג' סנורים",
+  "gloss_ar": "— (Hebrew gloss)",
+  "english": "The Targum of *sanverim* (\"blindness\").",
+  "notes": [
+   "Onkelos Genesis 19:11 renders בסנורים by בשבריריא (checked on disk).",
+   "Transcription doubt on the 3rd letter (ר/ד); the Bavli and Targum both have שברירי.",
+   "*Arukh*, Letter Shin 53: night-blindness and day-blindness, and the *Musaf* cites the same Targum (בסנורים → בשבריריא). Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Shin 53",
+  "epstein": []
+ },
+ {
+  "n": 14,
+  "page": 7,
+  "lemma": "שירדא [ברוקא]",
+  "talmud": "Gittin 69a:2 (Bavli: שודרא ברקא)",
+  "gloss_he": "חבל ותיק ישר גאנב מנה פי נפסה וגאנב מנה פי כלב",
+  "gloss_ar": "[Heb.: חבל] وثيق يُشَدّ (؟) جانب منه في نفسه وجانب منه في كلب",
+  "english": "A strong rope: one end of it is tied (?) to himself, and one end of it to a dog.",
+  "notes": [
+   "Only שירדא is letter-spaced; the edition's Hebrew rendering takes שידרא ברוקא as one headword. Epstein n. י: read שידרא (שודרא).",
+   "חבל is Hebrew; ותיק = Arabic *wathīq* (وثيق) \"strong, firm\". The gloss does not render ברוקא (\"of hair\").",
+   "⚠ ישר: no Arabic verb fits as printed; read يُشَدّ \"is tied\" (ד/ר confusion is common in this print). Not settled.",
+   "*Arukh*, Letter Shin 97 and Bet 420: \"a rope of hair\" (so Rashi). Agrees on rope; the Gaon does not say \"of hair\". Partial."
+  ],
+  "arukh": "Sefer HeArukh, Letter Shin 97; Letter Bet 420",
+  "epstein": [
+   "י"
+  ]
+ },
+ {
+  "n": 15,
+  "page": 7,
+  "lemma": "ככיביתא דעיניה",
+  "talmud": "Gittin 69a:2 (Bavli: בבביתא דעיניה)",
+  "gloss_he": "והדא יגרי מגרי אל קבל וליס הו מן גנס אל טב",
+  "gloss_ar": "وهذا يجري مجرى الـ\"קבל\" وليس هو من جنس الطبّ",
+  "english": "And this falls under the heading of the *qibla* (charm), and it is not of the class of medicine.",
+  "notes": [
+   "קבל is letter-spaced in the print: the Aramaic word קיבלא (a charm), not Arabic *qabl*. The Gaon's preface (p. 2) says that of these cures one should use only such as the *qibla*, which is known to do no harm; Epstein n. יא refers back there.",
+   "The gloss judges the whole cure (the charm against night-blindness), not the word itself.",
+   "⚠ Lemma: the scan (zoomed) shows ככיביתא; the Bavli and the edition's Hebrew rendering have בבביתא. Kept as printed.",
+   "*Arukh*, Letter Bet 18: בביתא = the pupil of the eye. No comparison: the Gaon does not explain the word."
+  ],
+  "arukh": "Sefer HeArukh, Letter Bet 18 (word only)",
+  "epstein": [
+   "יא"
+  ]
+ },
+ {
+  "n": 16,
+  "page": 7,
+  "lemma": "שבע סומאקי",
+  "talmud": "Gittin 69a:3 (Bavli: שבעה סומקי)",
+  "gloss_he": "ז' כישתמאזגאת והוא לחם אחמר",
+  "gloss_ar": "سبع كِشتمازجات (؟) وهو لحم أحمر",
+  "english": "Seven *kishtmāzajāt* (?); and it is red meat.",
+  "notes": [
+   "⚠ כישתמאזגאת: transcription doubt (ז/ו, ג/נ). Not an Arabic word; the edition's Hebrew rendering marks it Persian (with an Arabic plural *-āt*). It may contain Persian *gōsht* \"meat\" (my guess). Not identified.",
+   "*laḥm aḥmar* (لحم أحمر) = red meat.",
+   "Rashi: spleens. *Arukh*, Letter Samekh 240: \"seven pieces of pounded meat from the animal — i.e. spleens\" (after a teacher of Mainz). Agrees on meat; partial."
+  ],
+  "arukh": "Sefer HeArukh, Letter Samekh 240",
+  "epstein": []
+ },
+ {
+  "n": 17,
+  "page": 7,
+  "lemma": "וימא לה עוירא",
+  "talmud": "Gittin 69a:3 (Bavli: ונימא ליה עוירא); the added remark refers to 69a:4 (ליתי גברא כהן)",
+  "gloss_he": "וכול' והדא איצׄא קבל. וכדי פי גריאן דם אל אנף רגל כהן וכו'",
+  "gloss_ar": "[Heb.: וכולי] وهذا أيضا \"קבל\". وكذا في جريان دم الأنف: رجل كاهن إلخ",
+  "english": "Etc. And this too is a *qibla* (charm). And so too for the flow of blood from the nose: \"a man, a priest\", etc.",
+  "notes": [
+   "The Gaon puts in Arabic (*rajul kāhin*) the Talmud's גברא כהן of the nosebleed charm (69a:4) and classes it with the charms too. The remark has no headword in braces; it is kept with this entry.",
+   "Epstein n. יב: = ויימר; the other witnesses read ונימא.",
+   "*Arukh*: no entry for this phrase."
+  ],
+  "arukh": "none found",
+  "epstein": [
+   "יב"
+  ]
+ },
+ {
+  "n": 18,
+  "page": 7,
+  "lemma": "עיקארא דאספסתא עתיקתא",
+  "talmud": "Gittin 69a:5 (Bavli: עיקרא דאספסתא; עתיקא follows אשלא דפורייא)",
+  "gloss_he": "אצל חשישה רטבה עתיקה",
+  "gloss_ar": "أصل حشيشة رطبة عتيقة",
+  "english": "The root of an old *raṭba* plant (alfalfa).",
+  "notes": [
+   "*raṭba* (رطبة) = fresh alfalfa / lucerne, *Medicago sativa*. Löw, *Flora* II 464 (Itkin's transcription): after Bochart and the Arabic Dioscorides, freshly cut lucerne is called رطبة and the dried one قتّ. Löw, *Flora* IV 159 lists this gloss: אספסתא = lucerne (II 463), Arabic *ruṭba*. Confirms the identification.",
+   "Variant: the Gaon joins \"old\" to the alfalfa; in the Bavli it belongs to the bed rope (אשלא דפורייא עתיקא).",
+   "*Arukh*, Letter Alef 634 (אספסתא): fodder for cattle (vernacular *fieno*), without this passage. Agrees in kind."
+  ],
+  "arukh": "Sefer HeArukh, Letter Alef 634",
+  "epstein": []
+ },
+ {
+  "n": 19,
+  "page": 7,
+  "lemma": "אשלא דפוריא",
+  "talmud": "Gittin 69a:5 (Bavli: אשלא דפורייא עתיקא)",
+  "gloss_he": "כ(?)רט פראש",
+  "gloss_ar": "خ(؟)رط فراش",
+  "english": "The cord (?) of a bed.",
+  "notes": [
+   "*firāsh* (فراش) = bed.",
+   "⚠ The first word: the print itself has \"(?)\" inside it; the edition's Hebrew rendering has \"חבל (?)\" (cord). Not identified; a word meaning cord or strap is needed (Arabic *sharīṭ* \"cord\" is a guess, not a reading).",
+   "Rashi: \"rope of a bed\". *Arukh*, Letter Alef 965 (אשל): a rope, citing this passage (as אשלא דפוריא עמיקא). Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Alef 965",
+  "epstein": []
+ },
+ {
+  "n": 20,
+  "page": 7,
+  "lemma": "מוריקא",
+  "talmud": "Gittin 69a:5 (Bavli: ומוריקי)",
+  "gloss_he": "עצפר",
+  "gloss_ar": "عصفر",
+  "english": "Safflower (*Carthamus tinctorius*).",
+  "notes": [
+   "*ʿuṣfur* (عصفر) = safflower (standard).",
+   "Epstein n. יג: Geonic commentary 145 and n. 7 there; Löw p. 218 (reference only).",
+   "Rashi: קרוג (crocus, saffron). *Arukh*, Letter Alef 588 (אסטס): the first explanation pairs מוריקא with indigo (\"in Arabic ני\"ל, in Aramaic מוריקא\"); safflower (ורד של קורטמים) is only in the second explanation. Agrees in part."
+  ],
+  "arukh": "Sefer HeArukh, Letter Alef 588",
+  "epstein": [
+   "יג"
+  ]
+ },
+ {
+  "n": 21,
+  "page": 7,
+  "lemma": "סומאקא דלוליבא",
+  "talmud": "Gittin 69a:5 (Bavli: וסומקא דלוליבא)",
+  "gloss_he": "אל קשרה אל חמרה אלתי עלי לב אל נכלה",
+  "gloss_ar": "القشرة الحمراء التي على لبّ النخلة",
+  "english": "The red husk that is on the heart (pith) of the palm tree.",
+  "notes": [
+   "*lubb* (لبّ) = the heart or pith of the palm (the palm-heart); *qishra* (قشرة) = husk, peel.",
+   "Löw, *Flora* IV 159 (Itkin's transcription), in his list of this glossary, gives the gloss on סומאקא דלוליבא as \"the red husk of the palm heart\". On the palm heart (Mishnaic *qor*, Arabic *jummār*), the soft top of the palm that is eaten, see II 325. Confirms the reading of the gloss.",
+   "⚠ Lemma: the last letters of דלוליבא could be read כא in the 1-bit scan (OCR דלוליכא); the Bavli and the edition's Hebrew rendering have דלוליבא. Kept.",
+   "Rashi: \"a red thing that grows in the *lulav*\". *Arukh*, Letter Lamed 78 (לולב), does not cite this passage: \"the blossoms that come up at the root of the tree, and some say the heart of the tree\" — the second view agrees with the Gaon's \"heart of the palm\". Partial."
+  ],
+  "arukh": "Sefer HeArukh, Letter Lamed 78 (word only)",
+  "epstein": []
+ },
+ {
+  "n": 22,
+  "page": 7,
+  "lemma": "גילא דחטתא",
+  "talmud": "Gittin 69a:8 (Bavli: בגילא דחיטתא; also 69a:13)",
+  "gloss_he": "קש בלשון קודש",
+  "gloss_ar": "— (Hebrew gloss)",
+  "english": "*Qash* (straw), in Hebrew.",
+  "notes": [
+   "The whole gloss is Hebrew: the Gaon gives the Hebrew word for the Aramaic one. Rashi: אישטריי\"ס (straw).",
+   "Löw, *Flora* IV 159 (Itkin's transcription), in his list of this glossary: wheat straw, גילא דחטתא = biblical קש. Confirms.",
+   "*Arukh*, Letter Gimel 145 (גל), not citing this passage, explains גילי as straw: on Sukkah 14 בגיליהו, \"פי' קש\". Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Gimel 145",
+  "epstein": []
+ },
+ {
+  "n": 23,
+  "page": 7,
+  "lemma": "או סריך",
+  "talmud": "Gittin 69a:8 (Bavli: אי סריך)",
+  "gloss_he": "אן תעלק",
+  "gloss_ar": "إن تعلّق",
+  "english": "If it clings.",
+  "notes": [
+   "The Talmud's test: if the straw sticks (to the blood), the blood comes from the lung. Rashi: \"the straw sticks to the blood\", the same sense.",
+   "Lemma: the Gaon has או for the Bavli's אי.",
+   "*Arukh*, Letter Samekh 416 (סרך), not citing this passage: the sense of \"cling\" (חלבא סריך). Agrees in sense."
+  ],
+  "arukh": "none found (cf. Sefer HeArukh, Letter Samekh 416)",
+  "epstein": []
+ },
+ {
+  "n": 24,
+  "page": 7,
+  "lemma": "איתמוחי איתמח",
+  "talmud": "Gittin 69a:9",
+  "gloss_he": "קד תמאסא מן שמרים ממוחיים",
+  "gloss_ar": "قد تماسا (؟) [Heb.: מן שמרים ממוחיים]",
+  "english": "It has already dissolved (?); from \"lees … well refined\" (Isaiah 25:6).",
+  "notes": [
+   "The Gaon derives the word from Isaiah 25:6, which has שמנים ממחים שמרים מזקקים (checked on disk); his \"שמרים ממוחיים\" joins the two phrases. Epstein n. יד gives the verse and the word שמנים (reference only).",
+   "⚠ The Arabic verb תמאסא is not identified. The edition's Hebrew rendering has \"has melted\" (נמס), and the Talmud's sense is that the liver has dissolved. English follows that sense; the form is not settled.",
+   "Rashi: the liver has dissolved entirely and fallen into the lung.",
+   "*Arukh*: no entry for this passage (Letter Mem 117, מח \"soften, dissolve\", has the root only)."
+  ],
+  "arukh": "none found (cf. Sefer HeArukh, Letter Mem 117)",
+  "epstein": [
+   "יד"
+  ]
+ },
+ {
+  "n": 25,
+  "page": 7,
+  "lemma": "פירמא דסלקא",
+  "talmud": "Gittin 69a:10 (Bavli: מפירמא דסילקא)",
+  "gloss_he": "אקטאע אל סלק",
+  "gloss_ar": "أقطاع السلق",
+  "english": "Pieces of beet (*silq*).",
+  "notes": [
+   "*silq* (سلق) = beet, chard, *Beta vulgaris* (standard).",
+   "Löw, *Flora* I 346–348 (Itkin's transcription): Mishnaic *teradin*, Aramaic *silqā*, is the beet / chard, *Beta vulgaris*, Arabic سلق (*silq*); Gittin 69a is among his references (I 347). Löw, *Flora* IV 160 lists this gloss: פירמא דסילקא, pieces of beet. Confirms the identification.",
+   "The gloss begins on p. 7 (the lemma) and runs onto p. 8.",
+   "Rashi: \"chopped chard\". *Arukh*, Letter Peh 506 (פרם), citing this passage: \"a handful of pieces of leeks and of chard (תרדין)\". Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Peh 506; Letter Kaf 181",
+  "epstein": []
+ },
+ {
+  "n": 26,
+  "page": 8,
+  "lemma": "פרידא",
+  "talmud": "Gittin 69a:10",
+  "gloss_he": "חב אל רמאן אליאבס",
+  "gloss_ar": "حبّ الرمّان اليابس",
+  "english": "Dried pomegranate seeds.",
+  "notes": [
+   "*ḥabb al-rummān* = pomegranate seeds; *Punica granatum*.",
+   "Löw, *Flora* III 96 (Itkin's transcription): *pered* is the pomegranate seed, and in Mishnaic usage the dried seeds; the Geonic commentary (Ps.-Hai) on Uktsin 2:6 also gives *ḥabb al-rummān*. Löw, *Flora* IV 160 lists this gloss: פרידא, dried pomegranate seed. Confirms the identification.",
+   "⚠ אליאבס: the last letter may be read final ם in this type (samekh and final mem look alike), and the letter before it looks like כ; only אליאבס = اليابس \"the dry\" gives sense. The edition's Hebrew rendering has היבש. Kept.",
+   "Epstein n. טו: Geonic commentary (on Tohorot) 142, 14 (reference only).",
+   "Rashi: \"a kind of herb\", and some say a vernacular fruit name. *Arukh*, Letter Peh 421 (פרדא), citing this passage: \"פרושת בירן\" (plums, in the *Musaf*'s German). Disagrees with the Gaon (pomegranate seeds)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Peh 421",
+  "epstein": [
+   "טו"
+  ]
+ },
+ {
+  "n": 27,
+  "page": 8,
+  "lemma": "כנתא פטירתא",
+  "talmud": "Gittin 69a:10 (Bavli: כנתא פטירתא)",
+  "gloss_he": "מלת פטיר",
+  "gloss_ar": "ملّة فطير",
+  "english": "An unleavened ash-cake (*malla* of *faṭīr*).",
+  "notes": [
+   "*malla* (ملّة) = hot ashes, and the bread baked in them; *faṭīr* (فطير) = unleavened. The edition's Hebrew rendering: \"cake of matzah\".",
+   "Two words are letter-spaced in the print ({כנתא} … {פטירתא}), with Epstein's note mark between them; one gloss covers both, so one entry (as entry 17).",
+   "Epstein n. טז: he holds that the Gaon read ככנתא, \"a small cake\" (with Aramaic and Syriac parallels), and that the Gaon's explanation is closer than Rashi's (reference only). The edition's Hebrew rendering prints [כ]כנתא.",
+   "Rashi: the intestine (אנטריי\"ל) of an animal that was its mother's first-born. *Arukh*, Letter Peh 100 (פטר), citing this passage: \"כנתא = intestine … פטירתא = one that never had young\", as Rashi. Disagrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Peh 100",
+  "epstein": [
+   "טז"
+  ]
+ },
+ {
+  "n": 28,
+  "page": 8,
+  "lemma": "ככא",
+  "talmud": "Gittin 69a:11 (Bavli: לככא)",
+  "gloss_he": "אל צרס בטית",
+  "gloss_ar": "الضرس بالعربية",
+  "english": "The molar tooth (*al-ḍirs*), in Arabic.",
+  "notes": [
+   "*ḍirs* (ضرس) = molar; צ without a dot stands for ض.",
+   "⚠ צרס: the last letter may be read final ם (samekh and final mem look alike in this type), and a rule is printed over the word. Read ضرس. The *Arukh* writes the same word as אלצרים.",
+   "Epstein n. יז: *Teshuvot ha-Geonim* (Assaf) 108; Rabbenu Ḥananel on Pesaḥim 113a; the *Arukh* (reference only).",
+   "Rashi: \"illness of the inner teeth\". *Arukh*, Letter Kaf 100 (ככא), on Pesaḥim 113a, not this passage: \"the grinding tooth in the mouth, called in Arabic אלצרים אלטאחון\". Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Kaf 100",
+  "epstein": [
+   "יז"
+  ]
+ },
+ {
+  "n": 29,
+  "page": 8,
+  "lemma": "חומתאי",
+  "talmud": "Gittin 69a:12 (Bavli: חומתי)",
+  "gloss_he": "רב אל סוסו",
+  "gloss_ar": "ربّ السوس",
+  "english": "Licorice extract (*rubb al-sūs*).",
+  "notes": [
+   "*rubb* (ربّ) = a juice thickened by boiling; *sūs* (سوس) = licorice, *Glycyrrhiza glabra* (standard).",
+   "⚠ Löw, *Flora* IV 159 (Itkin's transcription) lists this gloss with a question mark: חומתאי, licorice extract? (*robb es-sūs*; on licorice, *Glycyrrhiza*, and *robb es-sūs* see II 435–437). But Löw, *Flora* I 374–375 identifies חומתי of Gittin 69a with pellitory, *Anacyclus pyrethrum* (Arabic *ʿāqirqarḥā*), as Rashi's and the *Arukh*'s *pilatro*. The English keeps the Gaon's gloss; Löw's identification of the Talmudic word differs.",
+   "Only חומתאי is letter-spaced; רב אל סוסו is the Arabic gloss, so the lemma is the one word (the edition's Hebrew rendering likewise).",
+   "Epstein n. יח: Löw 379 (reference only).",
+   "Rashi: \"leaves of חומם, *filtro*\". *Arukh*, Letter Chet 244 (חמת), citing this passage: vernacular פילט\"רו, and the *Musaf*: a herb \"hot in the fourth degree\", called in Greek \"herb of fire\". Disagrees (not licorice)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Chet 244",
+  "epstein": [
+   "יח"
+  ]
+ },
+ {
+  "n": 30,
+  "page": 8,
+  "lemma": "ממרו",
+  "talmud": "Gittin 69a:12 (Bavli: כי ממרו)",
+  "gloss_he": "חשיש תסמי הכדי",
+  "gloss_ar": "حشيش تُسمّى هكذا",
+  "english": "A herb that is called so.",
+  "notes": [
+   "The Gaon gives no Arabic name: the word is the same in Arabic.",
+   "Epstein n. יט: Syriac *mamīrān*, Arabic *māmīrān* (Löw 219), with a question mark (reference only).",
+   "Löw, *Flora* II 373 (Itkin's transcription): some have looked for Arabic *māmīrān* in this remedy (Gittin 69a); *māmīrān* is the celandine (*Chelidonium*; for the Syrians also the lesser celandine, *Ficaria*), II 371–373. Rashi, in his teacher's name, has שבדמוני', which Löw suggests may stand for *chelidonia*. Löw, *Flora* IV 159 lists this gloss only as \"the name of a plant\". Löw does not decide: the celandine is a possibility, not a finding.",
+   "*Arukh*, Letter Mem 290 (ממרו), citing this passage; the *Musaf*: \"in Greek a kind of root, small and thin, white inside and greenish outside\". Agrees in kind (a plant of that name)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Mem 290",
+  "epstein": [
+   "יט"
+  ]
+ },
+ {
+  "n": 31,
+  "page": 8,
+  "lemma": "עיקרא",
+  "talmud": "Gittin 69a:12 (Bavli: ועיקרא דחומתי; לאוקומי, לבשולי 69a:12; לאיפתוחי, לאסוקי 69a:13)",
+  "gloss_he": "........ יאכד ד' צנוף אל איקאף אלדי אסמאת לאוקומי ואל אנצאג [אלדי אסמאת לכשולי ואל] ... אלדי אסמאת לאסוקי ואל פתח אלדי [אסמאת] למפתח",
+  "gloss_ar": "........ يأخذ أربعة صنوف: الإيقاف الذي أسماته (؟) \"לאוקומי\" والإنضاج [الذي أسماته \"לכשולי\" وال] ... الذي أسماته \"לאסוקי\" والفتح الذي [أسماته] \"למפתח\"",
+  "english": "…… It takes in four kinds: the arresting (*īqāf*), which is called *le-oqumei*; the ripening (*inḍāj*), [which is called *le-khashulei*; the] …, which is called *le-asoqei*; and the opening (*fatḥ*), [which is called] *le-miftaḥ*.",
+  "notes": [
+   "The print has a gap (dots) after the lemma, and the words in square brackets are restored in the edition. The four Aramaic terms are the stages of the cure of חינכי (a throat ailment): to arrest it, to ripen it, to raise new flesh, to open it.",
+   "לכשולי and למפתח are letter-spaced in the print, לאוקומי and לאסוקי are not; all four are named inside this gloss, so they are kept in one entry.",
+   "Variants: the Bavli has לבשולי (the Gaon לכשולי) and לאיפתוחי (the Gaon למפתח; Epstein n. כ: the other witnesses read לאיפתוחי, reference only).",
+   "⚠ אסמאת: the form is unclear (the Gaon writes הכדי אסמה \"so is its name\" in another entry); the edition's Hebrew rendering has \"which is called\". English follows that.",
+   "⚠ פתח: a doubt in the transcription (the last letter may be ת in the 1-bit scan); only פתח = الفتح \"the opening\" gives sense. Kept.",
+   "אנצאג: צ for ض (*inḍāj*).",
+   "Rashi on לאוקומי: that the ailment not swell too much; on לבשולי: that the pustules gather their fluid. *Arukh*, Letter Samekh 350 (סק), citing this passage: לאסוקי \"to raise and to remove the illness\". Agrees in part (one term only)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Samekh 350",
+  "epstein": [
+   "כ"
+  ]
+ },
+ {
+  "n": 32,
+  "page": 8,
+  "lemma": "פארי דריש נפיא",
+  "talmud": "Gittin 69a:12",
+  "gloss_he": "נכאלה מן ראס אל מנכל",
+  "gloss_ar": "نخالة من رأس المنخل",
+  "english": "Bran from the top of the sieve.",
+  "notes": [
+   "*nukhāla* (نخالة) = bran; *munkhul* (منخل) = sieve. MS page b begins with this lemma (\"[עמ' ב']\").",
+   "Rashi: \"large bran that floats on top in the sieve\". *Arukh*, Letter Peh 8 (פארי), citing this passage: bran (vernacular פרפ\"רי, *furfur*). Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Peh 8",
+  "epstein": []
+ },
+ {
+  "n": 33,
+  "page": 8,
+  "lemma": "שבלילתא",
+  "talmud": "Gittin 69a:12 (Bavli: ושובלילתא)",
+  "gloss_he": "תלתן והו חלבה",
+  "gloss_ar": "[Heb.: תלתן] وهو حلبة",
+  "english": "*Tiltan* (fenugreek); and it is *ḥulba*.",
+  "notes": [
+   "*ḥulba* (حلبة) = fenugreek, *Trigonella foenum-graecum* (standard); תלתן is its Hebrew name.",
+   "Löw, *Flora* II 478, 480 (Itkin's transcription): the Jewish Babylonian Aramaic שבלילתא (also שבלוליתא, Gittin 69a) is fenugreek, *Trigonella foenum-graecum*; II 481: the Geonim, the *Arukh* and Maimonides use the Arabic *ḥulba*. Löw, *Flora* IV 160 lists this very gloss of Sherira (שבלילתא = תלתן = *ḥulba*). Confirms the identification.",
+   "Epstein n. כא: Geonic commentary 111; *Teshuvot ha-Geonim* (Harkavy) no. 47 (reference only).",
+   "Rashi: \"*tiltan*, fenugreek\". *Arukh*, Letter Tav 110 (תלתן): \"חולבא in the language of Ishmael\" [Arabic], and the *Musaf*: \"in the language of the Talmud שבלוליתא\"; Letter Shin 42: \"שבלוליתא = seed of fenugreek\". Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Tav 110; Letter Shin 42",
+  "epstein": [
+   "כא"
+  ]
+ },
+ {
+  "n": 34,
+  "page": 8,
+  "lemma": "סימרתא דכשותא",
+  "talmud": "Gittin 69a:12 (Bavli: וחומרתא דכשותא)",
+  "gloss_he": "כשות שביה בקרצה",
+  "gloss_ar": "كشوث شبيه بقرصة",
+  "english": "Dodder (*kushūth*), resembling a small disc (?).",
+  "notes": [
+   "*kushūth* (كشوث) = dodder, *Cuscuta* (standard); the Arabic word is the same as the Aramaic. Rav Hai, quoted in the *Arukh* (Kaf 404), says that it is called כשות in Arabic too.",
+   "Löw, *Flora* I 455 (Itkin's transcription): the חומרתא דכשותא of Gittin 69a are the small flower heads of dodder (*Cuscuta*); the *Arukh* reads סמידתא. I 453–454: Arabic *kushūth* is *Cuscuta*. I 458 (with I 263–265): the identification of כשות with hops (Rashi and later codes) is wrong. Löw, *Flora* IV 159 lists this gloss of Sherira. Confirms the identification; Löw's \"small flower heads\" fits the Gaon's \"like a small disc\".",
+   "Only דכשותא is letter-spaced; סימרתא is part of the lemma (the edition's Hebrew rendering braces both). Epstein n. כב: the other witnesses read חומרתא (reference only).",
+   "⚠ שביה בקרצה: read شبيه بقرصة \"like a *qurṣa* (a disc, a round lozenge)\"; the edition's Hebrew rendering has \"like a ring\". The Talmud's חומרתא is \"a bead\". Not settled.",
+   "Rashi: \"the flower of *kushut*, hops\". *Arukh*, Letter Samekh 218, cites this passage with the reading סמידתא (close to the Gaon's סימרתא) and gives only Rashi's explanation (*Musaf*); Letter Kaf 404 (כשות): Rav Hai, \"so it is called in Arabic, כשות\". Partial."
+  ],
+  "arukh": "Sefer HeArukh, Letter Samekh 218; Letter Kaf 404",
+  "epstein": [
+   "כב"
+  ]
+ },
+ {
+  "n": 35,
+  "page": 8,
+  "lemma": "תחלי חיואראתא",
+  "talmud": "Gittin 69a:13 (Bavli: תחלי חיורתא)",
+  "gloss_he": "רשאד אביץ",
+  "gloss_ar": "رشاد أبيض",
+  "english": "White cress (*rashād abyaḍ*).",
+  "notes": [
+   "*rashād* (رشاد) = garden cress, *Lepidium sativum* (standard); ץ for ض.",
+   "Not letter-spaced in the text (it is in the edition's Hebrew rendering); an entry by rule (3).",
+   "Löw, *Flora* I 508 (Itkin's transcription): תחלי is garden cress (*Lepidium sativum*, Arabic *rashād*); \"white *taḥlē*\" occur in Gittin 69a. Löw, *Flora* IV 160 lists this gloss of Sherira: garden cress, Arabic *rashād abyaḍ*. Confirms the identification.",
+   "Epstein n. כג: Löw 396 (reference only).",
+   "*Arukh*, Letter Tav 56 (תחל), citing this passage: \"פי' שחלים לבנים\" (white cress). Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Tav 56",
+  "epstein": [
+   "כג"
+  ]
+ },
+ {
+  "n": 36,
+  "page": 8,
+  "lemma": "חילבניתא דובשניתא",
+  "talmud": "Gittin 69a:14 (Bavli: דחלבניתא דובשניתא)",
+  "gloss_he": "עסל אל לבני",
+  "gloss_ar": "عسل اللبنى",
+  "english": "Storax \"honey\" (*ʿasal al-lubnā*).",
+  "notes": [
+   "⚠ *lubnā* (لبنى) is storax: Löw, *Flora* III 393–394 (Itkin's transcription) gives *lubnā*, *ʿasal al-lubnā* and *mayʿa* as the names of storax in the Arabic physicians. So the Gaon identifies the Talmud's \"honeyed *ḥelbenita*\" with storax, not with galbanum (חלבנה). The edition's Hebrew rendering has \"דבש חלבני\".",
+   "Löw, *Flora* IV 159 (Itkin's transcription) lists this gloss of Sherira under galbanum (\"*Galbanum* 3, 456\"), with the Arabic *ʿasal al-lubnā*, and does not comment on the difference. III 455–456: galbanum is the gum resin of *Ferula* species (*F. galbaniflua*); Rashi's gloss *galvan* in Gittin 69a. ⚠ Löw files the Talmud's word as galbanum, but his own data (III 393) make the Gaon's *ʿasal al-lubnā* storax.",
+   "Rashi: \"sweet galbanum\". *Arukh*, Letter Daled 28 (דבש), citing this passage: \"פי' חלבנה מתוקה כדבש\" (galbanum sweet as honey). Disagrees (if *lubnā* is storax)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Daled 28",
+  "epstein": []
+ },
+ {
+  "n": 37,
+  "page": 8,
+  "lemma": "נטלא",
+  "talmud": "Gittin 69a:14 (Bavli: ומלי נטלא בת מחוזא)",
+  "gloss_he": "באטיה",
+  "gloss_ar": "باطية",
+  "english": "A *bāṭiya* (a large vessel, a wine bowl).",
+  "notes": [
+   "*bāṭiya* (باطية) = a large vessel for wine or drink. The edition's Hebrew rendering keeps the Arabic word.",
+   "Epstein n. כד: Geonic commentary 10, 7, and the notes there 12, 13 (reference only).",
+   "Rashi: \"a vessel that holds a quarter [log]\". *Arukh*, Letter Nun 110 (נטל), not citing this passage: נטילא, \"a vessel kept for washing (the hands)\". Partial (a vessel)."
+  ],
+  "arukh": "none found (cf. Sefer HeArukh, Letter Nun 110)",
+  "epstein": [
+   "כד"
+  ]
+ },
+ {
+  "n": 38,
+  "page": 8,
+  "lemma": "חמרא נקירא",
+  "talmud": "Gittin 69a:14 (Bavli: חמרא נקידא)",
+  "gloss_he": "נוע מן אל כמר באל עראק",
+  "gloss_ar": "نوع من الخمر بالعراق",
+  "english": "A kind of wine in Iraq.",
+  "notes": [
+   "The Gaon reads נקירא (with ר) and does not explain the word; the Bavli has נקידא. A dot is printed under the ר of חמרא.",
+   "The edition's Hebrew rendering has \"in Babylonia\" for Iraq; the English keeps \"Iraq\".",
+   "Rashi: \"clear, fine wine that is not red\". *Arukh*, Letter Nun 245 (נקד \"cleanness\"), cites this passage as חמרא נקידא. Partial (another reading; the Gaon names a local wine, the *Arukh* a clear one)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Nun 245",
+  "epstein": []
+ },
+ {
+  "n": 39,
+  "page": 8,
+  "lemma": "מחוזא",
+  "talmud": "Gittin 69a:14 (Bavli: נטלא בת מחוזא)",
+  "gloss_he": "מדינה תערף באל מדאין והי רסן בין נינוה ובין כלח",
+  "gloss_ar": "مدينة تُعرف بالمدائن وهي [Heb.: רסן בין נינוה ובין כלח]",
+  "english": "A city known as al-Madāʾin; and it is \"Resen, between Nineveh and Calah\" (Genesis 10:12).",
+  "notes": [
+   "Not letter-spaced in the text (it is in the edition's Hebrew rendering); an entry by rule (3).",
+   "al-Madāʾin (المدائن, \"the cities\") = Ctesiphon and the towns around it on the Tigris. The Bavli, Yoma 10a, says \"רסן זה אקטיספון\" (Resen is Ctesiphon; checked on disk), and the Gaon identifies Meḥoza with it.",
+   "Epstein n. ∗כד: a responsum of Rav Sherira, \"רש\"ג בג\"ת סי' ת\"ד\" (no. 404 in the collection Epstein abbreviates ג\"ת; reference only).",
+   "*Arukh*: no entry for the place."
+  ],
+  "arukh": "none found",
+  "epstein": [
+   "*כד"
+  ]
+ },
+ {
+  "n": 40,
+  "page": 8,
+  "lemma": "ניבחשיה",
+  "talmud": "Gittin 69b:1 (Bavli: וניבחשיה)",
+  "gloss_he": "נחרכה",
+  "gloss_ar": "نحرّكه",
+  "english": "We shall stir it.",
+  "notes": [
+   "Order: the Gaon has ניבחשיה and גואזא דמרמחוז before ניפקא and וניטיפיה; the Bavli has ונטייפיה first. Epstein n. כה: the order differs in the other witnesses (reference only).",
+   "Rashi: \"stir the pot\". *Arukh*, Letter Bet 82 (בחש), citing this passage, explains בחש as \"mix, stir\". Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Bet 82",
+  "epstein": [
+   "כה"
+  ]
+ },
+ {
+  "n": 41,
+  "page": 8,
+  "lemma": "גואזא דמרמחוז",
+  "talmud": "Gittin 69b:1 (Bavli: בגווזא דמרמהין)",
+  "gloss_he": "כשבה מרמאחוז הכדי אסמה",
+  "gloss_ar": "خشبة مرماحوز هكذا اسمه",
+  "english": "A stick of *marmāḥūz*; that is its name.",
+  "notes": [
+   "The Gaon's Arabic name is the same word as the Aramaic.",
+   "Epstein n. כו: MS Munich and the *Arukh* read דמרמהון; Syriac *marmahuz*, Mandaic *marmaḥuz*, Arabic *marmāḥūz* (Löw 252) (reference only).",
+   "Löw, *Flora* II 84 (Itkin's transcription): מרמחוז is Mandaic and Jewish Babylonian Aramaic (Persian *marmāḥūz*); Bar Bahlul and Ibn al-Bayṭār make it a kind of *marw* (*Origanum*); Löw thinks the drug may be cat thyme, *Teucrium marum*. Löw, *Flora* IV 159 (and the register IV 79) lists this gloss of Sherira as *Teucrium*, Arabic *khashab marmāḥūz*. Confirms the name; the species stays uncertain.",
+   "Rashi: \"a stick of a tree called *marmahin*\". *Arukh*, Letter Mem 550 (מרמהון), citing this passage: \"wood of a tree called *marmahun*, which is hard\"; Letter Gimel 112: גואזא = beams. Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Mem 550; Letter Gimel 112",
+  "epstein": [
+   "כו"
+  ]
+ },
+ {
+  "n": 42,
+  "page": 8,
+  "lemma": "ניפקא",
+  "talmud": "Gittin 69b:1 (Bavli: נפקא דכלבא חיורא)",
+  "gloss_he": "הי צואה",
+  "gloss_ar": "هي [Heb.: צואה]",
+  "english": "It is excrement.",
+  "notes": [
+   "*hiya* is Arabic; צואה is Hebrew. A raised dot is printed between the two words.",
+   "Rashi: \"the excrement of a white dog\". *Arukh*, Letter Nun 210 (נפק), citing this passage: \"פירוש צואת כלב לבן\". Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Nun 210",
+  "epstein": []
+ },
+ {
+  "n": 43,
+  "page": 8,
+  "lemma": "וניטיפיה",
+  "talmud": "Gittin 69b:1 (Bavli: וניטייפיה אתלת קלחי כרבא)",
+  "gloss_he": "תנצב אל אנא עלי אתאפי מן ג' אקטאע מן תראב אל כראב",
+  "gloss_ar": "تنصب الإناء على أثافي من ثلاثة أقطاع من تراب الكِراب",
+  "english": "You set the vessel on hearth-stones made of three lumps of earth of ploughed land.",
+  "notes": [
+   "Not letter-spaced in the text; an entry by rule (3).",
+   "*athāfī* (أثافي) = the three stones that hold a pot over the fire; ת for ث.",
+   "⚠ כראב: read كِراب \"ploughing, ploughed land\", which matches the Aramaic כרבא (\"ploughing\"); خراب \"ruin\" is also possible in this spelling. The edition's Hebrew rendering has \"עפר הכרוב\". So the Gaon takes קלחי כרבא as lumps of field earth, not as cabbage stalks.",
+   "Rashi: \"he drips it on three cabbage stalks in a vessel\". *Arukh*: no entry for this passage."
+  ],
+  "arukh": "none found",
+  "epstein": []
+ },
+ {
+  "n": 44,
+  "page": 8,
+  "lemma": "ניטפא",
+  "talmud": "Gittin 69b:1 (Bavli: ונגבול בנטפא)",
+  "gloss_he": "סילאן אל רטב ואל תמר",
+  "gloss_ar": "سيلان الرطب والتمر",
+  "english": "The juice that flows from fresh dates and dried dates.",
+  "notes": [
+   "*sayalān* = \"flowing\", here the syrup that runs from the dates (date honey). *raṭb* (رطب) = fresh ripe dates; *tamr* (تمر) = dried dates.",
+   "⚠ Löw, *Flora* III 393 (Itkin's transcription) mentions the Jewish Aramaic נטפא of Gittin 69b only in passing, among the words for resin drops (biblical *nāṭāf*, storax); this is near Rashi's \"balsam (צרי)\". Löw does not discuss the Gaon's date syrup, and Sherira's list in IV 159–160 does not include this word. II 348: date honey flows out of the dates when they are dried, which fits the Gaon's *sayalān*. Both views kept.",
+   "The edition's Hebrew rendering heads it גיטפא.",
+   "Rashi: \"balsam (צרי)\". *Arukh*, Letter Gimel 29, cites ונגבול בנטפא without explaining it. No comparison."
+  ],
+  "arukh": "none found (cf. Sefer HeArukh, Letter Gimel 29, citation only)",
+  "epstein": []
+ },
+ {
+  "n": 45,
+  "page": 8,
+  "lemma": "דמפריש",
+  "talmud": "Gittin 69b:1 (Bavli: דמפריק)",
+  "gloss_he": "מא יפצל אל אמר יסמא הכדי ואשיא יקאל אדא אכלהא אל מריץ אן כאן מן אהל אל מות עאגלה ואן כאן מן אהל חיוה קרבת עאפיתה מא כאן מתל הדא יקאל לה מפריש",
+  "gloss_ar": "ما يفصل الأمر يُسمّى هكذا، وأشياء يقال إذا أكلها المريض إن كان من أهل الموت عاجَلَه وإن كان من أهل حياة قرُبت عافيته، ما كان مثل هذا يقال له \"מפריש\"",
+  "english": "What decides the matter is called so. And there are things of which it is said: when the sick man eats them, if he is of those destined to die, it hastens [his death], and if he is of those destined to live, his recovery comes near. Whatever is like this is called *mafrish*.",
+  "notes": [
+   "Epstein n. כז: the reading דמפריש is that of MS Munich and the *Arukh*; n. כח: from here on the text is also in MS Oxford (א\"ם), fol. 47a (reference only). In the print the text from אמר to the end is letter-spaced.",
+   "עאגלה: read عاجَلَه \"it hastened [death] for him\"; ץ for ض in מריץ.",
+   "Rashi (reading דמפרק): \"it tears his limbs apart\". *Arukh*, Letter Nun 210 (נפק), reads like the Gaon, \"משום דמפריש\", but explains \"דמעקיר\" (it makes barren / uproots). Partial (same reading, another sense)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Nun 210",
+  "epstein": [
+   "כז",
+   "כח"
+  ]
+ },
+ {
+  "n": 46,
+  "page": 8,
+  "lemma": "לגירא",
+  "talmud": "Gittin 69b:2",
+  "gloss_he": "מן אצאבה סהם",
+  "gloss_ar": "من أصابه سهم",
+  "english": "One whom an arrow has struck.",
+  "notes": [
+   "*sahm* (سهم) = arrow. The Gaon takes the ailment as an arrow wound.",
+   "⚠ סהם: in the 1-bit scan the ה could be read ח; only سهم gives sense. Kept.",
+   "Rashi: \"an illness called *espointe*\" (a stitch). *Arukh*, Letter Lamed 82 (לוליתא), cites the cure but explains only גירא דלוליתא (\"a stone made like an arrow that falls with the hail\"). No direct comparison."
+  ],
+  "arukh": "none found (cf. Sefer HeArukh, Letter Lamed 82)",
+  "epstein": []
+ },
+ {
+  "n": 47,
+  "page": 8,
+  "lemma": "[colophon]",
+  "talmud": "—",
+  "gloss_he": "(וכתב יוסף בן מנשה בכט ידה לנפסה)",
+  "gloss_ar": "(وكتب يوسف بن منشّه بخطّ يده لنفسه)",
+  "english": "(And Joseph ben Menasseh wrote [this] in his own hand, for himself.)",
+  "notes": [
+   "The scribe's colophon, in Judeo-Arabic; in parentheses in the print. בכט = بخطّ (כ for خ). It is not a heading of the Hebrew rendering.",
+   "Epstein n. כט: after it, in another hand, the manuscript has passages of Mishnah and Talmud Sanhedrin (\"יקוב הדין את ההר\", and the Mishnah on those strangled; reference only). The print gives no glossary entries after the colophon: the Gittin glossary ends with לגירא."
+  ],
+  "arukh": "none",
+  "epstein": [
+   "כט"
+  ]
+ },
+ {
+  "n": 48,
+  "page": 9,
+  "lemma": "דמפריש",
+  "talmud": "Gittin 69b:1 (Bavli: דמפריק)",
+  "gloss_he": "[מא יפצל אל] אמר יסמי הכדא ואשיא יקאל אדא אכלהא אל מריץ אן כאן מן אהל אלמות עאגלה ואין כאן מן אהל אל עאפיה קרבת מא כאן הדא יקאל לה מפריש",
+  "gloss_ar": "[ما يفصل الـ]أمر، يسمّى هكذا. وأشياء يقال: إذا أكلها المريض، إن كان من أهل الموت عاجَلَه، وإن كان من أهل العافية قرُبت. ما كان هذا يقال له מפריש",
+  "english": "[That which decides the] matter (lit. separates); it is called so. And things of which it is said: when the sick man eats them, if he is of those destined for death, it hastens [death] on him; and if he is of those destined for recovery, [recovery] comes near. Whatever is like this is called *mafrish*.",
+  "notes": [
+   "Overlap: the Oxford manuscript (Bodl. Heb. e. 77, leaf 47a) begins here, in the middle of this gloss, at אמר; the first words (מא יפצל אל, in brackets) are from p. 8. P. 8 has the same entry from the other witness (the Cambridge fragment): see the p. 8 entry דמפריש.",
+   "Epstein, n. to l. 1: the Cambridge text differs (הכדי for הכדא; חיוה for עאפיה; קרבת עאפיתה; מתל הדא) (reference only). The Oxford text has no subject for קרבת; supplied from Cambridge (\"its recovery comes near\").",
+   "ואין: the yod is clearly printed (doubts line 2); read Arabic *wa-in*.",
+   "The Gaon reads דמפריש (so MS Munich and the *Arukh*, Epstein p. 8 n. כז); the Bavli on disk has דמפריק. Rashi (on דמפרק): \"it tears his limbs apart\".",
+   "*Arukh*, Letter Nun 210 (נפק): \"נפקא לא ניכול משום דמפריש פי' דמעקיר\" — the same reading דמפריש, but explained as \"it uproots\". Disagrees with the Gaon's \"decides the matter\"."
+  ],
+  "arukh": "Sefer HeArukh, Letter Nun 210",
+  "epstein": [
+   "p. 9, l. 1"
+  ]
+ },
+ {
+  "n": 49,
+  "page": 9,
+  "lemma": "לגירא",
+  "talmud": "Gittin 69b:2",
+  "gloss_he": "מן אצאבה סחם",
+  "gloss_ar": "من أصابه سهم",
+  "english": "One whom an arrow has struck.",
+  "notes": [
+   "⚠ סחם: the 1-bit scan prints ה closed, like ח (doubts line 4, both words in the line). Only סהם = *sahm* (سهم) \"arrow\" gives sense; p. 8 (Cambridge) prints סהם. Read *sahm*.",
+   "The Gaon takes גירא literally (\"arrow\"). Rashi: an ailment called *espointe* (a stabbing pain).",
+   "*Arukh*, Letter Lamed 82 cites \"לגירה\" in this passage but explains only גירא דלוליתא. No comparison."
+  ],
+  "arukh": "none found (cf. Sefer HeArukh, Letter Lamed 82)",
+  "epstein": []
+ },
+ {
+  "n": 50,
+  "page": 9,
+  "lemma": "גירא דלוליתא",
+  "talmud": "Gittin 69b:2 (Bavli: גירא דליליתא)",
+  "gloss_he": "סחם אל נכל יקלבה במעני יגעל אל סנאן אלי אספל",
+  "gloss_ar": "سهم النخل يقلبه، بمعنى يجعل السنان إلى أسفل",
+  "english": "The arrow of the palm (?). He turns it over, that is, he puts the point downward.",
+  "notes": [
+   "⚠ סחם read *sahm* \"arrow\", as in the entry before.",
+   "⚠ סהם אל נכל, \"arrow of the palm\" (Epstein's rendering also has \"the palm\"): it is not clear why the Gaon connects לוליתא with the palm; not settled.",
+   "Epstein, n. to l. 4: MS Munich דלוליית; the printed editions דלילתא (דליליתא); cf. the *Arukh* s.v. גירא, Shabbat 109a (reference only).",
+   "Rashi: \"the arrow of Lilith: a stone made like an arrow that falls with the hail\"; ונפכיה: \"the point downward and the handle upward\" — the same act as the Gaon's.",
+   "*Arukh*, Letter Lamed 82 (לוליתא): \"אבן עשוי כחץ הנופל עם הברד ומהפכה השטן [= השנן?] למטה\" (a stone made like an arrow that falls with the hail; he turns it point downward). Agrees on turning the point down; differs on what the arrow is. Partial."
+  ],
+  "arukh": "Sefer HeArukh, Letter Lamed 82",
+  "epstein": [
+   "p. 9, l. 4"
+  ]
+ },
+ {
+  "n": 51,
+  "page": 9,
+  "lemma": "וניזדהר מגילויא",
+  "talmud": "Gittin 69b:2",
+  "gloss_he": "יחדר מן אן יכון מכשופא בל יראעי אל מא אלי אן ישרב מנה אל כלב",
+  "gloss_ar": "يحذر من أن يكون مكشوفًا، بل يراعي الماء إلى أن يشرب منه الكلب",
+  "english": "He shall beware lest it be uncovered; rather he shall watch over the water until the dog drinks from it.",
+  "notes": [
+   "The cure (Bavli): water from which a dog drank at night; the Gaon explains the warning as keeping that water covered and watched.",
+   "Rashi: \"that they be in a place where no snake is found\".",
+   "*Arukh*: no entry for this phrase."
+  ],
+  "arukh": "none found",
+  "epstein": []
+ },
+ {
+  "n": 52,
+  "page": 9,
+  "lemma": "לגילויא",
+  "talmud": "Gittin 69b:2",
+  "gloss_he": "מן שרב מאא מכשופא",
+  "gloss_ar": "من شرب ماءً مكشوفًا",
+  "english": "One who has drunk uncovered water.",
+  "notes": [
+   "*Gilluy*: water left uncovered, which a snake may have drunk from (the Talmudic danger); the cure is \"an *anpaka* of undiluted wine\".",
+   "*Arukh*: no entry for this phrase."
+  ],
+  "arukh": "none found",
+  "epstein": []
+ },
+ {
+  "n": 53,
+  "page": 9,
+  "lemma": "אהלא תולעאבא",
+  "talmud": "Gittin 69b:3 (Bavli: באהלא תולאנא)",
+  "gloss_he": "אשנאן שביה כאל דוד",
+  "gloss_ar": "أشنان شبيه بالدود",
+  "english": "*Ushnān* (saltwort, the washing-alkali plant), resembling worms.",
+  "notes": [
+   "*ushnān* (أشنان) = the alkali plants whose ash is used as soap. Löw, *Flora* I 647 (Itkin's transcription): *ushnān* is the alkali herb (*Arthrocnemum glaucum*, *Seidlitzia rosmarinus*, *Anabasis articulata*, *Salsola kali* in the sources). I 645: the Aramaic אהלא of Gittin 69b is not aloe but the washing plant; the Syriac glossaries render ܐܗܠܐ as *ushnān*; Löw compares the word with *ghāsūl* (*Mesembryanthemum nodiflorum*, ice plant). Löw, *Flora* IV 159 lists this gloss of Sherira as אהלא תולעאנא (Epstein's reading), and IV 513 adds that there is *ahlā* of different colours. Confirms the identification.",
+   "⚠ Lemma: printed תולעאבא; Epstein n. to l. 8 reads תולעאנא (his Hebrew rendering also has תולעאנא), with references to the Geonic commentary 114, 8 and n. 26, *Teshuvot ha-Geonim* (Assaf) 41b, Festschrift Blau p. 83 (reference only).",
+   "⚠ כאל דוד: Epstein's n. to l. 9 corrects כאל to באל (transcribed there \"באל דור\"; ד/ר, probably באל דוד); Arabic *shabīh bi-l-dūd* \"resembling worms\". The Gaon derives תולענא from תולעת \"worm\".",
+   "Rashi: \"red ahala, like the scarlet worm\".",
+   "*Arukh*, Letter Alef 177 (אהל): אוהלא is a kind of *borit* and *neter* used for washing, \"and I heard that its root is a kind of herb\"; on this phrase (cited from Shabbat 110a) \"אדום כתולעת שני\" (red like the scarlet worm). Letter Resh 141 cites this passage without explanation. Agrees on the washing plant; differs on תולענא (red vs. worm-like). Partial."
+  ],
+  "arukh": "Sefer HeArukh, Letter Alef 177; Letter Resh 141",
+  "epstein": [
+   "p. 9, l. 8",
+   "p. 9, l. 9"
+  ]
+ },
+ {
+  "n": 54,
+  "page": 9,
+  "lemma": "מירסא",
+  "talmud": "Gittin 69b:3 (Bavli: למורסא)",
+  "gloss_he": "מגץ אל בטן",
+  "gloss_ar": "مغص البطن",
+  "english": "Colic of the belly.",
+  "notes": [
+   "*maghṣ* (مغص) = gripes, colic. מגץ: the middle letter is ג (doubts, settled).",
+   "*Arukh*, Letter Resh 141 (רס): \"(גיטין סט) למורסא אנפקא דחמרא באהלא תולענא מכה טרייה\" (a fresh wound). Disagrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Resh 141",
+  "epstein": []
+ },
+ {
+  "n": 55,
+  "page": 9,
+  "lemma": "פירחא דליבא",
+  "talmud": "Gittin 69b:4 (also 69b:5)",
+  "gloss_he": "טוף אל פואד",
+  "gloss_ar": "طوف الفؤاد",
+  "english": "The heart's going round (?), i.e. its fluttering.",
+  "notes": [
+   "⚠ *ṭawf* (طوف) is \"going round, circling\"; as a heart complaint the sense is not certain (Epstein's rendering: \"שטף (סבוב)\"). Rashi: \"his heart flutters\" (Old French *pasmer*, to faint).",
+   "*Arukh*, Letter Peh 463 (פרח) cites the passage (לפרתא דליבא) and says only that these words are close in meaning; no definition. No comparison."
+  ],
+  "arukh": "none found (cf. Sefer HeArukh, Letter Peh 463)",
+  "epstein": []
+ },
+ {
+  "n": 56,
+  "page": 9,
+  "lemma": "בשהיה",
+  "talmud": "not in the Bavli; between פירחא דליבא and ליוקרא דליבא (Gittin 69b:4)",
+  "gloss_he": "מא לא ידרא מא הו",
+  "gloss_ar": "ما لا يُدرى ما هو",
+  "english": "Something of which it is not known what it is.",
+  "notes": [
+   "⚠ The word is not in the Bavli on disk, nor in the Gaon's own Talmud text as printed (p. 3, which begins after the first cure of 69b:4). By its place it may stand for the Gaon's form of בכמכא (\"in *kamkha*\", 69b:4, where the barley cakes are soaked); not settled. Epstein's rendering marks it (?).",
+   "The Gaon says plainly that the word is not known.",
+   "*Arukh*: none (Letter Kaf 167 cites the passage for כמכא only)."
+  ],
+  "arukh": "none found",
+  "epstein": []
+ },
+ {
+  "n": 57,
+  "page": 9,
+  "lemma": "ליוקרא דליבא",
+  "talmud": "Gittin 69b:4",
+  "gloss_he": "תקל אל פואד",
+  "gloss_ar": "ثقل الفؤاد",
+  "english": "Heaviness of the heart.",
+  "notes": [
+   "Rashi: \"his heart is heavy on him\".",
+   "*Arukh*, Letter Yod 89 (יקר): \"ליוקרא דליבא כבד\" (heavy). Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Yod 89",
+  "epstein": []
+ },
+ {
+  "n": 58,
+  "page": 9,
+  "lemma": "כירושיאתא",
+  "talmud": "Gittin 69b:4–5 (Bavli: ברושייאתא)",
+  "gloss_he": "קרץ",
+  "gloss_ar": "قرص",
+  "english": "Round cakes (*qurṣ*).",
+  "notes": [
+   "*qurṣ* (قرص) = a round flat loaf or disc. Rashi: \"loaves\" (חלות).",
+   "The Gaon's own Talmud text also has כירושיאתא (p. 3, l. 5).",
+   "*Arukh*, Letter Kaf 167 cites the passage as \"קרישותא דשערי\" without explanation. No comparison."
+  ],
+  "arukh": "none found (cf. Sefer HeArukh, Letter Kaf 167)",
+  "epstein": []
+ },
+ {
+  "n": 59,
+  "page": 9,
+  "lemma": "פרחי",
+  "talmud": "Gittin 69b:4–5 (Bavli: דשערי, דחיטי; the Gaon's text apparently read דפרחי)",
+  "gloss_he": "כבד",
+  "gloss_ar": "كبر",
+  "english": "Caper (*kabar*).",
+  "notes": [
+   "⚠ Printed כבד; Epstein n. to l. 12 reads כבר = *kabar* (كبر), the caper. ד/ר is a doubtful pair in this print; only כבר gives sense. Only פרחי is letter-spaced.",
+   "Epstein n. to l. 12: the Gaon's reading was apparently כירושיאתא … דפרחי (his Talmud text on p. 3 was corrected after the common text); פרחא = Arabic *kabar*, caper; Löw [*Aramäische Pflanzennamen*] 262; further Geonic parallels (reference only).",
+   "Caper = *Capparis*. Löw, *Flora* I 324 (Itkin's transcription): Aramaic פרחא is the caper (flower bud); I 330: Arabic *kabar*. Löw, *Flora* IV 160 lists this gloss of Sherira: דפרחי … כירושיאתא, Arabic *kabar*, caper. This supports the reading כבר. Confirms the identification.",
+   "*Arukh*, Letter Peh 464 (פרחא, on Berakhot 36a): \"פי' צלף ובלעז קפר\"א\" (caper). Agrees with the Gaon's identification (another passage)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Peh 464",
+  "epstein": [
+   "p. 9, l. 12"
+  ]
+ },
+ {
+  "n": 60,
+  "page": 9,
+  "lemma": "צירחא דליבא",
+  "talmud": "Gittin 69b:6 (Bavli: לצרחא דליבא)",
+  "gloss_he": "חרקה אל פואד",
+  "gloss_ar": "حرقة الفؤاد",
+  "english": "Burning of the heart.",
+  "notes": [
+   "*ḥurqa* (حرقة) = burning. Rashi: \"pain of the heart\".",
+   "*Arukh*, Letter Tzadi 190 (צרח), citing this passage: \"פי' כאב הלב\" (pain of the heart). Partial."
+  ],
+  "arukh": "Sefer HeArukh, Letter Tzadi 190",
+  "epstein": []
+ },
+ {
+  "n": 61,
+  "page": 9,
+  "lemma": "ניניא",
+  "talmud": "Gittin 69b:6 (Bavli: נינייא; the Gaon's text, p. 3, l. 7: בניניא)",
+  "gloss_he": "הוא נאנכואה",
+  "gloss_ar": "هو نانخواه",
+  "english": "It is *nānkhwāh* (ajowan).",
+  "notes": [
+   "*nānkhwāh* (نانخواه, Persian *nān-khwāh*) = ajowan. Löw, *Flora* III 421–422 (Itkin's transcription): talmudic *nīnyā* (ננחא) is *Ammi* (*A. visnaga*, *A. majus*, *A. copticum*), used in Gittin 69b; the Syriac ܢܝܢܝܐ is everywhere rendered *nānkhwāh*; the gloss \"mint\" comes from a confusion of *nānʿā* (mint) with *nīnyā*. III 438: Meyerhof's *nānkhūh* = *Carum copticum* (ajowan). Löw, *Flora* IV 160 lists this gloss of Sherira: *Ammi*, Arabic *nānkhawā*. Confirms the identification, and explains Rashi's \"mint\" as a confusion.",
+   "Epstein n. to l. 13: Löw [*Aramäische Pflanzennamen*] 259, 424 (reference only).",
+   "Rashi: mint (מינט\"ה).",
+   "*Arukh*, Letter Tzadi 190 cites \"בנניא\" here without explanation; Letter Nun 157 (נניא, on other passages): \"נניא מנתא בלע\"ז\" (mint). Disagrees with the Gaon."
+  ],
+  "arukh": "Sefer HeArukh, Letter Tzadi 190; Letter Nun 157",
+  "epstein": [
+   "p. 9, l. 13"
+  ]
+ },
+ {
+  "n": 62,
+  "page": 9,
+  "lemma": "כירצא",
+  "talmud": "Gittin 69b:8 (Bavli: לכירצא; the Gaon's text, p. 3, l. 8: קיצרא, read קירצא)",
+  "gloss_he": "שביה באל קרץ יגדה אל אנסן פי בטנה",
+  "gloss_ar": "شبيه بالقرص يجده الإنسان في بطنه",
+  "english": "[Something] like a disc, which a person finds in his belly.",
+  "notes": [
+   "Perhaps the segments of a tapeworm (my suggestion).",
+   "Rashi: worms in the intestines.",
+   "*Arukh*, Letter Kaf 376 (כרץ), citing this passage: \"פי' שרץ בני מעיים\" (a creeping thing of the intestines). Both a thing in the belly; Partial."
+  ],
+  "arukh": "Sefer HeArukh, Letter Kaf 376",
+  "epstein": []
+ },
+ {
+  "n": 63,
+  "page": 9,
+  "lemma": "אנפקא",
+  "talmud": "Gittin 69b:8 (also 69b:2)",
+  "gloss_he": "אנפאק יערף והוא מקדאר מא שביה באל רטל",
+  "gloss_ar": "أنفاق يُعرف، وهو مقدار ما شبيه بالرطل",
+  "english": "A known *anfāq*; and it is a certain measure, like the *raṭl*.",
+  "notes": [
+   "Epstein n. to l. 14: refers to his article in REJ 74, p. 42 n. 2 (reference only).",
+   "Rashi (69b:2): \"it is a quarter [log], and so is the vessel called\".",
+   "*Arukh*, Letter Alef 535 (אנפק), citing this passage: \"כלי מחזיק רביעית\" (a vessel holding a quarter). Agrees that it is a measure; the sizes differ (*raṭl* vs. quarter log). Partial."
+  ],
+  "arukh": "Sefer HeArukh, Letter Alef 535",
+  "epstein": [
+   "p. 9, l. 14"
+  ]
+ },
+ {
+  "n": 64,
+  "page": 9,
+  "lemma": "אטרף דיראה",
+  "talmud": "Gittin 69b:8 (Bavli: באטרפא דעראה; the Gaon's text, p. 3, l. 15: באטרף דיראי)",
+  "gloss_he": "ורק חשישה תערף באל דיראניה",
+  "gloss_ar": "ورق حشيشة تُعرف بالديرانية (؟)",
+  "english": "The leaves of a herb known as *al-dīrāniyya* (?).",
+  "notes": [
+   "⚠ *al-dīrāniyya* (?) is not identified.",
+   "⚠ Lemma: the text prints דיראה (left leg detached: ה, doubts line 16); Epstein's rendering has דיראת. Kept as printed.",
+   "Rashi: the leaf of the ערא tree, laurel (לוריי\"ר). Löw, *Flora* II 122 (Itkin's transcription): Babylonian folk medicine uses laurel leaves, טרפא דערא (Gittin 69b), against intestinal worms. Löw, *Flora* IV 160 cites this gloss of Sherira: with the reading דיראה it means \"the leaf of the plant called *dīrāniyya*\"; the correct reading is ד־ערא (laurel), as in the *Arukh* and Rashi. Löw does not identify *dīrāniyya*. ⚠ The English keeps the Gaon's reading; by Löw the Talmud means laurel.",
+   "*Arukh*, Letter Ayin 257 (ער): \"(גיטין סט) טרפא דערא פי' בלע\"ז לאור\"ו\" (laurel). The Gaon calls it a herb (*ḥashīsha*), not a tree. Disagrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Ayin 257",
+  "epstein": []
+ },
+ {
+  "n": 65,
+  "page": 9,
+  "lemma": "לכירצא חיוארא",
+  "talmud": "Gittin 69b:8 (Bavli: לכירצא חיורא)",
+  "gloss_he": "סחג פי אל שמעא ויכון פי אל גאיט שי אכיץ",
+  "gloss_ar": "سحج في الأمعاء، ويكون في الغائط شيء أبيض",
+  "english": "Excoriation (dysentery) in the intestines, and there is something white in the stool.",
+  "notes": [
+   "*saḥj* (سحج) = excoriation of the bowel, a dysentery (Arabic medical term).",
+   "⚠ שמעא: printed so, with a small mark over the ש (doubts line 17). Read אמעא = *al-amʿāʾ* \"the intestines\", as in Epstein's rendering (במעים).",
+   "⚠ אכיץ: Epstein n. to l. 18 reads אביץ = *abyaḍ* \"white\" (ב/כ); so also the Bavli's חיורא.",
+   "*Arukh*: no entry for this phrase (Letter Kaf 376 explains plain כירצא)."
+  ],
+  "arukh": "none found",
+  "epstein": [
+   "p. 9, l. 18"
+  ]
+ },
+ {
+  "n": 66,
+  "page": 9,
+  "lemma": "[ביזרא גלגילא]",
+  "talmud": "Gittin 69b:8 (ליתי ביזרא גלגילא וניציירה בשיסתג וניתייריה במיא … ונזדהר מבינתא)",
+  "gloss_he": "בזר אל גרגיר ינעקה ויצפיה פי כרקה ולא ישרב מן דאתה",
+  "gloss_ar": "بزر الجرجير ينقعه، ويصفّيه في خرقة، ولا يشرب من ذاته",
+  "english": "The seed of the rocket: he soaks it and strains it through a rag, and he does not drink of its substance [i.e. of the seed itself].",
+  "notes": [
+   "No headword in the manuscript: the gloss paraphrases the cure of 69b:8. The headword is supplied in brackets from the Bavli (the Gaon's own text, p. 3, l. 16: בזרא גרגילא). The gloss runs on to p. 10, l. 1 (leaf [47 b]).",
+   "*jirjīr* (جرجير) = rocket, *Eruca sativa*. Rashi: ביזרא דגלגילא = \"seed of *eruca*\". Löw, *Flora* I 491–492 (Itkin's transcription): Jewish Aramaic גרגירא is rocket; in Gittin 69b MS Munich reads גרגילא, not גלי׳; by the Geonim *gargīrā*/*gargīlā* is a herb eaten in Babylonia, Arabic *jarjīr*. Löw, *Flora* IV 159 lists this gloss of Sherira (גרגולא, Arabic *jarjīr*). Confirms the identification.",
+   "⚠ ינעקה: Epstein n. to l. 18 reads ינקעה (*yanqaʿuhu*, \"he soaks it\"), after Dr. Baneth (reference only).",
+   "כרקה (p. 10, l. 1): the last letter was settled as ה (doubts p. 10); *khirqa* (خرقة) \"rag\".",
+   "*Arukh*, Letter Bet 119 (בין), citing this passage: \"ניזדה' מביניתא … פי' יזהר שלא ישתה זרע גרגילא\" (he must take care not to drink the seed of the rocket). Agrees with the Gaon's \"he does not drink of its substance\"."
+  ],
+  "arukh": "Sefer HeArukh, Letter Bet 119",
+  "epstein": [
+   "p. 9, l. 18"
+  ]
+ },
+ {
+  "n": 67,
+  "page": 10,
+  "lemma": "למישרא",
+  "talmud": "Gittin 69b:9",
+  "gloss_he": "חל אל בטן",
+  "gloss_ar": "حلّ البطن",
+  "english": "Loosening of the belly.",
+  "notes": [
+   "Rashi (למשרי): \"to loosen a man who is constipated\".",
+   "*Arukh*, Letter Shin 423 (שר), citing this passage: \"פי' לשלשל מי שהוא עצור\" (to loosen one who is bound). Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Shin 423",
+  "epstein": []
+ },
+ {
+  "n": 68,
+  "page": 10,
+  "lemma": "למיסר",
+  "talmud": "Gittin 69b:9",
+  "gloss_he": "שרחא",
+  "gloss_ar": "شدّها (؟)",
+  "english": "Binding it (?).",
+  "notes": [
+   "⚠ As printed, שרחא gives no Arabic sense. A reading שדהא = *shaddu-hā* (شدّها) \"binding it [the belly]\" would be the opposite of *ḥall al-baṭn* in the entry before; ד/ר and ה/ח are both doubtful pairs in this scan. My conjecture, not settled. Epstein's rendering (printed תיזוקת) may itself stand for חיזוקה, \"tightening\", which would fit.",
+   "Rashi: \"to stop the diarrhoea\".",
+   "*Arukh*: no explanation of למיסר in this passage."
+  ],
+  "arukh": "none found",
+  "epstein": []
+ },
+ {
+  "n": 69,
+  "page": 10,
+  "lemma": "מיסיסין יבשה",
+  "talmud": "Gittin 69b:9 (Bavli: סיסין … יבישתא; the Gaon's text, p. 3, l. 18: מיסיסין יבישתא)",
+  "gloss_he": "סיסמכר והו נוע מן אלמדו",
+  "gloss_ar": "سيسنبر وهو نوع من المرو",
+  "english": "*Sīsanbar* (a mint), and it is a kind of *marw*.",
+  "notes": [
+   "⚠ Printed סיסמכר and אלמדו; Epstein n. to l. 3 reads סיסמבר (Löw [*Aramäische Pflanzennamen*] 271) and אלמרו (ibid. 153) (reference only). ב/כ and ד/ר are doubtful pairs in this print.",
+   "⚠ *sīsanbar* (سيسنبر) = water mint: Löw, *Flora* II 65, 77 (Itkin's transcription): from Greek *sisymbrion*, used for *Mentha aquatica*. *marw* (مرو) is a kind of *Origanum* (II 84). But Löw, *Flora* I 376: מי סיסין of Gittin 69b is chamomile tea (Geonic tradition: *bābūnaj*); fresh chamomile binds, dried chamomile purges. IV 160 cites this gloss of Sherira (\"*sīsunbar*, a kind of *marw*, water mint\") and corrects it: a decoction of fresh or dried chamomile. The English keeps the Gaon's identification; by Löw the Talmud means chamomile.",
+   "Epstein (p. 3, n. to l. 18) compares Berakhot 44b מי סיסין יבשה.",
+   "Rashi: סיסין = פוליאו\"ל (pennyroyal, *Mentha pulegium*).",
+   "*Arukh*, Letter Heh 188 (on Berakhot 44b): \"סיסין פולין\" (*pulegium*?); Letter Samekh 286 (*Musaf*): a herb with a black, long seed. The first agrees in kind (a mint), the second does not. Partial."
+  ],
+  "arukh": "Sefer HeArukh, Letter Heh 188; Letter Samekh 286",
+  "epstein": [
+   "p. 10, l. 3"
+  ]
+ },
+ {
+  "n": 70,
+  "page": 10,
+  "lemma": "ביני רמיא",
+  "talmud": "Gittin 69b:10 (Bavli: ביני דמיא)",
+  "gloss_he": "עלק אל מא",
+  "gloss_ar": "علق الماء",
+  "english": "Water leeches.",
+  "notes": [
+   "⚠ Lemma: printed רמיא; Epstein n. to l. 3 reads דמיא (his rendering has דמיא). ד/ר.",
+   "Rashi: \"seven water leeches\".",
+   "*Arukh*, Letter Bet 123 (בינא): \"שב ביני דמיא פירוש עלוקה\" (leech). Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Bet 123",
+  "epstein": [
+   "p. 10, l. 3"
+  ]
+ },
+ {
+  "n": 71,
+  "page": 10,
+  "lemma": "ציפריתא",
+  "talmud": "Gittin 69b:10 (Bavli: טחלא דציפרתא)",
+  "gloss_he": "דתנן צפורת כרמים בין חיה ובין מיתה כל שהיא שמצניעין אותה לרפואה",
+  "gloss_ar": "— (Hebrew gloss)",
+  "english": "As we have learned [in the Mishnah]: \"The vine-bird (*tsipporet keramim*), whether alive or dead, in any amount, because it is stored away for medicine.\"",
+  "notes": [
+   "The Gaon identifies ציפריתא with the Mishnah's צפורת כרמים: Mishnah Shabbat 9:7 (checked on disk), Bavli Shabbat 90b (Epstein n. to l. 4 gives Shabbat 90b).",
+   "⚠ ובין: printed וכין (ב/כ); read ובין, as the Mishnah.",
+   "Rashi on Gittin 69b: ציפרתא = \"a she-goat that has not given birth\". The Gaon's identification differs.",
+   "*Arukh*, Letter Tzadi 152 explains צפורת כרמים (on Shabbat 90b) as a kind of locust, without this passage. No comparison."
+  ],
+  "arukh": "none found (cf. Sefer HeArukh, Letter Tzadi 152)",
+  "epstein": [
+   "p. 10, l. 4"
+  ]
+ },
+ {
+  "n": 72,
+  "page": 10,
+  "lemma": "ניטיחיוה בני איראכי",
+  "talmud": "Gittin 69b:11 (Bavli: ניטחייה ביני אורבי דביתא חדתא; the Gaon's text, p. 4, l. 7: ניטיחיות ביני איראבי)",
+  "gloss_he": "ילצקהא בין סאפאת אל בנא",
+  "gloss_ar": "يلصقها بين سافات البناء",
+  "english": "He sticks it between the courses of the building.",
+  "notes": [
+   "*sāfa*, pl. *sāfāt* (سافات) = a course of bricks or stones.",
+   "Epstein n. to l. 6: read איראבי, cf. above (p. 4, n. to l. 7) (reference only).",
+   "Rashi: \"he smears it on the wall, and it sticks between the rows of the wall\" — the same.",
+   "*Arukh*, Letter Tet 40 (טח) cites \"נטחייה ביני ארבי דביתא חדתא\" without explanation. No comparison."
+  ],
+  "arukh": "none found (cf. Sefer HeArukh, Letter Tet 40)",
+  "epstein": [
+   "p. 10, l. 6"
+  ]
+ },
+ {
+  "n": 73,
+  "page": 10,
+  "lemma": "ביניתא",
+  "talmud": "Gittin 69b:12",
+  "gloss_he": "סמכה תערף באל בניה",
+  "gloss_ar": "سمكة تُعرف بالبنّيّة",
+  "english": "A fish known as *al-binniyya*.",
+  "notes": [
+   "*binnī* (بنّي) is a Mesopotamian fish, usually identified with a barbel (*Barbus sharpeyi*) (not checked in a source on disk). Not a plant. Löw, *Flora* I 483 (correction printed in IV 590; Itkin's transcription) mentions ביניתא only in passing (Makkot 16a): a fish, probably the weatherfish (*Cobitis fossilis*), named from its barbels.",
+   "⚠ סמכה: the last letter may be ת in the scan (ה/ת); *samaka* (سمكة) \"fish\".",
+   "Epstein n. to l. 7: Löw in the Nöldeke Festschrift I p. 551; Lidzbarski (reference only).",
+   "Rashi: \"a fish\". *Arukh*, Letter Bet 255 (בניתא), citing this passage: \"פירוש דג\" (*Musaf*). Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Bet 255",
+  "epstein": [
+   "p. 10, l. 7"
+  ]
+ },
+ {
+  "n": 74,
+  "page": 10,
+  "lemma": "בי נפאחא",
+  "talmud": "Gittin 69b:12 (Bavli: בי נפחא)",
+  "gloss_he": "בית אלחדאד",
+  "gloss_ar": "بيت الحدّاد",
+  "english": "The blacksmith's house.",
+  "notes": [
+   "ב of בי: square base corner (doubts, settled).",
+   "*Arukh*, Letter Nun 200 (נפח): \"תרגום חרש ברזל נפחא מפרזלא\" (smith), without this passage. Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Nun 200",
+  "epstein": []
+ },
+ {
+  "n": 75,
+  "page": 10,
+  "lemma": "לשחתא",
+  "talmud": "Gittin 69b:14 (Bavli: לרושחתא; the Gaon's text, p. 4, l. 18, and the Arukh: לשחתא)",
+  "gloss_he": "אלקרות",
+  "gloss_ar": "القروح",
+  "english": "Ulcers (*al-qurūḥ*).",
+  "notes": [
+   "⚠ Printed אלקרות (doubts: a foot on the last letter). As printed it gives no sense; *al-qurūḥ* (القروح) \"ulcers, sores\" (ח/ת) fits Epstein's rendering (פצעים). Read so.",
+   "Epstein n. to l. 8: so the *Arukh*'s reading (לשחתא) (reference only).",
+   "Rashi (לרושחתא): \"תחתוניות\" (piles).",
+   "*Arukh*, Letter Shin 158 (שחתא): \"לשחיתא ליתי אקקיא פי' תחתוניות\" (piles). Disagrees (sores in general vs. piles)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Shin 158",
+  "epstein": [
+   "p. 10, l. 8"
+  ]
+ },
+ {
+  "n": 76,
+  "page": 10,
+  "lemma": "אקקיא",
+  "talmud": "Gittin 69b:14 (Bavli: אקיקא)",
+  "gloss_he": "כדי יסמא באל עראק",
+  "gloss_ar": "كذا يُسمّى بالعراق",
+  "english": "So it is called in Iraq.",
+  "notes": [
+   "The Gaon gives the name as current in Iraq: Arabic *aqāqiyā* (أقاقيا), the thickened juice of the acacia pods. Löw, *Flora* II 388 (Itkin's transcription): Aramaic and Arabic אקקיא / اقاقيا is the extract of the green pods of the acacia (*Acacia nilotica*), not the tree; he cites this passage (Gittin 69b) for its use as a drug. Löw, *Flora* I 649: Rashi's קקולי for אקקיא is an error. Löw, *Flora* IV 159 lists this gloss of Sherira (אקקיא, with a reference to II 387). Confirms the identification.",
+   "Epstein n. to l. 8: Löw [*Aramäische Pflanzennamen*] 197 (reference only).",
+   "Rashi: a herb called קקול\"י.",
+   "*Arukh*, Letter Alef 836 (אקקיא) cites the passage; only the *Musaf* explains it (the fruit of a tree whose thick juice is called the Egyptian thorn). The Gaon gives no explanation to compare."
+  ],
+  "arukh": "none found (cf. Sefer HeArukh, Letter Alef 836)",
+  "epstein": [
+   "p. 10, l. 8"
+  ]
+ },
+ {
+  "n": 77,
+  "page": 10,
+  "lemma": "לוא",
+  "talmud": "Gittin 69b:14 (Bavli: ואילווא; the Gaon's text, p. 4, l. 18: ולוא)",
+  "gloss_he": "מגאת",
+  "gloss_ar": "مغاث",
+  "english": "*Mughāth*.",
+  "notes": [
+   "⚠ *mughāth* (مغاث) is the root of *Glossostemon bruguieri*, a drug of Iraq and Persia. Löw, *Flora* III 89 and IV 553 (Itkin's transcription): the Syriac glossaries explain *mughāth* as \"Adam's root\"; in the addenda Löw gives *mughāth hindī* as the root of *Glossostemon bruguieri*. Löw, *Flora* IV 159 lists this gloss of Sherira: אלוא \"(written לוא)\", aloe (II 150), \"Arabic *muǵāṯ*?\" with a question mark. So Löw too takes the headword as aloe and doubts the Arabic. *mughāth* is not aloe (*ṣabir*), which the Bavli's אילווא and Rashi (אלואיי\"ן) have (Löw, *Flora* II 150 gives אלוא, אילווא of Gittin 69 as aloe).",
+   "*Arukh*, Letter Alef 836 cites \"ואילווא\" in this passage without explanation. No comparison."
+  ],
+  "arukh": "none found (cf. Sefer HeArukh, Letter Alef 836)",
+  "epstein": []
+ },
+ {
+  "n": 78,
+  "page": 10,
+  "lemma": "אספידכא",
+  "talmud": "Gittin 69b:14 (Bavli: ואספירכא; the Gaon's text, p. 5, l. 1: איספדכא)",
+  "gloss_he": "אספידאג והוא ממיני סיד",
+  "gloss_ar": "إسفيداج [Heb.: והוא ממיני סיד]",
+  "english": "*Isfīdāj* (white lead); and it is of the kinds of lime.",
+  "notes": [
+   "*isfīdāj* (إسفيداج) = white lead, ceruse (standard). A mineral: Löw, *Flora* not relevant.",
+   "Mixed gloss: the Arabic name, then a Hebrew clause.",
+   "Epstein n. to l. 9: Geonic commentary 15, 7 and n. 17 there (reference only).",
+   "Rashi: \"quicksilver\".",
+   "*Arukh*, Letter Alef 624 (אספדיכא): first explanation \"כסף חי\" (quicksilver); \"פי' אחר מטיפולי נשים\" (a women's cosmetic); the *Musaf*: \"in Arabic, a women's cosmetic … made of lead dissolved in vinegar and turned to white dust\" (= *isfīdāj*). The first explanation disagrees; the alternative and the *Musaf* agree. Partial."
+  ],
+  "arukh": "Sefer HeArukh, Letter Alef 624",
+  "epstein": [
+   "p. 10, l. 9"
+  ]
+ },
+ {
+  "n": 79,
+  "page": 10,
+  "lemma": "מרתכא",
+  "talmud": "Gittin 69b:14",
+  "gloss_he": "יסמא מרתך",
+  "gloss_ar": "يسمّى مرتك",
+  "english": "It is called *martak* (litharge).",
+  "notes": [
+   "*martak* (مرتك, Persian *murdāsang*) = litharge, lead oxide (standard). A mineral: Löw, *Flora* not relevant.",
+   "Epstein n. to l. 10: Levy III 264, and Fleischer there, 319 (reference only).",
+   "Rashi: \"קוגילו\"ן, from the dross of silver\".",
+   "*Arukh*, Letter Mem 580 (מרתכא), citing this passage: \"פי' אבן שקורין לה ליתרגירו\" (litharge); the *Musaf*: \"in the language of Ishmael [= Arabic], the dross of silver and gold\". Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Mem 580",
+  "epstein": [
+   "p. 10, l. 10"
+  ]
+ },
+ {
+  "n": 80,
+  "page": 10,
+  "lemma": "חומרתא דפילין",
+  "talmud": "Gittin 69b:14 (Bavli: וחומרתא דפילון)",
+  "gloss_he": "ידועת בטיית אלמוש",
+  "gloss_ar": "[Heb.: ידועה] بالعربية الموش (؟)",
+  "english": "Known; in Arabic, *al-mūsh* (?).",
+  "notes": [
+   "⚠ *al-mūsh* (?) is not identified. Löw, *Flora* II 118 (Itkin's transcription): חומרתא דפילון (Shabbat 62a, Gittin 69b) is a ball of malabathrum (*phyllon*, the leaves of *Cinnamomum tamala*), the form in which this drug came to market. Löw, *Flora* IV 160 lists this gloss of Sherira: read דפילון, Arabic אלמוש; he does not explain *al-mūsh*. Not found elsewhere in Löw's *Flora* (Itkin's transcription) (searched: אלמוש, الموش, *mūš*).",
+   "ידועת: printed so (doubts, settled: a foot on the last letter); Hebrew ידועה \"known\", as Epstein's rendering.",
+   "Rashi: a pendant of gold or silver that women hang on the neck, with oil mixed with a spice called פילון.",
+   "*Arukh*, Letter Chet 236 (חמר), citing this passage: \"קשר שיש בו מיני בשמים מעורבים\" (a knot holding mixed spices); the *Musaf*: פילון in Greek = flowers and fragrant herbs. The Gaon's word cannot be compared until it is identified."
+  ],
+  "arukh": "none found (cf. Sefer HeArukh, Letter Chet 236)",
+  "epstein": []
+ },
+ {
+  "n": 81,
+  "page": 10,
+  "lemma": "שיאפי דאמימתא",
+  "talmud": "Gittin 69b:14 (Bavli: ושיאפא דחמימתא; the Gaon's text, p. 5, l. 2: דאממיתא)",
+  "gloss_he": "כדי יסמי באל עראק שיאף אמאמיתא",
+  "gloss_ar": "كذا يُسمّى بالعراق شياف ماميثا",
+  "english": "So it is called in Iraq: *shiyāf māmīthā* (pastilles of *māmīthā*).",
+  "notes": [
+   "Printed: שיאפי ד'א'מ' (end of l. 11), then דאמימתא (l. 12), both letter-spaced. ד'א'מ' looks like an abbreviation of the second word, which is then written in full; the lemma is given here without it.",
+   "*shiyāf* (شياف) = medicinal pastilles, mostly eye-salves; *māmīthā* (ماميثا) = the juice of the horned poppy, *Glaucium*. Löw, *Flora* II 370 (Itkin's transcription): Syriac and Arabic *māmīthā* is *glaukion*, *Glaucium*; the salve made from it is the Bavli's שיאפא דחממיתא (Gittin 69b), to be read דממיתא, unless חממיתא is the original form. Löw, *Flora* IV 159 lists this gloss of Sherira: שיפא דאמימתא (= מאמיתא), *Glaucium*, Arabic *šajāf ʾamāmītā*. Confirms the identification.",
+   "⚠ אמאמיתא: whether the Gaon's form is *māmīthā* with a prefixed א, or a variant of the Aramaic, is not settled.",
+   "Rashi: dove's dung (\"my teacher\": hen's dung). The Gaon takes it as a drug.",
+   "*Arukh*, Letter Chet 205 (חם) cites \"ושיפא דחמימתא\" without explanation. No comparison."
+  ],
+  "arukh": "none found (cf. Sefer HeArukh, Letter Chet 205)",
+  "epstein": []
+ },
+ {
+  "n": 82,
+  "page": 10,
+  "lemma": "ונינקוט בשחקי דכיתאני",
+  "talmud": "Gittin 69b:14 (Bavli: ונינקט בשחקי דכיתנא)",
+  "gloss_he": "וימסך דלך בכרק כתאן כפיפה",
+  "gloss_ar": "ويمسك ذلك بخرق كتّان خفيفة",
+  "english": "And he holds that in light linen rags.",
+  "notes": [
+   "*kattān* (كتّان) = linen, flax. Rashi: in linen rags, which are cool in summer.",
+   "*Arukh*: no entry for this phrase."
+  ],
+  "arukh": "none found",
+  "epstein": []
+ },
+ {
+  "n": 83,
+  "page": 10,
+  "lemma": "שריגדוני",
+  "talmud": "Gittin 69b:15 (Bavli: לשיגרונא)",
+  "gloss_he": "אסתרסאל אל פכר ואל סאקיין חתי לא יטיקנהו ינא",
+  "gloss_ar": "استرسال الفخذ والساقين حتى لا يطقنه … (؟)",
+  "english": "Slackness of the thigh and the two shanks, so that they cannot bear him … (?).",
+  "notes": [
+   "⚠ פכר: printed so (doubts line 14, open); read פכד = *fakhidh* (فخذ) \"thigh\" (ד/ר), as פכדה in l. 18.",
+   "⚠ ינא: not translated; Epstein n. to l. 15 queries it (\"ינא ? צא ?\").",
+   "Epstein n. to l. 14: read שריגרוני, cf. above (p. 3, n. to l. 9: cheiragra) (reference only).",
+   "Rashi: a disease of the thighs and hip (הנק\"א).",
+   "*Arukh*, Letter Shin 67 (שגדן), citing this passage: an ailment that affects the thigh, or gout (vernacular); the *Musaf*: in Greek, pain of the thigh. Letter Mem 158: the passage with פתיא and מטחאתא. Agrees on the thighs; the Gaon speaks of slackness. Partial."
+  ],
+  "arukh": "Sefer HeArukh, Letter Shin 67; Letter Mem 158",
+  "epstein": [
+   "p. 10, l. 14",
+   "p. 10, l. 15"
+  ]
+ },
+ {
+  "n": 84,
+  "page": 10,
+  "lemma": "פתיא",
+  "talmud": "Gittin 69b:15 (פתיא דמוניני)",
+  "gloss_he": "טרף יסמי דן והוא אל כאביה אל צגירה",
+  "gloss_ar": "ظرف يسمّى دنّ، وهو الخابية الصغيرة",
+  "english": "A vessel called *dann*; and it is the small jar (*khābiya*).",
+  "notes": [
+   "טרף = *ẓarf* (ظرف) \"vessel\" (ط for ظ, without the dot). *dann* (دنّ) and *khābiya* (خابية) are large earthen jars.",
+   "Epstein n. to l. 16: Geonic commentary p. 214 and n. 9 (reference only).",
+   "Rashi: a vessel full of the brine of small fish.",
+   "*Arukh*, Letter Peh 658 (פתיא), citing this passage: \"ליתי דלי מלא ציר של דגים\" (a bucket full of fish brine). A vessel in both; Partial."
+  ],
+  "arukh": "Sefer HeArukh, Letter Peh 658",
+  "epstein": [
+   "p. 10, l. 16"
+  ]
+ },
+ {
+  "n": 85,
+  "page": 10,
+  "lemma": "מוניני",
+  "talmud": "Gittin 69b:15",
+  "gloss_he": "מא אל סמך ויסמי באל עראק מאנון ובלשון חכ' ציר",
+  "gloss_ar": "ماء السمك، ويسمّى بالعراق مانون [Heb.: ובלשון חכמים ציר]",
+  "english": "Fish water; it is called in Iraq *mānūn*, and in the language of the Sages *tsir* (brine).",
+  "notes": [
+   "Epstein n. to ll. 16–18: *Teshuvot ha-Geonim* (Harkavy) 184 (a responsum of Rav Sherira) gives the same (מאנון, ציר של דגים, \"from the Aramaic מיא דנוני\"); Festschrift Blau p. 80 (reference only).",
+   "Rashi: brine of small fish.",
+   "*Arukh*, Letter Mem 323 (מנוני, on Avodah Zarah 29a): \"מוניני ציר של דגים קטנים\"; Letter Peh 658 on this passage: \"ציר של דגים\". Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Mem 323; Letter Peh 658",
+  "epstein": [
+   "p. 10, ll. 16–18"
+  ]
+ },
+ {
+  "n": 86,
+  "page": 10,
+  "lemma": "ניגנדריה",
+  "talmud": "Gittin 69b:15",
+  "gloss_he": "ידחרגה",
+  "gloss_ar": "يُدحرجه",
+  "english": "He rolls it.",
+  "notes": [
+   "Rashi: \"they roll it sixty times on this thigh\".",
+   "*Arukh*, Letter Gimel 258 (גנדר) cites \"וניגנדריה ז' זמני ברפואות דמי שאחזו\" among other passages; its sense is \"rolled\" (נתגלגל). Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Gimel 258",
+  "epstein": []
+ },
+ {
+  "n": 87,
+  "page": 10,
+  "lemma": "עטמיה",
+  "talmud": "Gittin 69b:15 (Bavli: מטחתיה; the Gaon's text, p. 5, l. 6: עטמיה)",
+  "gloss_he": "פכדה",
+  "gloss_ar": "فخذه",
+  "english": "His thigh.",
+  "notes": [
+   "Epstein (p. 5, n. to l. 5) explains the Bavli's מטחתא as חטמתא = עטמתא (reference only).",
+   "*Arukh*, Letter Mem 158 (מטח), citing this passage: \"מטחאתא היא אטמא\", the thigh (ירך). Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Mem 158",
+  "epstein": []
+ },
+ {
+  "n": 88,
+  "page": 11,
+  "lemma": "צימרתא",
+  "talmud": "Gittin 69b:16 (Bavli: לצמירתא)",
+  "gloss_he": "תקטיר אל כול",
+  "gloss_ar": "تقطير البول",
+  "english": "Dripping of urine (strangury).",
+  "notes": [
+   "Epstein, note to l. 1: כול is to be read בול (*bawl*, \"urine\"); he refers to the Geonic commentary (on Tohorot) 116, 3 and n. 9 there (reference only). The print has כול; the Arabic script follows the correction.",
+   "*taqṭīr al-bawl* (تقطير البول) is the Arabic medical term for urine passing drop by drop. Rashi: a stone that grows in the duct and holds back the urine.",
+   "*Arukh*, Letter Tzadi 107 (צמר): צמירתא is \"a stone at the place of the male organ, so that he can pass water only with pain\". Agrees (the same ailment, seen from its cause)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Tzadi 107",
+  "epstein": [
+   "l. 1"
+  ]
+ },
+ {
+  "n": 89,
+  "page": 11,
+  "lemma": "משחא דכופר",
+  "talmud": "Gittin 69b:16 (Bavli: מִישְׁחָא דְכוּפְרָא)",
+  "gloss_he": "דהן אל חנא",
+  "gloss_ar": "دهن الحناء",
+  "english": "Oil of henna.",
+  "notes": [
+   "*ḥinnāʾ* (حناء) = henna, *Lawsonia inermis*. The Gaon takes כופרא as the biblical כֹּפֶר (Song 1:14), the henna, not as pitch.",
+   "Löw, *Flora* II 223 (Itkin's transcription): Jewish Aramaic *mešḥā dĕkufrā* (Gittin 69b) is henna oil, the Greek *kyprinon elaion*; the *Arukh*'s \"dregs of pitch\" is wrong; he notes Sherira's gloss as quoted by Ibn Janāḥ. Löw, *Flora* II 135: in this recipe, three drops each of henna oil (so Saadia in the *Arukh*; Rashi: dregs of pitch), leek juice and pure wine. Löw, *Flora* IV 159 lists this gloss: henna oil, Arabic *duhn al-ḥinnā*. Confirms the identification.",
+   "Rashi: the dregs of pitch, i.e. tar (עיטרן). The edition's Hebrew rendering: henna oil, as the Gaon.",
+   "*Arukh*, Letter Kaf 278 (כפר, \"pitch\"): citing this passage, \"three drops of the dregs of pitch, and it is tar\" (as Rashi). Disagrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Kaf 278",
+  "epstein": []
+ },
+ {
+  "n": 90,
+  "page": 11,
+  "lemma": "איצרא דכראתי",
+  "talmud": "Gittin 69b:16 (Bavli: אִיצְרָא דְכַרָּתֵי)",
+  "gloss_he": "עצארת אל כראת",
+  "gloss_ar": "عصارة الكراث",
+  "english": "Juice pressed from leeks.",
+  "notes": [
+   "*kurrāth* (كراث) = leek, *Allium porrum*. Rashi: the squeezing of leeks (כרישין).",
+   "Löw, *Flora* II 135 (Itkin's transcription): in this recipe against retention of urine, three drops each of henna oil, leek juice (איצרא דכרתי) and pure wine; כרתי is the leek, *Allium porrum* (II 132). Löw, *Flora* IV 159 lists this gloss of Sherira: leek juice, Arabic *kurrāth*. Confirms the identification.",
+   "*Arukh*, Letter Ayin 225 (עצר): \"drops from the pressing of the leeks\". Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Ayin 225",
+  "epstein": []
+ },
+ {
+  "n": 91,
+  "page": 11,
+  "lemma": "כינא",
+  "talmud": "Gittin 69b:18 (Bavli: כִּינָּה דְּזָכָר וּנְקֵבָה)",
+  "gloss_he": "זכר ונקבה",
+  "gloss_ar": "— (Hebrew gloss)",
+  "english": "Male and female.",
+  "notes": [
+   "The gloss is Hebrew and only repeats the Talmud's words; it does not explain כינה (a louse).",
+   "Order: the Gaon has this headword before אונא דזיקא and חוטא דזהוריתא; in the Bavli it comes after them (69b:17–18).",
+   "The edition's Hebrew rendering leaves a blank here: the headword and its gloss are not rendered (doubts list, p. 11).",
+   "*Arukh*: no entry for this passage found (cf. Letter Mem 6, מאכולת = כינה, louse, not this passage)."
+  ],
+  "arukh": "none found",
+  "epstein": []
+ },
+ {
+  "n": 92,
+  "page": 11,
+  "lemma": "אונא דזיקא",
+  "talmud": "Gittin 69b:17",
+  "gloss_he": "במשמעו ארן זק",
+  "gloss_ar": "[Heb.: כמשמעו] أذن زقّ",
+  "english": "In its plain sense: the ear (handle) of a wineskin.",
+  "notes": [
+   "Epstein, note to l. 3: במשמעו is to be read כמשמעו (\"as it sounds\") (reference only).",
+   "⚠ ארן: the print has ר (doubts list: \"as printed\"); in this 1-bit scan ד and ר are often not distinct. Only אדן = *udhn* (أذن, \"ear\") gives sense; the edition's Hebrew rendering has אזן. Read *udhn*.",
+   "*ziqq* (زقّ) = a skin bottle for wine or water, the Aramaic זיקא. Rashi: the ear of a wineskin (אוזן של נוד), the same.",
+   "*Arukh*: no entry for this phrase found (cf. Letter Zayin 149, זק = skin bottle, without this passage)."
+  ],
+  "arukh": "none found (cf. Sefer HeArukh, Letter Zayin 149)",
+  "epstein": [
+   "l. 3"
+  ]
+ },
+ {
+  "n": 93,
+  "page": 11,
+  "lemma": "חוטא דזהוריתא",
+  "talmud": "Gittin 69b:17 (Bavli: חוטא דזהוריתא דשדתיה דומה בת דומה)",
+  "gloss_he": "כיט קרמז מן גזל מרה מדכורה בקביח בנת מרה מדכורה",
+  "gloss_ar": "خيط قرمز من غزل مرة مذكورة بقبيح بنت مرة مذكورة",
+  "english": "A thread of crimson from the spinning of a woman known for vile conduct, the daughter of a woman so known.",
+  "notes": [
+   "The gloss renders the whole phrase: זהוריתא = *qirmiz* (قرمز, crimson, the kermes dye); דשדתיה = *min ghazl* (\"from the spinning of\"); דומה בת דומה = a woman \"known for vileness\" (*madhkūra bi-qabīḥ*), daughter of such a woman. *mara* (مرة) is the common short form of *imraʾa* (\"woman\").",
+   "Rashi: \"a thread of crimson that a suspected woman, daughter of a suspected woman, spun\" — the same sense.",
+   "*Arukh*, Letter Shin 75 (שד, \"spin\"): cites the passage (חיטי דזהורית' דשדתי' דומה בת דומה) under \"spinning\", but does not explain דומה. Agrees in part (the spinning)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Shin 75",
+  "epstein": []
+ },
+ {
+  "n": 94,
+  "page": 11,
+  "lemma": "אסיסנא",
+  "talmud": "Gittin 69b:18 (Bavli: אַסִּיסָנָא יַבִּישְׁתָּא בְּצִינּוֹרָא דְּדַשָּׁא)",
+  "gloss_he": "שוך באל עראק ואל שאם יתרעד והו אל מסמי סנת ויכון בולה פי דוארה באב",
+  "gloss_ar": "شوك بالعراق والشام يترعّد (؟) وهو المسمّى سنت (؟) ويكون بوله في دوّارة باب",
+  "english": "A thorn [found] in Iraq and in Syria, which trembles (?); it is what is called sant (?). And his urine should be [passed] on the pivot of a door.",
+  "notes": [
+   "⚠ יתרעד: as printed; *yataraʿʿad* (\"it trembles, quivers\") is a guess at the sense, and the edition's Hebrew rendering has a doubtful \"מתנודד (?)\". Not settled.",
+   "⚠ סנת: the doubts list settles the last letter as ת (not ה). Two views. (1) Arabic *sanṭ* (سنط), the thorny *Acacia nilotica* of Iraq and Egypt (Löw, *Flora* II 377, 529 (Itkin's transcription): *sanṭ* is the Nile acacia); but the spelling with ת for ط is against it. (2) Löw, *Flora* IV 160 lists this gloss of Sherira as א־סיסנא = *Rubus*, the biblical *sĕneh*, Arabic *šauk*; and Löw, *Flora* III 186 takes Babylonian אסנא as the bramble (*Rubus*) and records an Aramaic form אסנת. So סנת may be the Aramaic or Hebrew name of the bramble, not Arabic. Löw does not discuss סנת itself. Not settled.",
+   "⚠ באב: the scan (p011_1, l. 8) looks like באכ; ב and כ are not distinct in this print. *bāb* (باب, \"door\") is the only sense, and *dawwārat al-bāb* = the door's pivot renders the Bavli's צינורא דדשא.",
+   "Rashi: \"on a dry bramble (סנה)\". The Gaon too takes the word as a thorn plant.",
+   "Epstein, note to l. 5: *Otzar ha-Geonim*, Pesachim §§ 6–7; Löw p. 119 (presumably the *Aramäische Pflanzennamen*, as in note א) (reference only).",
+   "*Arukh*, Letter Alef 621 (אסיסנא): Nathan cites the passage without an explanation; the *Musaf he-Arukh* says that if the sense is סנה (bramble), one must read אאסנ' יבשתא. Agrees in part (the *Musaf*'s thorn bush)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Alef 621",
+  "epstein": [
+   "l. 5"
+  ]
+ },
+ {
+  "n": 95,
+  "page": 11,
+  "lemma": "חומרתא דנאפקא מיניה",
+  "talmud": "Gittin 69b:18 (Bavli: בחומרתא דנפקא מיניה)",
+  "gloss_he": "אל חצאה אלתי תכרג מנה",
+  "gloss_ar": "الحصاة التي تخرج منه",
+  "english": "The stone that comes out of him.",
+  "notes": [
+   "*ḥaṣāh* (حصاة) = a small stone, here the urinary stone. Rashi: \"the stone that comes out of him\", to be kept — the same.",
+   "The doubts list settles the first letter as ח (חומרתא, as the Bavli); the edition's Hebrew rendering has תומרתא.",
+   "*Arukh*, Letter Chet 239 (חמר): \"a small grain like a stone\". Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Chet 239",
+  "epstein": []
+ },
+ {
+  "n": 96,
+  "page": 11,
+  "lemma": "צימרא גוה",
+  "talmud": "Gittin 69b:20 (Bavli: לְצִימְרָא גַּוְונָא); cf. 69b:18 (לכולהו צימרי)",
+  "gloss_he": "עסר אל בול מן גהה אל מתאנה",
+  "gloss_ar": "عسر البول من جهة المثانة",
+  "english": "Difficulty in passing urine, from the side of the bladder.",
+  "notes": [
+   "*ʿusr al-bawl* (عسر البول) = dysuria, retention of urine; *mathāna* (مثانة) = bladder. The Gaon takes the \"inner\" and the \"outer\" צימרא as two seats of the same urinary ailment.",
+   "⚠ מתאנה: the scan (p011_2, l. 9) looks like מתאנת; ה/ת are not distinct in this print. Read مثانة.",
+   "Order: the Gaon glosses גוה before ברא; in the Bavli the cure for צימרא ברא comes first (69b:19).",
+   "Epstein, note to l. 8: Geonic commentary 116 (as at l. 1) (reference only).",
+   "*Arukh*, Letter Tzadi 107 (צמר): \"some say\" the stone helps \"for all kinds of fever, and so it is explained: לצמרא ברא a fever that burns him from outside, לצמרא גוא a fever that burns him from inside\". Disagrees (fever, not urine)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Tzadi 107",
+  "epstein": [
+   "l. 8"
+  ]
+ },
+ {
+  "n": 97,
+  "page": 11,
+  "lemma": "צימרא ברא",
+  "talmud": "Gittin 69b:19 (Bavli: לְצִימְרָא בָּרָא)",
+  "gloss_he": "מן גהה אלאחליל",
+  "gloss_ar": "من جهة الإحليل",
+  "english": "From the side of the urethra.",
+  "notes": [
+   "*iḥlīl* (إحليل) = the urethra (the edition's Hebrew rendering adds \"the urinary canal\"). The gloss continues the previous one: retention of urine from the side of the urethra.",
+   "⚠ גהה: the scan (p011_2, l. 10) looks like גחת; ה/ח/ת are not distinct in this print. Read جهة, as in the previous gloss.",
+   "*Arukh*, Letter Tzadi 107: \"a fever that burns him from outside\" (see the previous entry). Disagrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Tzadi 107",
+  "epstein": []
+ },
+ {
+  "n": 98,
+  "page": 11,
+  "lemma": "ספאלי",
+  "talmud": "Gittin 69b:19 (Bavli: סוּפְלֵי)",
+  "gloss_he": "סאכל יעמל מנה באל בחר מסכר יסמי מא סאכל",
+  "gloss_ar": "ساكل (؟) يُعمَل منه بالبحر مُسكِر يُسمّى ماء ساكل",
+  "english": "*Sākil* (?): from it, in al-Baḥr, an intoxicating drink is made, called \"*sākil* water\".",
+  "notes": [
+   "⚠ סאכל: not identified. The edition's Hebrew rendering has שבלת (an ear of grain); Rashi and the *Arukh* take סופלי as date stones. al-Baḥr (\"the sea\") is perhaps the Gulf coast of Iraq; not settled.",
+   "Löw, *Flora* II 340 (Itkin's transcription): ספלא *suflā* is the date stone (Beitzah 21b, Bava Batra 11a, Gittin 69b); II 346: date stones are part of a fumigation against external *ṣimra* (heat). Löw does not list this gloss among Sherira's (IV 159–160). *sākil* is not found in Löw's *Flora* (Itkin's transcription) (searched: סאכל, ساكل, *sākil*, ספאלי).",
+   "*Arukh*, Letter Samekh 313 (ספלי): \"kernels\", citing this passage; Letter Peh 398 (פרא): סופלי are the stones thrown away when dates are boiled and pressed for beer. Agrees in part (the Gaon too ties the word to a drink)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Samekh 313; Letter Peh 398",
+  "epstein": []
+ },
+ {
+  "n": 99,
+  "page": 11,
+  "lemma": "טרף אדארא",
+  "talmud": "Gittin 69b:19 (Bavli: אַטְרַף אַדָּרָא); also 69b:20",
+  "gloss_he": "הו אלדי קיל ביה הרוצה שיתקיימו י נכסים יטע בחן אדר והו עצי גפר אלדי תרגם קתרום ודאך מביין פי תלמוד ראש שנה",
+  "gloss_ar": "هو الذي قيل فيه [Heb.: הרוצה שיתקיימו י נכסים יטע בהן אדר] وهو [Heb.: עצי גפר] الذي تُرجِم [Aram.: קתרום] وذاك مبيَّن في [Heb.: תלמוד ראש שנה]",
+  "english": "It is that of which it is said: \"He who wants his property to endure should plant in it *adar*\"; and it is the gopher wood, which was translated *qatrom*; and that is made clear in the Talmud, Rosh Hashanah.",
+  "notes": [
+   "The saying is Beitzah 15b:19 (הרוצה שיתקיימו נכסיו יטע בהן אדר; checked on disk); Epstein's note to l. 12 gives the same place. Rosh Hashanah 23a:5: \"four kinds of cedars: *erez*, *qatrom*, *ets shemen* and *berosh*; *qatrom* — Rav said: *adra*\" (checked on disk; Epstein's note to l. 14 gives RH 23a). Onkelos Genesis 6:14 renders עצי גפר by אעין דקדרום (checked on disk). So the Gaon's chain is *adar* = *qatrom* (RH) = the Targum's word for gopher wood. (Sanhedrin 108b:8 also explains גופר, but by other names.)",
+   "⚠ \"י נכסים\": a lone yod with a dot over it stands before נכסים (doubts list), and the Bavli has נכסיו. Perhaps a scribe's cancelled or misplaced letter; not translated.",
+   "⚠ בחן: as printed; ה/ח are not distinct in this print. Read בהן, as the Bavli.",
+   "The gloss gives no Arabic name of the tree. Löw, *Flora* III 21 (Itkin's transcription): Babylonian אדרא is קדרא (Greek *kedros*) with the ק dropped; Rav sets it for קדרוס (Rosh Hashanah 23a) and גופר (Sanhedrin 108b); also Beitzah 15b and Gittin 69b. In Palestinian Aramaic the same word means the maple. Löw, *Flora* IV 159 lists this gloss of Sherira with the same chain (mishnaic אדר = biblical עצי גפר = talmudic קתרום). Confirms the Gaon's chain; Löw treats the tree among the cedar-like conifers (Pinaceae).",
+   "Rashi: \"leaves of a tree whose name is *adar*\".",
+   "*Arukh*, Letter Alef 155 (אדר): cites RH 23a (*qatros* = *adra*), Sanhedrin 108 (gopher = *adra*; \"the Targum of gopher is *qatros*\"), this passage, and Beitzah 15 (יטע בהן אדר). Agrees: the same chain of passages."
+  ],
+  "arukh": "Sefer HeArukh, Letter Alef 155",
+  "epstein": [
+   "l. 12",
+   "l. 14"
+  ]
+ },
+ {
+  "n": 100,
+  "page": 11,
+  "lemma": "בני סילקא",
+  "talmud": "Gittin 69b:20 (Bavli: שִׁבְעָה בּוּנֵי דְסִילְקָא מִשַּׁב מְשָׁארֵי)",
+  "gloss_he": "סבע אצול אל סלק מן סבע משאיר ותסלק בתראבהא",
+  "gloss_ar": "سبع أصول السلق من سبع مشائر وتُسلَق بترابها",
+  "english": "Seven roots of beet from seven garden beds; and they are boiled with their soil.",
+  "notes": [
+   "*silq* (سلق) = beet, *Beta vulgaris*; *mashārāt* / *mashāʾir* (مشارة, pl. مشائر) = garden beds (Rashi: \"from seven beds\"). The Gaon reads בני as \"roots\"; Rashi on בוני: \"a handful\". *tuslaq* (\"are boiled\") is the Arabic verb *salaqa*, which matches the Aramaic נישלוקינהו.",
+   "Epstein, note to l. 14: read [שב] בני (\"seven\" fallen out before the headword) (reference only).",
+   "⚠ בתראבהא: the scan (p011_2, l. 15) looks like בתראבחא; read *bi-turābihā*.",
+   "Löw, *Flora* I 346 (Itkin's transcription): Aramaic *silqā* is the beet (*Beta vulgaris*), mishnaic *tĕradin*. Löw, *Flora* IV 160 lists this gloss of Sherira: בני סילקא = beet roots. Confirms the identification and the Gaon's reading \"roots\".",
+   "*Arukh*, Letter Kaf 181 (כן): cites \"ז' כוני ... דסילקא\" from this passage and explains כונא as \"a handful\"; the *Musaf* notes that the editions have בונא. Disagrees with the Gaon's \"roots\"."
+  ],
+  "arukh": "Sefer HeArukh, Letter Kaf 181",
+  "epstein": [
+   "l. 14"
+  ]
+ },
+ {
+  "n": 101,
+  "page": 11,
+  "lemma": "עינבי תעלא",
+  "talmud": "Gittin 70a:1 (Bavli: עִנְבֵי תַאֲלָא)",
+  "gloss_he": "חשיש יסמי באל עראק ענב אל תעלב",
+  "gloss_ar": "حشيش يسمّى بالعراق عنب الثعلب",
+  "english": "A herb that is called in Iraq *ʿinab al-thaʿlab* (\"fox grapes\").",
+  "notes": [
+   "*ʿinab al-thaʿlab* (عنب الثعلب) = black nightshade, *Solanum nigrum* (standard Arabic name). The Gaon reads תעלא \"fox\"; the Bavli has תאלא, and Rashi explains \"grapes of a vine trained on a palm (תאלא)\".",
+   "Löw, *Flora* III 380 (Itkin's transcription): the Bavli's עינבי תאלא (Gittin 70a) is to be read עינבי דתעלא and, by the Syriac name, is *Solanum nigrum*, taken in water against fever; Rashi's palm (תאלא) is not right. Löw, *Flora* IV 160 lists this gloss of Sherira: *Solanum nigrum*, Arabic *ʿinab al-thaʿlab*. Confirms the identification and the Gaon's reading.",
+   "Epstein, note to l. 16: Löw p. 206 (reference only).",
+   "*Arukh*: no entry for this phrase found (cf. Letter Tav 5, תאל = a young date palm, without this passage)."
+  ],
+  "arukh": "none found (cf. Sefer HeArukh, Letter Tav 5)",
+  "epstein": [
+   "l. 16"
+  ]
+ },
+ {
+  "n": 102,
+  "page": 11,
+  "lemma": "זוזיתא",
+  "talmud": "Gittin 70a:2 (Bavli: לַחֲזָזִיתָא)",
+  "gloss_he": "קובה בטיית",
+  "gloss_ar": "قوبة بالعربية",
+  "english": "In Arabic, *qūba* (tetter, ringworm).",
+  "notes": [
+   "*qūba* (قوبة, also *qūbāʾ*) = a dry, scaly skin eruption, tetter or ringworm. The headword is the Bavli's חזזיתא (Rashi: ילפת, a skin eruption).",
+   "⚠ קובה: the scan (p011_2, l. 17) looks like קובת; read قوبة.",
+   "Epstein, note to l. 16: he gives the word as ווזיתא (= חוזיתא) and refers to Löw p. 154 and n. 2 (reference only). The print of the text has זוזיתא (doubts list, settled).",
+   "*Arukh*, Letter Chet 69 (חזז): cites this passage, and gives the Targum of גרב and ילפת as חזזן (skin eruptions). Agrees (a skin eruption)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Chet 69",
+  "epstein": [
+   "l. 16"
+  ]
+ },
+ {
+  "n": 103,
+  "page": 11,
+  "lemma": "שבעה חיטי ארזניאתא",
+  "talmud": "Gittin 70a:2 (Bavli: שַׁב חִיטֵּי אַרְזַנְיָיתָא)",
+  "gloss_he": "מן אלטעאם מן כ' צלב תחרק על מר חדיד גדיד וידהן במא יכרג מן דהנהא",
+  "gloss_ar": "من الطعام من ك' (؟) صلب تُحرَق على مَرّ حديد جديد ويُدهَن بما يخرج من دهنها",
+  "english": "Of wheat, of every (?) hard [kind]: they are burned on a new iron spade, and he is anointed with what comes out of their oil.",
+  "notes": [
+   "*al-ṭaʿām* (الطعام), \"food\", is wheat in Iraqi usage. *ṣulb* (صلب) = hard: the Gaon takes ארזניאתא as a hard wheat (Rashi: coarse grains).",
+   "⚠ כ': an abbreviation; perhaps כל (*kull*, \"every\"). The edition's Hebrew rendering passes over it. Not settled.",
+   "*marr* (مَرّ) = a spade or shovel, the Bavli's אמרא (Rashi: on a new iron).",
+   "⚠ דהנהא (p. 12, l. 1): the final letter could be ח (doubts list, still open); read *duhnihā*, \"their oil\".",
+   "The gloss runs over to p. 12, l. 1. The Bavli applies the cure to חזזיתא (the previous entry).",
+   "*Arukh*, Letter Alef 881 (ארזן): cites this passage: \"seven large wheat grains\". Agrees in part (a special wheat; large, not hard)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Alef 881",
+  "epstein": []
+ },
+ {
+  "n": 104,
+  "page": 12,
+  "lemma": "בלוכי פרסאיי",
+  "talmud": "Gittin 70a:3 (Bavli: בַּאֲלוֹנְכֵּי דְפָרְסָאֵי)",
+  "gloss_he": "נוע מן אל סלאח כאן ללפרס",
+  "gloss_ar": "نوع من السلاح كان للفرس",
+  "english": "A kind of weapon that the Persians had.",
+  "notes": [
+   "Rashi: lances of the Persians, dipped in poison.",
+   "*Arukh*, Letter Alef 382 (אלונכי): \"*lonkhi* in Greek is a spear\". Agrees (a weapon)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Alef 382",
+  "epstein": []
+ },
+ {
+  "n": 105,
+  "page": 12,
+  "lemma": "חלא שמגן",
+  "talmud": "Gittin 70a:4 (Bavli: דְּחַלָּא שַׁמְגָּז)",
+  "gloss_he": "גו נוע מן אלכל תקף חאמץ גדא והי כלמה פארסיה",
+  "gloss_ar": "[גו (dotted)] نوع من الخلّ ثقيف حامض جدًّا وهي كلمة فارسية",
+  "english": "A kind of vinegar, sharp, very sour; and it is a Persian word.",
+  "notes": [
+   "⚠ גו: letter-spaced, with a dot over each letter (doubts list). Dots over letters are the usual scribal mark of cancellation, and the edition's Hebrew rendering leaves the word out; so it is not translated.",
+   "⚠ The Gaon's form is שמגן; the Bavli has שמגז.",
+   "*khall thaqīf* (خلّ ثقيف) = sharp, strong vinegar. Rashi: \"strong vinegar\".",
+   "*Arukh*, Letter Shin 259 (שמגז): \"Rashi explained: strong\". Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Shin 259",
+  "epstein": []
+ },
+ {
+  "n": 106,
+  "page": 12,
+  "lemma": "שיתיתא",
+  "talmud": "Gittin 70a:9 (Bavli: בּוּנָא דִּשְׁתִיתָא דִּטְלָפְחֵי)",
+  "gloss_he": "סויק",
+  "gloss_ar": "سويق",
+  "english": "*Sawīq* (meal of parched grain).",
+  "notes": [
+   "*sawīq* (سويق) = a meal of roasted wheat or barley, eaten mixed with water; the edition's Hebrew rendering adds \"flour of wheat and barley\". The Bavli speaks of a שתיתא of lentils; Rashi: a dish of lentil flour and salt.",
+   "Epstein, note to l. 4: *Otzar ha-Geonim*, Berakhot p. 112 (reference only).",
+   "*Arukh*, Letter Shin 508 (שתית): \"grain that has not reached a third [of its ripeness] is dried in an oven, and a dish is made of the flour\"; it cites this passage. Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Shin 508",
+  "epstein": [
+   "l. 4"
+  ]
+ },
+ {
+  "n": 107,
+  "page": 12,
+  "lemma": "טיליא חיוארא",
+  "talmud": "Gittin 70a:12 (Bavli: טִילְיָא חִיוָּרָא)",
+  "gloss_he": "נוע מן אל כמר באל עראק",
+  "gloss_ar": "نوع من الخمر بالعراق",
+  "english": "A kind of wine in Iraq.",
+  "notes": [
+   "Rashi: \"bad wine\". The Bavli (70a:12) calls it the worst of the sixty kinds of wine.",
+   "Epstein, note to l. 4: *Teshuvot ha-Geonim* (Harkavy) 23 (reference only).",
+   "*Arukh*, Letter Tet 81 (טלא): headed \"bad wine\", and cites this passage. Agrees in part (a wine; the Gaon does not say it is bad)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Tet 81",
+  "epstein": [
+   "l. 4"
+  ]
+ },
+ {
+  "n": 108,
+  "page": 12,
+  "lemma": "ותק אלריא דלריא",
+  "talmud": "Gittin 70a:12–16 (Bavli: ויתק, 70a:12–15; דָּלָרְיָא, 70a:16–17)",
+  "gloss_he": "צרוב מן אל רוחות תורת אל צרע",
+  "gloss_ar": "ضروب من الـ[Heb.: רוחות] تورث الصرع",
+  "english": "Kinds of spirits (or: winds) that bring on epilepsy.",
+  "notes": [
+   "⚠ The headword is one braced group in the print, but it seems to join the Bavli's ויתק (70a:12–15) and דלריא (70a:16); אלריא is unclear (perhaps a doubled דלריא). Kept as printed.",
+   "*ṣarʿ* (صرع) = epilepsy, the falling sickness; *tūrith* (تورث) = \"bring about\". רוחות is Hebrew with the Arabic article.",
+   "⚠ The edition's Hebrew rendering has צרעת (\"leprosy\") for צרע; the Arabic word means epilepsy. English follows the Arabic.",
+   "Rashi: ויתק = weakness; for דלריא he gives only its remedy (דרדרא).",
+   "*Arukh*, Letter Daled 149 (דלר): cites the passage and refers to another entry for the explanation; the *Musaf* calls the word Latin. No comparison."
+  ],
+  "arukh": "none found (cf. Sefer HeArukh, Letter Daled 149)",
+  "epstein": []
+ },
+ {
+  "n": 109,
+  "page": 12,
+  "lemma": "בעלי רתן",
+  "talmud": "Gittin 70a:14 (Bavli: בַּעֲלֵי רָאתָן)",
+  "gloss_he": "גדאם",
+  "gloss_ar": "جذام",
+  "english": "*Judhām* (leprosy).",
+  "notes": [
+   "*judhām* (جذام) = leprosy (in the medieval sense, including elephantiasis); the edition's Hebrew rendering has צרעת with \"elephantiasis\".",
+   "Rashi: very weak, for they have a creeping thing in the brain (Ketubot 77b).",
+   "*Arukh*, Letter Resh 10 (ראתן): cites this passage and Genesis Rabbah: of the twenty-four kinds of boils, none is worse than ראתן; the *Musaf*: \"in Greek, any kind of flux\". Agrees in part (a severe skin disease)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Resh 10",
+  "epstein": []
+ },
+ {
+  "n": 110,
+  "page": 12,
+  "lemma": "דרדרא",
+  "talmud": "Gittin 70a:17",
+  "gloss_he": "הו דרדר אל מדכור פי אל תורה ויערף באל עראק כנג'ר עליה עוסג יקשר ויוכל דאכלוה",
+  "gloss_ar": "هو [Heb.: דרדר] المذكور في التوراة ويُعرَف بالعراق كنجر عليه عوسج يُقشَر ويؤكل داخله",
+  "english": "It is the *dardar* mentioned in the Torah (Gen 3:18), and it is known in Iraq as *kanjar*. It has thorns on it; it is peeled, and its inside is eaten.",
+  "notes": [
+   "*kanjar*: Persian *kangar* (كنگر), the thistle *Gundelia tournefortii*, whose stem and head are peeled and eaten (standard identification).",
+   "*ʿawsaj* (عوسج) is properly the boxthorn (*Lycium*); here it means \"thorns\" (so the edition's Hebrew rendering: קוצים).",
+   "Löw, *Flora* I 406 and 411 (Itkin's transcription) quotes this gloss of Sherira (through Ibn Janāḥ, p. 115): דרדרא is the biblical *dardar*, in Iraq كنجر, thorny, peeled and eaten; Löw, *Flora* IV 159 lists it too. Löw puts the biblical *dardar* under *Centaurea* and glosses *kangar* as the artichoke or cardoon (*ḥaršaf*); but on I 411–412 he notes that Sherira also equates עכביות, Arabic *ʿakkūb*, with *kanjar*, that Persian *kangar* is a synonym of Syriac *ʿakkūbā*, and that Arabic *ʿakkūb* is *Gundelia tournefortii*. So Löw supports a thistle of this group; he does not fix the species (*Gundelia* or a *Cynara*).",
+   "Epstein, note to l. 7: see his introduction (pp. 1–2), and the Geonic commentary 144 n. 33. His note ∗) to the Hebrew rendering: Ibn Janāḥ's *Book of Roots* (p. 115) quotes this gloss (reference only).",
+   "Rashi: the Bavli's מוריקא דחוחי is crocus growing in a hedge of thorns.",
+   "*Arukh*, Letter Chet 84 (חח): מוריקא דחוחי = \"saffron that grows among the thorns\". Disagrees. (Letter Daled 264: דרדר = a thorn, from Mishnah Shevi'it; Letter Kof 326, *Musaf*: \"*dardarim*\" sown in gardens, with heads in layers, eaten — close to the Gaon's plant, but not on this passage.)"
+  ],
+  "arukh": "Sefer HeArukh, Letter Chet 84; Letter Daled 264",
+  "epstein": [
+   "l. 7",
+   "*)"
+  ]
+ },
+ {
+  "n": 111,
+  "page": 12,
+  "lemma": "גודגדניות",
+  "talmud": "Gittin 70a:25 (Bavli: וְגֻדְגְּדָנִיּוֹת)",
+  "gloss_he": "חנדקיקי",
+  "gloss_ar": "— (Aramaic gloss)",
+  "english": "*Ḥandaqoqi* (clover).",
+  "notes": [
+   "The gloss is the Aramaic plant name חנדקוקי, not Arabic. Rashi: אילנדרא (a vernacular word).",
+   "Löw, *Flora* II 473–474 (Itkin's transcription): mishnaic גרגרניות / גודגדניות is clover; the Talmud renders it הנדקוקי, as Ḥunayn renders Syriac *gargūrīnē*, that is *Trifolium fragiferum*, the strawberry clover, which is still called *ḥandaqūq*; the \"Median\" *ḥandaqūq* (Eruvin 28a) is lucerne, *Medicago sativa* (II 463). Löw, *Flora* III 172: *ḥandaqūq* is the only right sense of גודגדניות, not cherries. Löw, *Flora* IV 159 lists this gloss of Sherira: read חנדקוקי = mishnaic גודגדניות. Arabic *ḥandaqūq* can also mean melilot (II 474, 520), but Löw identifies the Talmudic plant as clover. So the English \"melilot\" is changed to \"clover\".",
+   "Epstein, note to l. 9: *Otzar ha-Geonim*, Eruvin p. 91; Löw p. 94 (reference only).",
+   "*Arukh*, Letter Gimel 66 (גדגדניות): \"גדגדניות are הינדקוקי\" (Eruvin 28b; Yerushalmi Pe'ah: \"in the language of Ishmael\", a herb that camels eat); the *Musaf*: an Egyptian trefoil. Agrees (the same equation). Also Letter Heh 137 (הנדיקיקי)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Gimel 66; Letter Heh 137",
+  "epstein": [
+   "l. 9"
+  ]
+ },
+ {
+  "n": 112,
+  "page": 12,
+  "lemma": "[end]",
+  "talmud": "—",
+  "gloss_he": "ולפום דשאלתון מן קדמנא בלשון ארמית כמנהאגא דרבנן אף אנחנא נמי פקידנא למחוה תיובתיכון כן דמן שמיא י ליזכון יתכון למיסבר ולאוכוני כהלכה למשה מסיני ולמידע דבר דבור על אפניו ויפתחו לנו ולכם שערי חכמה ותורה ודעת ותבונה והשכל ונזכה כלנו לכתר תורה וללמד הלכה מפי מורה צדק בנתה בקרוב. וכתיבא תיובתא דאילין שאילאתא בירח ניסן דשנ[ת] אלפא ומאתן ותשעין ותמני שנין ישע רב / חזק",
+  "gloss_ar": "— (Aramaic and Hebrew; no Arabic)",
+  "english": "And since you asked of us in the Aramaic language, after the manner of the Rabbis, we too have ordered that your answer be set out so. May Heaven grant you to understand and to set [matters] aright (?), as a *halakhah* given to Moses at Sinai, and to know \"a word fitly spoken\"; and may the gates of wisdom and Torah, knowledge, understanding and insight be opened to us and to you, and may we all merit the crown of Torah, and to learn *halakhah* from the mouth of the Teacher of Righteousness, soon (?) and near. And the answer to these questions was written in the month of Nisan of the year one thousand two hundred and ninety-eight [986/7]. Abundant salvation! — Be strong.",
+  "notes": [
+   "The closing of the responsum (p. 12, ll. 10–18) and the copyist's closing word חזק (l. 19, centred). It is part of the manuscript text; it has no Arabic.",
+   "Year: 1298 of the Seleucid era (the Geonic count, not named in the text) = 986/7; Nisan of that year is the spring of 987.",
+   "\"a word fitly spoken\" (דבר דבור על אפניו) is Proverbs 25:11 (checked on disk). מורה צדק: cf. Joel 2:23 (המורה לצדקה), Hosea 10:12.",
+   "⚠ \"שמיא י ליזכון\": a lone yod with a dot over it (doubts list), as on p. 11 (טרף אדארא); not translated.",
+   "⚠ ולאוכוני: not certain; rendered \"to set aright\" by the sense. ⚠ בנתה: not clear; perhaps for במהרה (\"speedily\"); rendered \"soon (?)\".",
+   "⚠ רב: two short overlines, one over each letter (doubts list), as on a numeral; ישע רב is read as the closing blessing \"abundant salvation\".",
+   "Epstein, note to ll. 11–12: he takes \"so\" to refer to the opening of the responsum, which is in Aramaic, while the explanations are in Arabic at the questioners' request (summary; reference only).",
+   "Epstein's last note (∗∗) thanks Dr. D. Z. Baneth for his corrections to the Hebrew rendering of the Arabic; this is apparatus and is not reproduced (rights option (a)).",
+   "*Arukh*: not applicable."
+  ],
+  "arukh": "none found",
+  "epstein": [
+   "ll. 11–12",
+   "**)"
+  ]
+ }
+]

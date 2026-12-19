@@ -1,0 +1,17 @@
+/* Geonic Glossaries: rules of this work only (after the shared reader.css, before os.css). */
+@import url("https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic&display=swap");
+
+[lang="ar"] { font-family: "Noto Naskh Arabic", serif; }
+.warnmark { color: #b45309; font-weight: 600; }
+
+/* the headword: bold in the Hebrew column, and in Hebrew letters at the start of the English */
+.row .en b.hw { font-size: 1.1em; }
+.eid { scroll-margin-top: 5rem; }
+
+/* the note of an entry: one line for each part (Talmud place, Arabic script, notes) */
+.fnrow .en .fi { display: block; margin: .15em 0; }
+.fnrow .en .ar { font-size: 1.15em; }
+.fnrow .en .ar .heb { color: var(--muted, #666); font-size: .85em; }
+
+/* the link to the table on the home page */
+.table-dl { margin: .8em 0; }
