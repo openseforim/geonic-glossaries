@@ -9,6 +9,8 @@ printed page + 27) at 150 dpi, whole pages (Harkavy's text and notes are public 
 
   py -3.13 -I scripts/make_scans.py            (Part 1's pages; existing files are made again)
   py -3.13 -I scripts/make_scans.py harkavy    (Part 2's pages)
+  py -3.13 -I scripts/make_scans.py part3      (Part 3's pages: Harkavy pp. 122-123, 208-209 as pNNN.jpg; Ginzei
+                                                Kedem III pp. 69-71 as gNNN.jpg, from config.GK3_PDF, PDF page = page)
 """
 import sys
 from pathlib import Path
@@ -49,9 +51,26 @@ def harkavy():
         print(f"{out.name}: {im.size}, {out.stat().st_size // 1024} KB")
 
 
+def part3():
+    import io
+    import pymupdf
+    OUT.mkdir(parents=True, exist_ok=True)
+    docs = {"p": (pymupdf.open(config.HARKAVY_PDF), 27), "g": (pymupdf.open(config.GK3_PDF), 0)}
+    for stem in config.SCAN_STEMS3:
+        doc, off = docs[stem[0]]
+        pix = doc[int(stem[1:]) + off - 1].get_pixmap(dpi=150, colorspace=pymupdf.csGRAY)
+        im = Image.open(io.BytesIO(pix.tobytes("png"))).convert("L")
+        im = im.resize((900, round(im.height * 900 / im.width)), Image.LANCZOS)
+        out = OUT / f"{stem}.jpg"
+        im.save(out, quality=70, optimize=True, progressive=True)
+        print(f"{out.name}: {im.size}, {out.stat().st_size // 1024} KB")
+
+
 def main():
     if sys.argv[1:] == ["harkavy"]:
         return harkavy()
+    if sys.argv[1:] == ["part3"]:
+        return part3()
     OUT.mkdir(parents=True, exist_ok=True)
     for stem in config.SCAN_STEMS:
         im = Image.open(Path(config.PAGES_DIR) / f"{stem}.png").convert("L")

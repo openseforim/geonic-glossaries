@@ -1,0 +1,35 @@
+[
+ {
+  "n": 1,
+  "lemma": "גונדרפוס",
+  "talmud": "Chagigah 3b:14 (Bavli: גנדריפס)",
+  "gloss_he": "רוח רעה. כי כמה רוחות דעתיהון כל אחת מופקדת על חולי.",
+  "gloss_ar": "— (Hebrew)",
+  "english": "An evil spirit. For there are many spirits *deʿateihon* ⚠, each one appointed over an illness.",
+  "notes": [
+   "Harkavy, *Teshuvot ha-Geonim*, no. 245 (pp. 122–123). Only the explanation of words at its end is translated here. The first and larger part of the responsum answers a question on Rav Yosef, Rav Bibi bar Abaye and the angel of death (Chagigah 4b–5a): whether a man can die before his time, on angels of destruction and on demons. It is not a glossary, and it is left out. Its last words, before the gloss, are או דימנדי וחאזו הכי (Harkavy n. ז: read די מאן דחזו?): Rav Bibi may have seen it in a dream, \"as people see such things\". Sefaria's text of the translated lines was checked against the print, p. 122: it agrees with it.",
+   "Harkavy n. ח: \"גונדרפוס: Chagigah 3b: גונדרופוס.\" On disk, Chagigah 3b:14: \"and he who goes out alone at night: say, a *gandrifas* has seized him.\" The question that the Gaon answers is not printed; it must have asked about this word too.",
+   "⚠ Harkavy n. ט: \"דעתיהון: either דְּעָתֵיהון (of their times), in the time of the Sages of the Talmud; or read רעות הן ('they are evil').\" The English keeps the word.",
+   "cf. Part 2, Harkavy no. 47, entry 16 (כודא, Avodah Zarah 29a: \"a spirit that seizes the woman on the birthstool … is called *kuda*\"): there too an illness is a spirit with a name.",
+   "Arukh, Letter Gimel 260 (גנדרפס): \"an illness of madness; and when the illness passes he is sane\"; the *Musaf he-Arukh*: Greek, an illness of madness whose sufferer lodges in the graveyard and bites like a dog. The *Arukh* speaks of an illness, the Gaon of the spirit that causes it. Agrees in part."
+  ],
+  "arukh": "Sefer HeArukh, Letter Gimel 260"
+ },
+ {
+  "n": 2,
+  "lemma": "קורדיאקוס",
+  "talmud": "Gittin 67b:11–12 (Bavli: קורדייקוס); Mishnah Gittin 7:1",
+  "gloss_he": "כדתנן מי שאחזו קורדיאקוס ואמרינן מאי קורדיאקוס אמ' שמואל האי מאן דנכתיה חמרא חדתא במעצרתא וניתני מי שנשכו יין חדש הא קאמשלן דההוא רוחא קורדיקוס שמה למאי נפקא מינה למיכתב ליה קמיעא:",
+  "gloss_ar": "— (Aramaic and Hebrew)",
+  "english": "As we have learnt: \"One whom *qordiaqos* has seized\"; and we say: \"What is *qordiaqos*? Shemuel said: One whom new wine from the winepress has bitten. But let it teach: one whom new wine has bitten! It teaches us that that spirit is named *qordiqos*. For what practical difference? For writing an amulet for him.\"",
+  "notes": [
+   "The Gaon quotes the Mishnah and the Talmud to show that קורדייקוס, too, is the name of a spirit set over an illness.",
+   "Harkavy n. י: \"מי שאחזו: Gittin ch. 7, Mishnah 1, and there it reads קורדייקוס.\" Harkavy n. יא: \"מאי קורדיאקוס (in the manuscript: מא גורדיאקוס): ibid., fol. 67b.\" Harkavy n. א (p. 123): \"במעצרתא: there it reads דמעצרתא.\" Harkavy n. ב: \"קא משמע לן\" (he spells out the print's קאמשלן). Harkavy n. ג: \"קורדיקוס: in the manuscript גורדיקוס.\" So Harkavy printed קורדי- where the manuscript has גורדי- twice.",
+   "On disk, Gittin 67b:11–12: \"What is *qurdeyaqos*? Shemuel said: one whom new wine of the winepress has bitten. But let it teach: one whom new wine has bitten! It teaches us that the spirit is named *qurdeyaqos*. For what practical difference? For an amulet.\" The Gaon's \"for writing an amulet for him\" spells out the Talmud's \"for an amulet\".",
+   "The word is Greek *kardiakos* (καρδιακός), \"of the heart\", the name of a disease of the heart and the stomach in Greek medicine.",
+   "cf. Part 1, Rav Sherira's glossary on the remedies of this chapter of Gittin (*Mi she-aḥazo*, 67b–70b); and entry 4 of no. 394 above, which names the chapter \"*Mi she-aḥazo Qordiaqos*\".",
+   "Arukh, Letter Kof 493 (קרדייקוס, Gittin 67): \"a spirit that beats in the heart is called *qardiyaqos*, and it is Greek\"; the *Musaf he-Arukh*: \"in this illness the heart faints, and a heavy sweat flows from the body\". Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Kof 493"
+ }
+]

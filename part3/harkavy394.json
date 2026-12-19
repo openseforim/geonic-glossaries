@@ -1,0 +1,112 @@
+[
+ {
+  "n": 1,
+  "lemma": "ששה דברים מרפאין את החולה",
+  "talmud": "Berakhot 44b:20; also Berakhot 57b:15 and Avodah Zarah 29a:7",
+  "gloss_he": "כיצד מרפאין ופירוש כל חדא וחדא. תחלה דע כי לא כענין רפואות שהיו הראשונים עושין רפואות שלעכשו. ויש כמה דברים שהיו הראשונים יודעים שיש במאכל זה שאין יודעין אותו עכשיו. ואין לסמוך עכשו על אותן רפואות לפי שאין אנו יודעין היאך רפואה בהן. ועוד אין לך דבר מיוחד מרפא לכל חלי אלא כל אחד יש בו רפואה לדבר אחד. וזה שהוצרכנו [דף רח] להזכיר ששה דברים אילו לומר כי יש בהן מזון ואף יש בהן רפואה.",
+  "gloss_ar": "— (Hebrew)",
+  "english": "\"Six things heal the sick\": how they heal, and the explanation of each one of them. First, know that the remedies of the present are not like the remedies that the ancients used to make. And there are several things that the ancients knew to be in this food, which are not known now. And one may not rely now on those remedies, because we do not know how there is a remedy in them. Moreover, there is no single thing that heals every illness; rather, each one has in it a remedy for one thing. And that we needed [MS leaf 208] to mention these six things is to say that there is food in them, and there is also healing in them.",
+  "notes": [
+   "Harkavy, *Teshuvot ha-Geonim*, no. 394 (p. 208; the heading has three further numbers, קעז, קמד, לא, as Harkavy's headings do). Sefaria's text was checked against the 1887 print, pp. 208–209: it agrees with it, but for the manuscript leaf mark [דף רח], which Sefaria leaves out.",
+   "Harkavy n. ז: \"Berakhot 44b.\" On disk, Berakhot 44b:20: \"Cabbage for food and beets for healing. Cabbage for food, yes, and for healing, no? But it is taught: Six things heal the sick of his illness, and their healing is a healing, and these are they: cabbage, beets, *mei sisin* (Bavli: דבש), the stomach, the *heret* and the lobe of the liver! Rather, say: cabbage also for food.\" The Gaon's last sentence answers this question of the Talmud: the six things are food and also remedy. The same baraita: Berakhot 57b:15 and Avodah Zarah 29a:7.",
+   "The responsum stands among Harkavy's nos. 392–394, which all explain passages of Berakhot 44a–b.",
+   "Harkavy's notes, p. 375, refer to this responsum, beside the story of the hidden Book of Remedies, as a statement \"on remedies in general, and on the remedy of cabbage in particular\".",
+   "The *Arukh* quotes this responsum under Rav Hai Gaon's name: Letter Resh 240 (רת) gives the explanations of קבה, רת and יותרת הכבד in the Gaon's words and ends \"this is the explanation of Rav Hai Gaon\" (see entries 5–7).",
+   "Arukh: the introduction has no entry to compare."
+  ],
+  "arukh": "Sefer HeArukh, Letter Resh 240"
+ },
+ {
+  "n": 2,
+  "lemma": "כרוב",
+  "talmud": "Berakhot 44b:20",
+  "gloss_he": "בלשון ישמעאלי כרוב. יש בו הועל מן השכרות וגם משלשל הוא ומימיו מתירין את הבטן.",
+  "gloss_ar": "كروب [read كرنب]",
+  "english": "In Arabic, *kurūb* [read *kurunb*] ⚠. It has a benefit against drunkenness; and it is also a laxative, and its water loosens the bowels.",
+  "notes": [
+   "⚠ Harkavy n. ח: \"It seems that one should read כרנב, which is in Arabic the plant that is called כרוב in Aramaic and in the Mishnah (*Kohl*); see Dr. Löw's book on the Aramaic plant names, p. 218 (no. 161).\" The print has כרוב, the Hebrew word itself; the English follows Harkavy's correction. Arabic كرنب (*kurunb*, also *karnab*) is cabbage.",
+   "Harkavy's notes (p. 379), on p. 208, last line, \"כרוב יש בו הועל מן השכרות\": \"See above, p. 197, no. 379. And the word הועל, in the sense of 'benefit' (תועלת), is common in the language of Rav Saadia and Rav Hai Gaon; see above, p. 106, no. 225, l. 1: 'a deed in which there is no benefit (הועיל)'.\"",
+   "Löw, *Flora* I 482 ff. (Itkin's transcription): כרוב is *Brassica oleracea* L., garden cabbage. Löw, *Flora* IV 157 lists *kurnub* among the Geonic Arabic plant names, with the reference \"Gaon. HARK. p. 208\": this responsum, read with Harkavy's correction.",
+   "Arukh, Letter Kaf 308 (כרב): it quotes the baraita (Avodah Zarah 29a) and explains כרוב only as \"a kind of vegetable\" (מין ירק). Agrees, without the Arabic name or the uses."
+  ],
+  "arukh": "Sefer HeArukh, Letter Kaf 308"
+ },
+ {
+  "n": 3,
+  "lemma": "תרדין",
+  "talmud": "Berakhot 44b:20",
+  "gloss_he": "בלשון ישמעאלי סלק. אף הן מימיהן מתירין את הבטן ויש בהן מירוק ומועילין לפתח סיכור שבכבד ומועילין בכאב הטחול.",
+  "gloss_ar": "سلق",
+  "english": "In Arabic, *silq*. Their water too loosens the bowels; and there is a cleansing in them, and they are beneficial for opening an obstruction in the liver, and beneficial in pain of the spleen.",
+  "notes": [
+   "Harkavy n. א (p. 209): \"סלק: in Arabic the name of the plant that is called סילקא also in Aramaic and in the Talmud (*Mangold*); see Löw, ibid., p. 273 (no. 217).\"",
+   "Löw, *Flora* I 346 ff. (Itkin's transcription): Mishnaic *teradin*, Aramaic *silqa*, is chard, *Beta vulgaris* L.; Arabic سلق (*silq*).",
+   "סיכור: an obstruction, from סכר, \"to stop up\".",
+   "cf. Sherira, entries 25 (פירמא דסלקא, Gittin 69a) and 100 (בני סילקא, Gittin 69b): Rav Sherira also gives *silq*.",
+   "Arukh, Letter Heh 188 (הרת), on this baraita: \"תרדין: בליטי\"ש\" (*bletes*, the vernacular name of chard). Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Heh 188"
+ },
+ {
+  "n": 4,
+  "lemma": "מי סיסין יבשה",
+  "talmud": "Berakhot 44b:20 (Bavli: ומי סיסין דבש); the Gaon cites Gittin 69b:9",
+  "gloss_he": "מפרשין אותו מיא דקובלי והן עשבים שנקראין בלשון ערבי באבונג. שורין אותן במים ורוחצין במימיהן ושותין נמי מהן והן סגלגלין ודומין לסיסין. מפרש במי שאחזו קורדיקוס למישרא סיסין יבישתא במיא למים דסיסין רטיבתא במיא.",
+  "gloss_ar": "بابونج",
+  "english": "They explain it as *mayya de-qubbelei* (\"water of *qubbele*\"), and these are herbs that are called in Arabic *bābūnaj* (chamomile). One soaks them in water, and one washes with their water, and one also drinks of it; and they are round and resemble *sisin*. It is explained in [the chapter] *Mi she-aḥazo Qordiaqos*: \"To loosen (*le-mishra*): dried *sisin* in water; to bind\" [read *le-mesar sisin*], \"fresh *sisin* in water.\"",
+  "notes": [
+   "Harkavy n. ב: \"מי סיסין יבשה: there [Berakhot 44b] it reads דבש. But R. I. B. [R. Isaiah Berlin] has already remarked that one should read יבש (יבשין), as below, fol. 57b.\" On disk: Berakhot 44b:20 has ומי סיסין דבש; Berakhot 57b:15 has וסיסין יבשין; Avodah Zarah 29a:7 has ומי סיסין (יבישה וקיבת) [יבישין וקיבה]. The Gaon's text has יבשה, as the *Arukh* (Letter Heh 188).",
+   "Harkavy n. ג: \"באבונג: in Arabic the name of the plant that is called קובלא in Aramaic (*Mutterkraut*); see Löw, ibid., p. 326 (no. 271), and also in his pamphlet on Meleager of Gadara (Szeged 1883), p. 15, where he brought this responsum from my letter.\"",
+   "Harkavy n. ד: \"למישרא: Gittin 69b.\" Harkavy n. ה: \"למים דסיסין: read למיסר סיסין.\" On disk, Gittin 69b:9: \"To bind: fresh *sisin* in water; to loosen: dried, in water.\" The Gaon quotes the two halves in the other order. The English follows Harkavy's correction.",
+   "Löw, *Flora* I 375–377 (Itkin's transcription): chamomile (*Matricaria chamomilla* L. and kinds of *Anthemis*), Aramaic *qubla*, Arabic *bābūnaj*, from Persian *bābūne*. \"Through the explanation *bābūnaj* the Geonic tradition has preserved for us the right explanation of מי סיסין: chamomile tea, Gittin 69b\"; fresh chamomile binds, dried chamomile purges; \"according to Gaon. HARKAVY p. 209 … they are round, סגלגלין, and resemble סיסין\"; a *sisa* is a small round head. Löw, *Flora* IV 503 adds *Otsar ha-Geonim* on Berakhot, p. 104.",
+   "cf. Sherira, entry 69 (מיסיסין יבשה, Gittin 69b): Rav Sherira gives *sīsanbar*, a mint, \"a kind of *marw*\". Löw, *Flora* IV 160 corrects Sherira's gloss to chamomile, which is the explanation of this responsum. The two Geonic glossaries disagree.",
+   "Arukh, Letter Heh 188 (הרת): \"סיסין: פולין\" (*pulegium*, pennyroyal, as Rashi's פוליאו\"ל). Disagrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Heh 188"
+ },
+ {
+  "n": 5,
+  "lemma": "קבה",
+  "talmud": "Berakhot 44b:20",
+  "gloss_he": "לא הקבה שבבהמה גדולה היא אלא שבבהמה קטנה והיא הנקראת אנפחה. שמעמידין בה את הגבינה. יש בה כמה מיני הועיל להברות ולהעלות בשר.",
+  "gloss_ar": "إنفحة",
+  "english": "It is not the stomach of a large animal, but that of a small animal; and it is what is called *infaḥa* (rennet), with which one curdles the cheese. It has several kinds of benefit: for restoring health and for putting on flesh.",
+  "notes": [
+   "Harkavy n. ו: \"אנפחה: in Arabic, the stomach of a small animal while it is still suckling.\" Arabic إنفحة (*infaḥa*, also *minfaḥa*): rennet, the stomach of a suckling kid or lamb, which curdles milk.",
+   "Arukh, Letter Resh 240 (רת): \"קיבה: not the stomach of a large animal, but of a small animal, with which one curdles the cheese\", nearly the Gaon's words, without the Arabic name; the entry ends \"this is the explanation of Rav Hai Gaon\". Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Resh 240"
+ },
+ {
+  "n": 6,
+  "lemma": "רית",
+  "talmud": "Berakhot 44b:20 (Bavli: והרת)",
+  "gloss_he": "אמרו חתיכה קטנה יתרה שנמצאת על לב שלכבשים קטנים שיונקין חלב ונקרא אללבלאב ונקראת אלחלוה. ויש בה כמה מיני הועיל.",
+  "gloss_ar": "اللبلاب ⚠; الحلوة",
+  "english": "They said: a small extra piece that is found on the heart of small lambs that suck milk; and it is called *al-lablāb* ⚠, and it is called *al-ḥulwa*. And it has several kinds of benefit.",
+  "notes": [
+   "The print has רית for the Bavli's הרת (Berakhot 44b:20, 57b:15; Avodah Zarah 29a:7).",
+   "Harkavy n. ז: \"אלחלוה: in Arabic, sweet and pleasant to the palate.\" Arabic الحلوة (*al-ḥulwa*), \"the sweet one\".",
+   "The small piece of flesh on the heart of suckling lambs is the thymus, the \"sweetbread\" of cookery. The *Arukh* (below) gives it its Italian name, *animelle* (sweetbreads). That *al-ḥulwa* names this organ is our inference from the Gaon's description and from that name.",
+   "⚠ אללבלאב: not identified. Harkavy gives no note; his index of Arabic words (p. 401) only repeats the Gaon's description. Arabic *lablāb* is otherwise the name of a climbing plant; a link with *labab*, the upper part of the breast, where the thymus lies, is only a guess.",
+   "Arukh, Letter Resh 240 (רת): \"a soft, white piece of flesh that is in small lambs that still suck milk … an extra piece, and this is the *ret*; and they call it in the vernacular אנמ\"לי [*animelle*]\", and the entry ends \"this is the explanation of Rav Hai Gaon\". Letter Heh 188 (הרת) explains otherwise: \"the womb of a woman or of hens\". Agrees (Letter Resh 240)."
+  ],
+  "arukh": "Sefer HeArukh, Letter Resh 240; Letter Heh 188"
+ },
+ {
+  "n": 7,
+  "lemma": "יותרת הכבד",
+  "talmud": "Berakhot 44b:20",
+  "gloss_he": "כמשמעה. מרפאין בהן את בעלי שברירין שבעין שנקראין בלשון ישמעאלי אלעשא ואלשבכרה:",
+  "gloss_ar": "العشا والشبكرة",
+  "english": "As it sounds [the lobe of the liver]. With them one heals those who suffer from *shavririn* of the eye, which are called in Arabic *al-ʿashā* (night-blindness) and *al-shabkara*.",
+  "notes": [
+   "Harkavy n. ח: \"אלעשא: in Arabic, short sight, and one who does not see at night; and ואלשבכרה I have not found, and perhaps one should read אלשבכה, one whose sight has weakened from old age.\"",
+   "Harkavy's notes (p. 379), on p. 209, last line, and n. ח: \"Afterwards I found that the word סנורים (Genesis 19:11) Rav Saadia renders in Arabic אלעשי, and R. Jacob Tavus in Persian שבכרי. And the Arabs too use the word שבכרה in this sense. See Kohut's German treatise (*Persische Pentateuch-Übersetzung*, pp. 68–69) and Vullers in his Persian lexicon, s.v. שבכרי.\" So the print's אלשבכרה stands: Arabic شبكرة (*shabkara*), from Persian *shabkūr*, \"night-blind\".",
+   "Saadia's *Tafsīr* on Genesis 19:11 on disk: צ̇רבוהם באלעשא, \"they struck them with night-blindness\" (*al-ʿashā*), as Harkavy says.",
+   "cf. Sherira, entry 13 (שברירי, Gittin 69a: \"the Targum of *sanverim*\"), on the Talmud's remedy for night-blindness.",
+   "Arukh, Letter Resh 240: \"the lobe of the liver, as it sounds: with it one heals those who suffer from *shavririn* of the eye\", the Gaon's words, without the Arabic; then \"this is the explanation of Rav Hai Gaon\". Letter Shin 53 (שברירי): \"one who does not see at night\". Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Resh 240; Letter Shin 53"
+ }
+]

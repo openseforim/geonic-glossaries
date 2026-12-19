@@ -1,8 +1,11 @@
-"""The glossary data for the build. Two sources:
+"""The glossary data for the build. Three sources:
   glossary.json                Part 1, Rav Sherira on Gittin (one dict for each entry: n, page, lemma, talmud, gloss_he,
                                gloss_ar, english, notes, arukh, epstein)
   harkavy47/harkavy46.json,    Part 2, Rav Hai on Avodah Zarah, Harkavy nos. 46 and 47 (n, segment, lemma, [pre_he],
   harkavy47/harkavy47.json     talmud, gloss_he, gloss_ar, english, notes, arukh)
+  part3/harkavy394.json,       Part 3, Harkavy nos. 394 and 245, and Rav Hai's al-Hawi from Ginzei Kedem III (n, lemma,
+  part3/harkavy245.json,       [pre_he], talmud, gloss_he, gloss_ar, english, notes, arukh); page files pNNN (Harkavy)
+  part3/hawi.json              and gNNN (Ginzei Kedem III), anchors #h394-N, #h245-N, #hawi-N
 build_site.py calls make_text() and write_table() first.
 
 make_text()   the input files of the kit's prose builder (oskit.prose), made again on every build (not committed):
@@ -71,6 +74,31 @@ def _load2():
 G2 = _load2()
 ANCHOR2 = {x["n"]: f"h{x['resp']}-{x['k']}" for x in G2}
 
+# ---- Part 3: Harkavy nos. 394 and 245, Rav Hai's al-Hawi (Ginzei Kedem III) ----
+# (key, data file, Hebrew heading, English heading, anchor prefix)
+PIECES3 = [("394", "harkavy394.json", "סימן שצד.", "Harkavy no. 394", "h394"),
+           ("245", "harkavy245.json", "סימן רמה.", "Harkavy no. 245", "h245"),
+           ("hawi", "hawi.json", "אלחאוי לרב האיי גאון", "Rav Hai, *al-Ḥawi*", "hawi")]
+# The page on which an entry begins (from here on); stems: pNNN = Harkavy's page NNN (no clash with Parts 1-2), gNNN = Ginzei Kedem III, page NNN
+PAGE3 = {("394", 1): "p208", ("394", 3): "p209", ("245", 1): "p122", ("hawi", 1): "g069", ("hawi", 3): "g070",
+         ("hawi", 5): "g071"}
+PAGES3 = ["p208", "p209", "p122", "p123", "g069", "g070", "g071"]
+SPLIT3 = {("394", 2): ("הבטן", "p209"), ("245", 2): ("שמואל", "p123"), ("hawi", 2): ("קאל", "g070")}
+TABLE3 = "data/geonic-glossaries-part3"
+
+
+def _load3():
+    out, p = [], None
+    for key, fn, he_head, en_head, pre in PIECES3:
+        for x in json.loads((ROOT / "part3" / fn).read_text(encoding="utf-8")):
+            p = PAGE3.get((key, x["n"]), p)
+            out.append(dict(x, piece=key, k=x["n"], n=len(out) + 1, stem=p, page=int(p[1:]), anchor=f"{pre}-{x['n']}"))
+    return out
+
+
+G3 = _load3()
+ANCHOR3 = {x["n"]: x["anchor"] for x in G3}
+
 
 # ---- the builder's input files ----
 
@@ -134,6 +162,42 @@ def make_text2(he, en):
     (en / "part-02.en.txt").write_text("\n\n".join(en_rows) + "\n", encoding="utf-8")
     (en / "part-02.fn.en.txt").write_text("\n\n".join(f"{x['n']}) §{x['n']}§" for x in G2) + "\n", encoding="utf-8")
     (en / "part-02.notes.json").write_text("{}\n", encoding="utf-8")
+    make_text3(he, en)
+
+
+def make_text3(he, en):
+    """Part 3: Harkavy's pp. 208-209 (no. 394) and 122-123 (no. 245), Ginzei Kedem III pp. 69-71 (al-Hawi); a heading
+    for each piece; an entry that runs over a page break is cut there (SPLIT3)."""
+    heads = {k: (h, e_) for k, _, h, e_, _ in PIECES3}
+    pages = {p: {"body": [], "fns": [], "lead": ""} for p in PAGES3}
+    en_rows, piece = [], None
+    for x in G3:
+        pg = pages[x["stem"]]
+        if x["piece"] != piece:
+            piece = x["piece"]
+            pg["body"].append(f"# {heads[piece][0]}")
+            en_rows.append(heads[piece][1])
+        pre = f"{x['pre_he']} " if x.get("pre_he") else ""
+        head = f"**{x['lemma']}** " if x["lemma"] not in LABELS else ""
+        gloss = x["gloss_he"]
+        cut = SPLIT3.get((x["piece"], x["k"]))
+        if cut:
+            word, nxt = cut
+            i = gloss.index(" " + word)
+            pg["body"].append(f"{pre}{head}{gloss[:i]}")
+            pages[nxt]["lead"] = f"{gloss[i + 1:]} {x['n']})"
+            pages[nxt]["fns"].append(_fn_line(x))
+        else:
+            pg["body"].append(f"{pre}{head}{gloss} {x['n']})")
+            pg["fns"].append(_fn_line(x))
+        en_rows.append(_en_row(x))
+    for p, pg in pages.items():
+        lead = pg["lead"] + "\n\n" if pg["lead"] else "\n"
+        (he / f"{p}.txt").write_text(f"@ {int(p[1:])}\n{lead}" + "\n\n".join(pg["body"]) + "\n---\n"
+                                     + "\n".join(pg["fns"]) + "\n", encoding="utf-8")
+    (en / "part-03.en.txt").write_text("\n\n".join(en_rows) + "\n", encoding="utf-8")
+    (en / "part-03.fn.en.txt").write_text("\n\n".join(f"{x['n']}) §{x['n']}§" for x in G3) + "\n", encoding="utf-8")
+    (en / "part-03.notes.json").write_text("{}\n", encoding="utf-8")
 
 
 # ---- the note of an entry (HTML) ----
@@ -166,7 +230,24 @@ def links(s):
     s = re.sub(r"\bOnkelos (Genesis|Exodus|Leviticus|Numbers|Deuteronomy) (\d+):(\d+)\b",
                lambda m: f'<a class="ref" href="https://www.sefaria.org/Onkelos_{m.group(1)}.{m.group(2)}.{m.group(3)}">'
                          f'{m.group(0)}</a>', s)
-    return cite.link(talmud_links(s))
+    return cross_links(cite.link(talmud_links(s)))
+
+
+def cross_links(s):
+    """References to the entries of the other parts become links: 'Sherira, entry 7' / 'Sherira, entries 25 and 100'
+    (Part 1), 'no. 47, entry 16' (Part 2), 'entry 4 of no. 394' (Part 3). Outside tags and existing links."""
+    def one(href, text):
+        return f'<a href="{href}">{text}</a>'
+
+    def sher(m):
+        return m.group(1) + re.sub(r"\d+", lambda k: one(f"part-01.html#e{k.group(0)}", k.group(0)), m.group(2))
+
+    def sub(t):
+        t = re.sub(r"(Sherira, entr(?:y|ies) )(\d+(?:(?:, | and )\d+)*)", sher, t)
+        t = re.sub(r"\b(no\. (46|47), entry (\d+))", lambda m: one(f"part-02.html#h{m.group(2)}-{m.group(3)}", m.group(1)), t)
+        return re.sub(r"\b(entry (\d+) of no\. (394|245))", lambda m: one(f"part-03.html#h{m.group(3)}-{m.group(2)}", m.group(1)), t)
+    parts = re.split(r"(<a\b.*?</a>|<[^>]+>)", s)
+    return "".join(p if p.startswith("<") else sub(p) for p in parts)
 
 
 def scripts(s):
@@ -177,7 +258,7 @@ def scripts(s):
 
 def note_html(n, part=1):
     """The footnote of entry n: the Talmud place, the Arabic script, the notes (the Arukh comparison is the last)."""
-    x = (G if part == 1 else G2)[n - 1]
+    x = {1: G, 2: G2, 3: G3}[part][n - 1]
     out = []
     t = x["talmud"].strip()
     if t not in ("", "—"):
@@ -212,6 +293,16 @@ def _write(rows, table, cols):
     print(f"wrote docs/{table}.csv and .json: {len(rows)} entries")
 
 
+def write_table3():
+    rows = [{"n": x["n"], "piece": PIECES3[[k for k, *_ in PIECES3].index(x["piece"])][3].replace("*", ""),
+             "entry": x["k"], "anchor": x["anchor"], "page": x["page"],
+             "source": "Ginzei Kedem III" if x["stem"].startswith("g") else "Harkavy, Teshuvot ha-Geonim",
+             "lemma": x["lemma"], "pre_he": x.get("pre_he", ""), "talmud": x["talmud"], "gloss_he": x["gloss_he"],
+             "gloss_ar": x["gloss_ar"], "english": x["english"], "arukh": x["arukh"], "notes": x["notes"]} for x in G3]
+    _write(rows, TABLE3, ["n", "piece", "entry", "anchor", "source", "page", "lemma", "pre_he", "talmud", "gloss_he",
+                          "gloss_ar", "english", "arukh", "notes"])
+
+
 def write_table():
     _write(G, TABLE, ["n", "page", "lemma", "talmud", "gloss_he", "gloss_ar", "english", "arukh", "notes"])
     rows = [{"n": x["n"], "responsum": x["resp"], "entry": x["k"], "anchor": ANCHOR2[x["n"]], "page": x["page"],
@@ -220,6 +311,7 @@ def write_table():
              "notes": x["notes"]} for x in G2]
     _write(rows, TABLE2, ["n", "responsum", "entry", "anchor", "page", "item", "lemma", "pre_he", "talmud", "gloss_he",
                           "gloss_ar", "english", "arukh", "notes"])
+    write_table3()
 
 
 # ---- the counts of the introduction ----
@@ -268,4 +360,13 @@ def stats2():
     return {"n2_entries": len(G2), "n2_46": n46, "n2_47": len(G2) - n46, "n2_agree": v["agree"],
             "n2_part": v["part"], "n2_dis": v["dis"], "n2_none": v["none"],
             "n2_warn": sum("⚠" in t for x in G2 for t in x["notes"]),
-            "n2_warn_e": sum(any("⚠" in t for t in x["notes"]) for x in G2), "table2": TABLE2}
+            "n2_warn_e": sum(any("⚠" in t for t in x["notes"]) for x in G2), "table2": TABLE2, **stats3()}
+
+
+def stats3():
+    v = Counter(verdict2(x) for x in G3)
+    n = Counter(x["piece"] for x in G3)
+    return {"n3_entries": len(G3), "n3_394": n["394"], "n3_245": n["245"], "n3_hawi": n["hawi"],
+            "n3_agree": v["agree"], "n3_part": v["part"], "n3_dis": v["dis"], "n3_none": v["none"],
+            "n3_warn": sum("⚠" in t for x in G3 for t in x["notes"]),
+            "n3_warn_e": sum(any("⚠" in t for t in x["notes"]) for x in G3), "table3": TABLE3}

@@ -16,3 +16,9 @@ glossary.before-*.json
 
 # working files of the Harkavy check (page crops, scratch scripts)
 harkavy47/work/
+
+# blog drafts and their screenshots (not published from this repo)
+blog/
+
+# working files of Part 3 (page crops, scratch scripts)
+part3/work/

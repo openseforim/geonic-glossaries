@@ -1,0 +1,90 @@
+[
+ {
+  "n": 1,
+  "pre_he": "אלתלמוד:",
+  "lemma": "אמר רב פפא הלכתא בכל הני שמעתתא מקמצין. אמימר אמ' בטלה מחלוקת והיל' בטלה מחלוקת.",
+  "talmud": "Bava Batra 107a:6 (editor: 106b)",
+  "gloss_he": "ומתל הדא כתיר לא אטיל באחצאר אלכתיר מנה. וקד דכרנא מן דלך עיונא פי אלספר אלסאדס מן דיואננא הדא. והו אלספר אלתאלי להדא אלדי נחן פה.",
+  "gloss_ar": "ومثل هذا كثير، لا أطيل بإحضار الكثير منه. وقد ذكرنا من ذلك عيونًا في السفر السادس من ديواننا هذا، وهو السفر التالي لهذا الذي نحن فيه.",
+  "english": "[… in] the Talmud: \"Rav Papa said: The law in all these rulings is that they apportion (*meqammetsin*). Amemar said: The division is void; and the law is: The division is void.\" And the like of this is much; I will not lengthen by adducing much of it. We have already mentioned choice examples of it in the sixth book of this our *dīwān*, and it is the book that follows this one, in which we are.",
+  "notes": [
+   "The fragment: Rav Hai Gaon's *al-Ḥawi*, the end of its fifth book, from Oxford, Bodleian Library, MS Heb. e. 74, fols. 64–65, printed in *Ginzei Kedem* III (Jerusalem 1925), section יג, pp. 69–71: the Judeo-Arabic text with a Hebrew rendering beside it. The fragment begins in the middle of a sentence. Text from our OCR of the print (Kraken), proofread line by line against the page images.",
+   "The editor's introduction (p. 69), in summary: Harkavy printed some fragments of *al-Ḥawi* (\"the Comprehensive\", or \"the Collector\"), from the letter *alef*, in *Ḥadashim gam Yeshanim* (in the Hebrew Graetz, vol. IV) and in *Mi-Mizraḥ u-mi-Maʿarav* III, pp. 94–96. Other headwords of *alef* are quoted in later works: אבחת חרב (*Ha-Eshkol*, ed. Günzburg, II, p. 206, n. 1), אומצא (*Ginzei Kedem* III, p. 32), אצל (Judah ibn Balʿam), אשש (*Beit Talmud* II, p. 185, under the name \"his Book of Grammar\"); and under that name נגיד, from the Targum's נגידו for משכו (Ibn Balʿam, pp. 126–127). The early commentators and grammarians cite the work as *al-Ḥawi*. This new fragment from Oxford \"is most important at its end\", on the appendices from *Halakhot Gedolot* with unusual questions (entry 5). \"But the year of completion, 1368 (of the Seleucid era) [1057], is the copyist's year, and not Rav Hai Gaon's.\" The Hebrew rendering is by David Yellin.",
+   "Editor n. 1 (on \"אלתלמוד\"): \"Bava Batra 106b.\" On disk the passage is Bava Batra 107a:6, at the end of a discussion that begins on 106b: brothers who divided an inheritance, and then a further heir came. Rav: the division is void; Shemuel: *meqammetsin*, each gives up a part of his share. The halakhah is decided against Rav Papa.",
+   "The Gaon's point: in the Talmud a later ruling may stand against an earlier one, and there are many such cases. This fifth book of *al-Ḥawi* seems to collect texts that disagree with one another and ways to reconcile them (entries 2–4).",
+   "\"*dīwān*\" (דיואננא, \"our *dīwān*\"): the whole work, *al-Ḥawi*, in books. The sixth book is described in the colophon (entry 5). Yellin renders עיונא (*ʿuyūnan*) as \"examples (?)\"; \"choice examples\" (*ʿuyūn*, \"the best of a thing\") is our rendering.",
+   "Arukh, Letter Kof 262 (קמץ) explains *meqammetsin* in a case of the same kind: \"each one takes out a handful from the share that reached him\". The Gaon does not explain the word. No passage to compare."
+  ],
+  "arukh": "Sefer HeArukh, Letter Kof 262"
+ },
+ {
+  "n": 2,
+  "pre_he": "ומן אלאוצאף אלמענויה אלדי אתת פי אלנץ מן מתל הדא אלנץ אלפציל פנחו קולה",
+  "lemma": "וירד י\"י על הר סיני על ראש ההר",
+  "talmud": "—",
+  "gloss_he": "וקאל פי מכאן אכר אתם ראיתם כי מן השמים דברתי עמכם פלדלך מתבעד מן בין אלאמרין פאדא קאל מן השמים השמיעך את קולו ליסרך ועל הארץ הראך את אשו הגדולה פכאן דלך [64 ע\"ב] קריב גיר ממתנע.",
+  "gloss_ar": "ومن الأوصاف المعنويّة الذي أتت في النصّ، من مثل هذا النصّ الفضيل، فنحو قوله [Heb.: וירד י״י על הר סיני על ראש ההר] وقال في مكان آخر [Heb.: אתם ראיתם כי מן השמים דברתי עמכם] فلذلك متبعّد من بين الأمرين، فإذا قال [Heb.: מן השמים השמיעך את קולו ליסרך ועל הארץ הראך את אשו הגדולה] فكان ذلك قريب غير ممتنع.",
+  "english": "And among the descriptions by meaning (*al-awṣāf al-maʿnawiyya*) ⚠ that have come in the text, of the like of this excellent ⚠ text, is His saying: \"And the Lord came down upon Mount Sinai, on the top of the mountain\"; and He said in another place: \"You have seen that I spoke with you from heaven.\" Therefore it is far [to reconcile] between the two matters. But when He said: \"Out of heaven He let you hear His voice, to instruct you; and on earth He showed you His great fire\", that was near, not impossible.",
+  "notes": [
+   "Editor n. 2: \"Exodus 19:20; and read אל ראש.\" The verse has אל ראש ההר; the Gaon's text has על ראש ההר. Editor n. 3: \"ibid. 20:22\": in Sefaria's count, Exodus 20:19. Editor n. 1 (p. 70): \"Deuteronomy 4:36.\"",
+   "The third verse reconciles the first two: the voice came from heaven, the fire was on the earth. The Hebrew of the verses is given here as the print has it; the English renders them literally.",
+   "⚠ *al-awṣāf al-maʿnawiyya*: Yellin, \"the intellectual (?) descriptions\". The sense seems to be descriptions of God that are meant by their sense and not literally, such as His \"coming down\".",
+   "⚠ אלפציל: the middle letter is broken in the print. Read *al-faḍīl*, \"excellent\", as Yellin's הנכבד.",
+   "[64 ע\"ב] is the editor's mark of the manuscript leaf (fol. 64b).",
+   "Arukh: no entry to compare."
+  ],
+  "arukh": "none"
+ },
+ {
+  "n": 3,
+  "pre_he": "וקד זכר מן דלך מעאני דכרת פי אל מדרשות ראית אתבאת בעצהא באללפט אלמדכור פי אלמדרש ודאך קו",
+  "lemma": "בפרטן שללויים אתה מוצא עשרים ושנים אלף ושלש מאות",
+  "talmud": "Bekhorot 5a:8–9",
+  "gloss_he": "בכללן אתה מוצא עשרים ושנים אלף אותן שלש מאות בכורות היו ואין בכור פודה בכור מאי טעמ' אמ' אביי דיו לבכור שיפקיע קדושת עצמו",
+  "gloss_ar": "وقد ذكر من ذلك معاني ذُكرت في ال[Heb.: מדרשות]، رأيت إثبات بعضها باللفظ المذكور في ال[Heb.: מדרש]، وذاك قوله [Heb.: בפרטן של לויים …]",
+  "english": "And He has mentioned of this [kind] matters that are mentioned ⚠ in the Midrashim; I saw fit to set down some of them in the wording that is mentioned in the Midrash. And that is the saying: \"In their detail, of the Levites you find twenty-two thousand three hundred; in their sum you find twenty-two thousand. Those three hundred were firstborn, and a firstborn does not redeem a firstborn. What is the reason? Abaye said: It is enough for a firstborn that he releases his own holiness.\"",
+  "notes": [
+   "Editor n. 2 (p. 70): \"Bekhorot 5a.\" On disk, Bekhorot 5a:8–9: the question of Contrucus the officer to Rabban Yoḥanan ben Zakkai, and the answer: \"Those three hundred were firstborn, and a firstborn does not release (מפקיע) a firstborn. What is the reason? Abaye said: It is enough for a firstborn that he releases his own holiness.\" The Gaon's text has פודה (\"redeem\") for the Bavli's מפקיע.",
+   "The contradiction: the Levites of the three clans in Numbers 3:22, 28, 34 add up to 22,300, but Numbers 3:39 gives the sum as 22,000. Here the Gaon calls the Talmud's passage \"the Midrash\".",
+   "⚠ דכרת: the English follows Yellin (\"that are mentioned\", *dhukirat*); it can also be read *dhakartu*, \"that I have mentioned\".",
+   "The print has שללויים, one word, for של לויים.",
+   "Arukh: no entry to compare."
+  ],
+  "arukh": "none"
+ },
+ {
+  "n": 4,
+  "pre_he": "ומתל דלך מא אתי פי אלכתאב מן דכר וזן אלתמן פי אלמוצע אלמתכייר ודלך קול פי שמואל",
+  "lemma": "ויקן דוד את הגרן ואת הבקר בכסף שקלים חמשים",
+  "talmud": "Zevachim 116b:7–8 (the same reconciliation)",
+  "gloss_he": "וקאל פי דברי ימים ויתן דוד לארנן במקום שקלי זהב משקל שש מאות [65 ע\"א] ואלתופיק בין הדין אלנצין הו אנה למא כאן מוצע אלבית אלמשתרי לה אנהאל אלגמהור כלה כאן אלפרץ פי תמן שראה עלי גמיע אלאסבאט באלקסט ואלנסבה פי אלחאצל מן דלך עלי כל סבט כמסון מתקאלא והו מא נאב מן דלך טבע יהודה אלמדכור פי שמואל כקו' בכסף שקלים חמשים ואלדי זכר פי דברי ימים פהו גמלה מא נאב גמיע אלאסבאט ודלך משקל שש מאות.",
+  "gloss_ar": "ومثل ذلك ما أتى في الكتاب من ذكر وزن الثمن في الموضع المتخيَّر، وذلك قول في [Heb.: שמואל] [Heb.: ויקן דוד …] وقال في [Heb.: דברי ימים] [Heb.: ויתן דוד לארנן …] والتوفيق بين هذين النصّين هو أنّه لمّا كان موضع البيت المشترى له انهال (؟) الجمهور كلّه، كان الفرض في ثمن شراه على جميع الأسباط بالقسط، والنسبة في الحاصل من ذلك على كلّ سبط خمسون مثقالًا، وهو ما ناب من ذلك طبع [read سبط] [Heb.: יהודה] المذكور في [Heb.: שמואל] كقوله [Heb.: בכסף שקלים חמשים] والذي ذكر في [Heb.: דברי ימים] فهو جملة ما ناب جميع الأسباط، وذلك [Heb.: משקל שש מאות]",
+  "english": "And similar to this is what has come in Scripture in the mention of the weight of the price of the chosen place. And that is the statement in Samuel: \"So David bought the threshing floor and the oxen for fifty shekels of silver\"; and He said in Chronicles: \"So David gave to Ornan for the place shekels of gold, by weight six hundred.\" And the reconciliation between these two texts is this: since the place of the House that was bought for it was ⟨the possession⟩ ⚠ of the whole community, the obligation for the price of its purchase lay on all the tribes by portion; and the share in the sum of this for each tribe was fifty *mithqāls*. And that is what fell of it to the tribe ⚠ of Judah, which is mentioned in Samuel, as it says: \"for fifty shekels of silver\"; and what He mentioned in Chronicles is the total of what fell to all the tribes, and that is \"by weight six hundred\".",
+  "notes": [
+   "The verses: II Samuel 24:24 and I Chronicles 21:25 (the editor's references in Yellin's column). Fifty shekels for each of the twelve tribes make six hundred.",
+   "The Talmud gives the same reconciliation: Zevachim 116b:7–8 (on disk): \"One verse says: 'So David gave to Ornan … six hundred', and another says: 'So David bought … fifty'. How so? He collected fifty from each tribe, which are six hundred.\" The Gaon does not name it.",
+   "⚠ אנהאל: so the print, clearly. Not explained; Yellin renders \"the possession (?) of the whole community\", with a question mark. The English follows him.",
+   "⚠ טבע: so the print; read סבט, \"tribe\", as Yellin renders (שבט יהודה).",
+   "*mithqāl* (מתקאלא): the Arabic weight, used here for the shekel.",
+   "Editor n. 3 (pp. 70–71): \"And so it is in the *Thirteen Middot* of Rav Saadia (Schechter's edition, *Beit Talmud* IV, p. 244, and Ehrenreich's edition, 12; see the references there): 'And likewise you find, when David bought the threshing floor from Araunah, it says that he gave him fifty shekels for it, as it is said: \"So David bought the threshing floor and the oxen for fifty shekels of silver\". And we found in Chronicles that he bought them for six hundred shekels, as it is said: \"So David gave to Araunah for the place [shekels of gold by weight] six hundred\". This contradicts that. But you find that it is said: \"Then David said: This is the house of the Lord God, and this is the altar of burnt offering for Israel\" (ibid. 22:1). Since the altar was for all Israel, one may say that the six hundred were taken from all Israel; and he divided them into twelve parts, and you find each part fifty shekels. And these fifty mentioned [in Samuel] David gave for Judah; and in Chronicles he reckoned the whole, six hundred.' And R. Ishtori ha-Parḥi, *Kaftor va-Feraḥ*, ch. 15 (Berlin edition, 65b), reconciled the verses very well by the reckoning of Rabbenu Tam: 'A preface: it is clear to us that the silver denarius is one twenty-fourth of the gold denarius. If so, a hundred gold denarii are 2,400 silver denarii, and they are 600 shekels; and this is when you divide 2,400 by 4, which is the weight of the *sela* in denarii and in *ardiliʿin*. And now the reckoning is joined: the Temple is on the threshing floor of Araunah the Jebusite king, and King David bought it at the end of his days, and gave for it an ingot of gold whose weight was fifty shekels of silver, which are worth six hundred shekels of silver by this reckoning. How? A gold denarius weighs two and a half sterlings, and a silver denarius weighs half of that, which is one and a quarter sterlings. By this reckoning a silver shekel weighs five sterlings, and a gold one ten; and the weight of a gold denarius is the weight of half a silver shekel, exactly. Multiply fifty silver shekels by five, and it is 250 sterlings; and that is the weight of fifty silver shekels, and it is the weight of a hundred gold denarii. It follows that David, peace be upon him, gave fifty shekels of gold whose weight was a hundred gold denarii, which are worth 2,400 silver denarii, which are six hundred shekels. And now these two verses stand: for one says in Chronicles: \"So David gave to Ornan for the place shekels of gold, by weight six hundred\", and another verse says at the end of the book of Samuel: \"So he bought the threshing floor and the oxen for fifty shekels of silver\"; that is to say, that he gave of the gold to Araunah for the threshing floor fifty shekels by the weight of the silver shekel, which is five sterlings, and they are worth six hundred silver shekels.'\" (*Kaftor va-Feraḥ* is not on Sefaria; the quotation is given as the editor prints it.)",
+   "Arukh, Letter Shin 399 (שקל) quotes Zevachim 116b with the same reconciliation: \"he collected from each tribe fifty, and they are six hundred\". Agrees."
+  ],
+  "arukh": "Sefer HeArukh, Letter Shin 399"
+ },
+ {
+  "n": 5,
+  "lemma": "[colophon]",
+  "talmud": "—",
+  "gloss_he": "תם אלספר אלכאמס מן אלחאוי יתלוה אלספר אלו' פי דכר אללואחק אלתי שרחנאהא מן הלכות גדולות מע מסאיל שאדה מצאפה אליה ממא אתת אלינא אלמדה פלמא כאנת מסתגרבה מסתצעבה אצפנאהא אליהא פי [65 ע\"ב] הדא אלספר אלו'. וואלחמד ללה וחדה. וכאן תתמים הדא אלגזו פי חודש איר א' ת' ס' ח'.",
+  "gloss_ar": "تمّ السفر الخامس من الحاوي. يتلوه السفر الو' [= السادس] في ذكر اللواحق التي شرحناها من [Heb.: הלכות גדולות] مع مسائل شاذّة مضافة إليه ممّا أتت إلينا (مع) المدّة، فلمّا كانت مستغربة مستصعبة أضفناها إليها في هذا السفر الو'. والحمد لله وحده. وكان تتميم هذا الجزء في [Heb.: חודש איר] א' ת' ס' ח'",
+  "english": "The fifth book of *al-Ḥawi* is complete. The sixth book follows it, on the appendices (*al-lawāḥiq*) that we have explained from *Halakhot Gedolot*, with unusual questions added to it, of those that reached us over the course of time ⚠. Since they were strange and difficult, we added them to them in this sixth book. And praise be to God alone. And the completion of this part was in the month of Iyyar, [the year] 1368 [of the Seleucid era] [1057].",
+  "notes": [
+   "The book: אלספר (*al-sifr*), \"the book\", as in entry 1. The sixth book (אלו', with the letter *waw* = 6) dealt with additions to *Halakhot Gedolot* and with unusual questions: the editor calls this end of the fragment its most important part.",
+   "The date: Iyyar 1368 of the Seleucid era, that is, the spring of 1057. The editor: \"the copyist's year, and not that of Rav Hai Gaon\" (Rav Hai died in 1038). Yellin's column and the editor's introduction have the same date (אתס\"ח).",
+   "⚠ ממא אתת אלינא אלמדה: a word seems to be missing before אלמדה (*al-mudda*, \"the length of time\"); Yellin: \"with the length of time\" (עם ארך הזמן). The English follows him.",
+   "The print has אלחי (read אלתי), וואלחמד (a doubled ו) and ⚠ אלגזו, whose last letter may be ו or י; read *al-juzʾ*, \"the part\", as Yellin's החלק.",
+   "Arukh: no entry to compare."
+  ],
+  "arukh": "none"
+ }
+]
